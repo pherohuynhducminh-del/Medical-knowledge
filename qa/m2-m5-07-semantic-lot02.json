@@ -1,0 +1,446 @@
+{
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "parent": "df29ddb204a99c849380cf73fcbfeb51de297580",
+  "previousLot": {
+    "status": "PARTIAL_BLOCK_RELEASE",
+    "parent": "235a666660b5202ab9b15a871a7a77993500bd91",
+    "verifiedClaims": [
+      {
+        "id": "F-R6",
+        "source": "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate",
+        "section": "Energy coupling",
+        "result": "supported; ATP hydrolysis can drive coupled reactions"
+      },
+      {
+        "id": "F-R11",
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "section": "Enzyme Active Site and Substrate Specificity",
+        "result": "active site binds substrates"
+      },
+      {
+        "id": "F-R12",
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "section": "Enzyme Active Site and Substrate Specificity",
+        "result": "lowers activation energy, not delta G"
+      },
+      {
+        "id": "F-R13",
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "section": "Enzyme Active Site and Substrate Specificity",
+        "result": "substrate binds active site"
+      },
+      {
+        "id": "F-R14",
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "section": "Enzyme Active Site and Substrate Specificity",
+        "result": "pH affects activity"
+      },
+      {
+        "id": "F-R15",
+        "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+        "section": "Enzyme Active Site and Substrate Specificity",
+        "result": "temperature affects activity"
+      }
+    ],
+    "issues": [
+      {
+        "id": "HS-0631",
+        "status": "scientific conflict",
+        "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+        "note": "Lingual lipase exists; distinguish secretion from site of major action."
+      },
+      {
+        "id": "HS-0841",
+        "status": "qualification required",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK448204/",
+        "additional": "https://pubmed.ncbi.nlm.nih.gov/9460807/",
+        "note": "Dietary heme is relatively bioavailable; do not equate unabsorbed heme with negligible nutritional iron absorption."
+      },
+      {
+        "id": "13.5",
+        "status": "transcription artifact",
+        "note": "Trailing header Mục tiêu bài học &; original PDF required"
+      }
+    ],
+    "objectiveCandidates": [
+      {
+        "id": "6.1",
+        "questions": [
+          "HS-0392",
+          "HS-0398"
+        ]
+      },
+      {
+        "id": "10.1",
+        "questions": [
+          "HS-0631"
+        ],
+        "status": "conflict flagged"
+      },
+      {
+        "id": "10.4",
+        "questions": [
+          "HS-0636",
+          "HS-0663",
+          "HS-0699"
+        ]
+      },
+      {
+        "id": "11.1",
+        "questions": [
+          "HS-0725",
+          "HS-0726",
+          "HS-0727"
+        ]
+      },
+      {
+        "id": "13.1",
+        "questions": [
+          "HS-0841"
+        ],
+        "status": "qualification required"
+      },
+      {
+        "id": "13.5",
+        "questions": [
+          "HS-0876",
+          "HS-0897",
+          "HS-0898",
+          "HS-0859",
+          "HS-0860",
+          "HS-0861"
+        ]
+      },
+      {
+        "id": "1.2",
+        "questions": [],
+        "status": "pending"
+      }
+    ],
+    "limitations": "Candidates derived from knowledge statements, not original MCQs. No baseline edits; remaining 151 missing-source records not resolved in this lot; objective links not applied. Full semantic review pending."
+  },
+  "stepReviews": [
+    {
+      "id": "P-GLY-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported; consider glucokinase",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R2",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R3",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported; ATP inhibition",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R4",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R5",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported; two G3P total",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R6",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported; proton balance pending",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R7",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R8",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R9",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GLY-R10",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "note": "core supported; physiological direction needs separate source",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "missing CoA release and water",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R2",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "net intermediate supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R3",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "missing NAD+/NADH and CO2",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R4",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "missing CoA NAD+/NADH CO2",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R5",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "missing nucleotide phosphate and CoA",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R6",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "bound FAD electron transfer omitted; reconcile ETC",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R7",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "missing water",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-TCA-R8",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "missing NAD+/NADH",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-ETC-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "note": "core supported; proton balance pending",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-ETC-R2",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "note": "core supported; reconcile TCA duplicate",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-ETC-R3",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "note": "oxidized/reduced cytochrome c and electron stoichiometry absent",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-ETC-R4",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "note": "oxidized cytochrome c output and oxygen stoichiometry absent",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-ETC-R5",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "note": "summary supported; complexes are agents not consumed reactants",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-OXPHOS-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "note": "coupling supported; gradient is driving force not consumed substrate",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": false
+    },
+    {
+      "id": "P-GS-R1",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported; liver glucokinase",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GS-R2",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GS-R3",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported; effective forward via PPi hydrolysis",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GS-R4",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported; primer required",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GS-R5",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "summary supported; alpha 1-6 linkage annotation needed",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GB-R1",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported; PLP cofactor",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GB-R2",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "incomplete bifunctional enzyme transferase plus glucosidase",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GB-R3",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GB-R4",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+      "note": "core supported; tissue restriction liver kidney intestine",
+      "scope": "visible source passage; core or gap assessment, not full stoichiometry certification",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R1",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "precursor supported only; exact LDH equation pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R2",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "bypass enzyme supported; exact equation pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R3",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "bypass enzyme supported; exact equation pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R4",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "summary only; individual reverse steps pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R5",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "bypass enzyme supported; exact equation pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R6",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "general reversal supported; exact step pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    },
+    {
+      "id": "P-GNG-R7",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable",
+      "note": "bypass enzyme supported; exact equation pending",
+      "scope": "search excerpt only",
+      "sourcePreviouslyMissing": true
+    }
+  ],
+  "counts": {
+    "reviewed": 40,
+    "sourcePreviouslyMissing": 16
+  },
+  "bank": {
+    "retrieved": true,
+    "shape": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "count": 980
+  },
+  "duplicateCandidates": [
+    [
+      "P-GLY-R1",
+      "P-GS-R1"
+    ],
+    [
+      "P-TCA-R6",
+      "P-ETC-R2"
+    ],
+    [
+      "P-GS-R2",
+      "P-GB-R3"
+    ],
+    [
+      "P-GNG-R7",
+      "P-GB-R4"
+    ]
+  ],
+  "missingMechanism": "glycogenin primer; separate debranching activities",
+  "scope": "No original question semantic validation or full balance/ regulatory audit completed. No graph or baseline edits."
+}
