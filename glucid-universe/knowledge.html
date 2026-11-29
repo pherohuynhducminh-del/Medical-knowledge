@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biochemistry Universe</title><style>body{font:16px system-ui;color:#183344;background:#f1f5f9;margin:0}main{max-width:900px;margin:auto;padding:14px}section,details{background:white;border-radius:12px;padding:14px;margin:10px 0}a{color:#0f766e}button,select,input{font:inherit;padding:10px;max-width:100%;box-sizing:border-box}button{border:1px solid #cbd5e1;background:white;border-radius:8px}summary{cursor:pointer}li{padding:4px}.correct{color:#b91c1c;font-weight:bold}.muted{color:#64748b;font-size:14px}.nav{display:flex;flex-wrap:wrap;gap:12px}label{display:inline-block;margin:5px}h1{font-size:24px}.pathway-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:8px 0}.pathway-row a{background:#ccfbf1;color:#134e4a;padding:6px 9px;border-radius:6px;text-decoration:underline}.lesson-picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:8px;margin:10px 0}.lesson-picker button{text-align:left}.lesson-picker button[aria-pressed="true"]{background:#ccfbf1;border-color:#0f766e}.connection-card{border:1px solid #dbe3ec}.connection-card li p{margin:4px 0 10px}.connection-card summary{font-weight:600}#lesson,#count{scroll-margin-top:12px}.process-lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:12px 0}.process-lane{border:1px solid #cbd5e1;border-radius:10px;padding:10px}.process-lane h3{margin:0 0 10px}.process-lane button{display:block;width:100%;text-align:left;margin:4px 0;padding:7px}.process-lane button[aria-pressed="true"]{background:#0f766e;color:white;border-color:#0f766e}.process-lane .shared-compound{border-color:#0f766e;background:#f0fdfa}.process-substance{padding:6px 8px;background:#f1f5f9;border-radius:6px;font-weight:600}#so-do-qua-trinh{scroll-margin-top:12px}#process-viewer .process-lane[hidden],#process-viewer label[hidden]{display:none}#process-viewer [aria-live]{border-left:3px solid #0f766e;padding-left:12px;margin:10px 0}#process-viewer [aria-live] h3{margin-bottom:5px}</style><main><nav aria-label="Điều hướng Glucid" style="display:flex;flex-wrap:wrap;gap:8px;padding:10px 0"><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;font-weight:bold;background:#ccfbf1;color:#134e4a" href="./knowledge.html" aria-current="page">Tri thức</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./organs-v4.html" >Cơ quan</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./atlas.html" >Atlas</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./guided-v2.html" >Guided Learning</a></nav><h1>Biochemistry Universe</h1><section><label>Chương <select id='subject'><option value='all'>Tất cả</option><option value='glucid'>Glucid</option><option value='lipid'>Lipid</option><option value='protid'>Protid</option><option value='nucleic'>Acid nucleic</option><option value='heme'>Hemoglobin</option><option value='base'>Kiến thức nền</option><option value='integration'>Điều hòa chuyển hóa</option></select></label><a href="#so-do-qua-trinh">Học bằng sơ đồ</a> · <a href="#hoc-cung">Ghép bài và học cùng nhau</a></section><label>Nguồn câu hỏi <select id='source-kind'><option value='all'>Tất cả</option><option value='bank'>Ngân hàng 980</option><option value='assessment'>Lượng giá cuối bài</option></select></label><section id='connections'><h2>Liên kết chuyển hóa</h2><p>Glucose → pyruvat → acetyl-CoA → tổng hợp acid béo / cholesterol; acid béo → beta oxy hóa → acetyl-CoA → Krebs hoặc thể ceton.</p><p>HMP → NADPH → tổng hợp acid béo (HS-0654). Đường phân → dihydroxyaceton phosphat → glycerol-3-phosphat → triglycerid.</p><a href='atlas.html?graph=ppp'>HMP</a> · <a href='?graph=lip-fas'>Tổng hợp acid béo</a> · <a href='?graph=lip-box'>Beta oxy hóa</a> · <a href='?graph=lip-ket'>Thể ceton</a></section><section id="so-do-qua-trinh">
 <h2>Học bằng sơ đồ quá trình</h2>
-<label>Quá trình <select id="process-picker"></select></label>
+<label>Bài có liên quan <select id="process-lesson"></select></label> <label>Sơ đồ <select id="process-picker"></select></label>
 <p class="muted">Bấm một bước để xem chất đầu, sản phẩm và enzyme hoặc cơ chế. Viền xanh nhạt đánh dấu bước dùng chung chất với bước đang chọn.</p>
 <div id="process-viewer"></div></section><section id="hoc-cung">
 <h2>Ghép bài và học cùng nhau</h2>
@@ -1356,6 +1356,365 @@ const jointProcesses = [
         }
       ]
     ]
+  },
+  {
+    "id": "energy-overview",
+    "name": "Dị hóa và đồng hóa · vật chất và năng lượng",
+    "description": "Theo hai dòng song song: carbon từ chất dinh dưỡng đi vào chất trung gian, còn năng lượng thu được giúp tế bào tổng hợp chất mới.",
+    "groups": [
+      "b1-5",
+      "b1-11",
+      "b1-12",
+      "b1-15",
+      "b3-6",
+      "b3-7",
+      "tca"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Glucid, lipid và protid",
+          "label": "Tiêu hóa hoặc thủy phân",
+          "to": "Đường đơn, acid béo và acid amin"
+        },
+        {
+          "from": "Đường đơn, acid béo và acid amin",
+          "label": "Thoái hóa qua các con đường riêng",
+          "to": "Các chất trung gian chuyển hóa"
+        }
+      ],
+      [
+        {
+          "from": "Acetyl-CoA",
+          "label": "Chu trình Krebs",
+          "to": "NADH và FADH₂"
+        },
+        {
+          "from": "NADH và FADH₂",
+          "label": "Chuỗi hô hấp và phosphoryl hóa oxy hóa",
+          "to": "ATP"
+        }
+      ],
+      [
+        {
+          "from": "Đơn vị cấu tạo",
+          "label": "Phản ứng tổng hợp cần năng lượng",
+          "to": "Đại phân tử mới"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "enzyme-control",
+    "name": "Enzym · từ hoạt tính đến điều hòa chuyển hóa",
+    "description": "So sánh thay đổi hoạt tính của enzym đang có với thay đổi lượng enzym do biểu hiện gen.",
+    "groups": [
+      "b2-7",
+      "b2-11",
+      "b2-15",
+      "b14-6",
+      "b14-7",
+      "b11-7"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Apoenzym + cộng tố phù hợp",
+          "label": "Hình thành holoenzym",
+          "to": "Enzym hoạt động"
+        },
+        {
+          "from": "Enzym hoạt động",
+          "label": "Xúc tác chuyển cơ chất",
+          "to": "Sản phẩm"
+        }
+      ],
+      [
+        {
+          "from": "Tín hiệu điều hòa",
+          "label": "Tác động dị lập thể hoặc biến đổi cộng hóa trị",
+          "to": "Hoạt tính enzym đang có thay đổi"
+        },
+        {
+          "from": "Hoạt tính enzym đang có thay đổi",
+          "label": "Đổi tốc độ của bước chuyển hóa",
+          "to": "Dòng chuyển hóa thay đổi"
+        }
+      ],
+      [
+        {
+          "from": "Tín hiệu điều hòa gen",
+          "label": "Thay đổi phiên mã",
+          "to": "Lượng mARN thay đổi"
+        },
+        {
+          "from": "Lượng mARN thay đổi",
+          "label": "Dịch mã và thay mới protein",
+          "to": "Lượng enzym thay đổi"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "glucid-structure",
+    "name": "Liên kết glucid · vì sao glycogen và cellulose khác nhau",
+    "description": "So sánh liên kết và tính phân nhánh của các polymer glucose, rồi nối cấu trúc với cách cơ thể sử dụng.",
+    "groups": [
+      "cl",
+      "di",
+      "poly",
+      "gs",
+      "gb",
+      "dig"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Glucose",
+          "label": "Liên kết α(1→4) và phân nhánh α(1→6)",
+          "to": "Glycogen"
+        },
+        {
+          "from": "Glycogen",
+          "label": "Enzyme phosphorylase và enzyme giải nhánh của cơ thể",
+          "to": "Glucose-1-P và một phần glucose"
+        }
+      ],
+      [
+        {
+          "from": "Glucose",
+          "label": "Liên kết β(1→4)",
+          "to": "Cellulose"
+        },
+        {
+          "from": "Cellulose",
+          "label": "Enzyme tiêu hóa của người không cắt được liên kết này",
+          "to": "Chất xơ"
+        }
+      ],
+      [
+        {
+          "from": "Lactose",
+          "label": "Lactase thủy phân",
+          "to": "Glucose và galactose"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "lipid-balance",
+    "name": "Lipid · tổng hợp, dự trữ và huy động",
+    "description": "Leo theo hai chiều chức năng của mô mỡ: tạo triglycerid để dự trữ và thủy phân triglycerid để cấp nhiên liệu cho mô.",
+    "groups": [
+      "lip-fa",
+      "lip-tg",
+      "lip-fas",
+      "lip-tgm",
+      "lip-org",
+      "lip-box"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Acetyl-CoA bào tương",
+          "label": "Acetyl-CoA carboxylase",
+          "to": "Malonyl-CoA"
+        },
+        {
+          "from": "Malonyl-CoA",
+          "label": "Phức hợp tổng hợp acid béo",
+          "to": "Acid béo"
+        }
+      ],
+      [
+        {
+          "from": "Acid béo + glycerol-3-phosphat",
+          "label": "Hoạt hóa acid béo và ester hóa qua các chất trung gian",
+          "to": "Triglycerid dự trữ"
+        }
+      ],
+      [
+        {
+          "from": "Triglycerid dự trữ",
+          "label": "Lipase thủy phân",
+          "to": "Acid béo và glycerol"
+        },
+        {
+          "from": "Acid béo và glycerol",
+          "label": "Acid béo được hoạt hóa và beta oxy hóa",
+          "to": "Acetyl-CoA"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "protein-turnover",
+    "name": "Protid · từ khẩu phần đến protein của cơ thể",
+    "description": "Theo acid amin từ tiêu hóa, rồi so sánh sử dụng để tổng hợp protein với phần đi vào chuyển hóa.",
+    "groups": [
+      "b6-5",
+      "b6-8",
+      "b11-2",
+      "b11-3",
+      "b11-4",
+      "b11-7"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Protein thức ăn",
+          "label": "Enzym tiêu hóa cắt liên kết peptid",
+          "to": "Peptid ngắn và acid amin"
+        },
+        {
+          "from": "Peptid ngắn và acid amin",
+          "label": "Hấp thu và tiếp tục thủy phân peptid",
+          "to": "Kho acid amin"
+        }
+      ],
+      [
+        {
+          "from": "Kho acid amin",
+          "label": "Gắn acid amin lên tARN",
+          "to": "Aminoacyl-tARN"
+        },
+        {
+          "from": "Aminoacyl-tARN",
+          "label": "Ribosome dịch mã",
+          "to": "Chuỗi polypeptid"
+        },
+        {
+          "from": "Chuỗi polypeptid",
+          "label": "Gấp cuộn và hoàn thiện",
+          "to": "Protein có chức năng"
+        }
+      ],
+      [
+        {
+          "from": "Kho acid amin",
+          "label": "Chuyển amin hoặc khử amin qua các bước tùy acid amin",
+          "to": "Nhóm nitơ và sườn carbon"
+        },
+        {
+          "from": "Nhóm nitơ và sườn carbon",
+          "label": "Nitơ đi vào xử lý ure · carbon vào chuyển hóa",
+          "to": "Urê và các chất trung gian"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rna-compare",
+    "name": "ADN và ARN · từ đơn vị cấu tạo đến nhiệm vụ",
+    "description": "Dựa vào thành phần và liên kết để phân biệt vật liệu di truyền với các dạng ARN dùng trong biểu hiện gen.",
+    "groups": [
+      "b7-2",
+      "b7-3",
+      "b7-4",
+      "b7-5",
+      "b12-8",
+      "b11-7"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Base + đường pentose",
+          "label": "Tạo liên kết N-glycosid",
+          "to": "Nucleosid"
+        },
+        {
+          "from": "Nucleosid",
+          "label": "Gắn phosphat",
+          "to": "Nucleotid"
+        },
+        {
+          "from": "Nucleotid",
+          "label": "Liên kết phosphodiester trong mạch",
+          "to": "Polynucleotid"
+        }
+      ],
+      [
+        {
+          "from": "ADN mạch khuôn",
+          "label": "Phiên mã",
+          "to": "ARN"
+        },
+        {
+          "from": "ARN",
+          "label": "mARN làm khuôn tại ribosome",
+          "to": "Chuỗi polypeptid"
+        }
+      ],
+      [
+        {
+          "from": "Acid amin + tARN",
+          "label": "Hoạt hóa acid amin và gắn lên tARN",
+          "to": "Aminoacyl-tARN"
+        },
+        {
+          "from": "Aminoacyl-tARN",
+          "label": "Đọc codon tương ứng tại ribosome",
+          "to": "Chuỗi polypeptid"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "jaundice-study",
+    "name": "Vàng da · theo dấu vị trí gián đoạn",
+    "description": "Dùng ba vị trí trên đường bilirubin để hiểu khác biệt giữa tăng tạo, giảm xử lý tại gan và cản trở dòng mật.",
+    "groups": [
+      "b13-2",
+      "b13-3",
+      "b13-4",
+      "b13-6",
+      "b13-7"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Hem bị thoái hóa",
+          "label": "Qua biliverdin",
+          "to": "Bilirubin tự do"
+        },
+        {
+          "from": "Bilirubin tự do",
+          "label": "Vận chuyển gắn albumin đến gan",
+          "to": "Bilirubin tại gan"
+        },
+        {
+          "from": "Bilirubin tại gan",
+          "label": "Liên hợp glucuronid",
+          "to": "Bilirubin liên hợp"
+        },
+        {
+          "from": "Bilirubin liên hợp",
+          "label": "Bài tiết vào mật và xuống ruột",
+          "to": "Bilirubin liên hợp trong ruột"
+        }
+      ],
+      [
+        {
+          "from": "Tăng thoái hóa hồng cầu",
+          "label": "Tăng lượng bilirubin đưa đến gan",
+          "to": "Bilirubin tự do tăng"
+        }
+      ],
+      [
+        {
+          "from": "Rối loạn chức năng tế bào gan",
+          "label": "Khả năng xử lý hoặc bài tiết bilirubin thay đổi",
+          "to": "Có thể tăng cả hai phân đoạn"
+        }
+      ],
+      [
+        {
+          "from": "Cản trở dòng mật",
+          "label": "Bilirubin liên hợp khó đi xuống ruột",
+          "to": "Bilirubin liên hợp tăng trong máu"
+        }
+      ]
+    ]
   }
 ];
 function processFromGroup(group) {
@@ -1368,6 +1727,7 @@ function processFromGroup(group) {
 function buildProcessViewer() {
   const panel = $('process-viewer');
   const picker = $('process-picker');
+  const lessonPicker = $('process-lesson');
   const groupsWithSteps = D.groups.filter(group =>
     (group.steps?.length || group.flow?.length) &&
     !['b3-9', 'b3-12', 'b3-13', 'b3-14', 'b3-15', 'b3-16'].includes(group.id)
@@ -1376,6 +1736,9 @@ function buildProcessViewer() {
   const desc = add(panel, 'p', '');
   const controls = add(panel, 'div', '');
   controls.className = 'nav';
+  const previousMap = add(controls, 'button', 'Quay lại sơ đồ trước');
+  previousMap.disabled = true;
+  const trail = [];
   const backward = add(controls, 'button', 'Bước trước');
   const forward = add(controls, 'button', 'Bước tiếp');
   const branchLabel = add(controls, 'label', 'Nhánh ');
@@ -1399,14 +1762,29 @@ function buildProcessViewer() {
   let laneIndex = 0;
   let stepIndex = 0;
 
-  for (const [label, list] of [
-    ['Quá trình xuyên bài', jointProcesses],
-    ['Quá trình theo nhóm', groupsWithSteps]
-  ]) {
-    const group = add(picker, 'optgroup', '');
-    group.label = label;
-    for (const { id, name } of list) option(group, id, name);
+  const lessonsByGroup = new Map(D.groups.map(group => [group.id, new Set()]));
+  for (const row of D.rows) lessonsByGroup.get(row.group).add(questionLesson.get(row.id));
+  const lessonsByMap = new Map([...maps.values()].map(map => [
+    map.id, new Set(map.groups.flatMap(group => [...lessonsByGroup.get(group)]))
+  ]));
+  option(lessonPicker, '', 'Cả 14 bài');
+  for (const lesson of D.objectives) option(lessonPicker, String(lesson.lesson), 'B' + lesson.lesson + ' · ' + lesson.title);
+
+  function refreshMapOptions() {
+    const lesson = Number(lessonPicker.value);
+    picker.replaceChildren();
+    for (const [label, list] of [
+      ['Quá trình xuyên bài', jointProcesses],
+      ['Quá trình theo nhóm', groupsWithSteps]
+    ]) {
+      const matching = list.filter(({ id }) => !lesson || lessonsByMap.get(id).has(lesson));
+      if (!matching.length) continue;
+      const group = add(picker, 'optgroup', '');
+      group.label = label;
+      for (const { id, name } of matching) option(group, id, name);
+    }
   }
+  refreshMapOptions();
 
   function drawProgress() {
     const step = current.lanes[laneIndex][stepIndex];
@@ -1448,9 +1826,18 @@ function buildProcessViewer() {
     }
   }
 
-  function openMap(id, scroll = false, lane = 0, step = 0) {
-    current = maps.get(id);
-    if (!current) return;
+  function openMap(id, scroll = false, lane = 0, step = 0, remember = true) {
+    const target = maps.get(id);
+    if (!target) return;
+    if (current && remember && current !== target) {
+      trail.push({ id: current.id, lane: laneIndex, step: stepIndex, lesson: lessonPicker.value });
+    }
+    current = target;
+    if (lessonPicker.value && !lessonsByMap.get(id).has(Number(lessonPicker.value))) {
+      lessonPicker.value = '';
+      refreshMapOptions();
+    }
+    previousMap.disabled = trail.length === 0;
     picker.value = id;
     laneIndex = lane;
     stepIndex = step;
@@ -1494,6 +1881,18 @@ function buildProcessViewer() {
   forward.onclick = () => { stepIndex += 1; drawProgress(); };
   focus.onchange = drawProgress;
   picker.onchange = () => openMap(picker.value);
+  lessonPicker.onchange = () => {
+    refreshMapOptions();
+    const next = picker.options[0];
+    if (next) openMap(lessonsByMap.get(current.id).has(Number(lessonPicker.value)) || !lessonPicker.value
+      ? current.id : next.value);
+  };
+  previousMap.onclick = () => {
+    const { id, lane, step, lesson } = trail.pop();
+    lessonPicker.value = lesson;
+    refreshMapOptions();
+    openMap(id, false, lane, step, false);
+  };
   const requested = params.get('process');
   openMap(maps.has(requested) ? requested : 'gng-joint');
   return openMap;
@@ -1594,7 +1993,9 @@ function createIntegratedStudy() {
       'Hemoglobin và oxy': 'oxygen-joint',
       'Bilirubin và gan': 'bile-joint',
       'Chuyển hóa khi ăn và khi đói': 'fed-fast',
-      'Cấu trúc lipid, tiêu hóa và vận chuyển': 'lipid-transport'
+      'Cấu trúc lipid, tiêu hóa và vận chuyển': 'lipid-transport',
+      'Đơn vị cấu tạo của sinh phân tử': 'protein-turnover',
+      'Xúc tác và điều hòa enzym': 'enzyme-control'
     }[connection.name];
     if (mapForConnection) {
       const open = add(detail, 'button', 'Học trên sơ đồ quá trình');
