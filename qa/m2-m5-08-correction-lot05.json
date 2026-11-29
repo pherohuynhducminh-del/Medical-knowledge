@@ -1,0 +1,689 @@
+{
+  "parent": "c6460b85cd2d839883c40047aa541f0f2209e0f8",
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "patches": [
+    {
+      "id": "P-KET-R1",
+      "before": {
+        "id": "P-KET-R1",
+        "inputs": [
+          "G-8"
+        ],
+        "outputs": [
+          "K-acetoacetyl-coa"
+        ],
+        "catalyst": "K-thiolase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "A": 2
+        },
+        "outputs": {
+          "B": 1,
+          "CoA": 1
+        },
+        "note": "ACAT1 candidate; mitochondrial"
+      },
+      "residual": {},
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289363/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694619/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-KET-R2",
+      "before": {
+        "id": "P-KET-R2",
+        "inputs": [
+          "K-acetoacetyl-coa",
+          "G-8",
+          "K-h2o"
+        ],
+        "outputs": [
+          "K-hmg-coa",
+          "K-coa-sh"
+        ],
+        "catalyst": "K-hmg-coa-synthase-2",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "A": 1,
+          "B": 1,
+          "W": 1
+        },
+        "outputs": {
+          "HMG": 1,
+          "CoA": 1,
+          "H": 1
+        },
+        "note": "HMGCS2 matrix"
+      },
+      "residual": {},
+      "evidence": [
+        "https://www.rhea-db.org/rhea/10188"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-KET-R3",
+      "before": {
+        "id": "P-KET-R3",
+        "inputs": [
+          "K-hmg-coa"
+        ],
+        "outputs": [
+          "K-acetoacetat",
+          "G-8"
+        ],
+        "catalyst": "K-hmg-coa-lyase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "HMG": 1
+        },
+        "outputs": {
+          "AcAc": 1,
+          "A": 1
+        },
+        "note": "HMGCL matrix"
+      },
+      "residual": {},
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289363/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694619/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-KET-R4",
+      "before": {
+        "id": "P-KET-R4",
+        "inputs": [
+          "K-acetoacetat",
+          "G-27"
+        ],
+        "outputs": [
+          "K-beta-hydroxybutyrat",
+          "K-nad-"
+        ],
+        "catalyst": "K-beta-hydroxybutyrate-dehydrogenase",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "AcAc": 1,
+          "NADH": 1,
+          "H": 1
+        },
+        "outputs": {
+          "BHB": 1,
+          "NAD": 1
+        },
+        "note": "BDH1 reversible; proton convention test"
+      },
+      "residual": {},
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289363/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694619/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-KET-R5",
+      "before": {
+        "id": "P-KET-R5",
+        "inputs": [
+          "K-acetoacetat"
+        ],
+        "outputs": [
+          "K-aceton",
+          "K-co2"
+        ],
+        "catalyst": null,
+        "kind": "spontaneous_decarboxylation",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "AcAc": 1,
+          "H": 1
+        },
+        "outputs": {
+          "Acetone": 1,
+          "CO2": 1
+        },
+        "note": "spontaneous decarboxylation"
+      },
+      "residual": {},
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289363/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694619/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-KET-R6",
+      "before": {
+        "id": "P-KET-R6",
+        "inputs": [
+          "K-acetoacetat",
+          "G-16"
+        ],
+        "outputs": [
+          "K-acetoacetyl-coa",
+          "K-succinat"
+        ],
+        "catalyst": "K-scot",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "AcAc": 1,
+          "SucCoA": 1
+        },
+        "outputs": {
+          "B": 1,
+          "Suc": 1
+        },
+        "note": "SCOT extrahepatic mitochondria; hepatocytes lack physiologically significant SCOT"
+      },
+      "residual": {},
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289363/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694619/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-KET-R7",
+      "before": {
+        "id": "P-KET-R7",
+        "inputs": [
+          "K-acetoacetyl-coa",
+          "K-coa-sh"
+        ],
+        "outputs": [
+          "G-8"
+        ],
+        "catalyst": "K-thiolase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "inputs": {
+          "B": 1,
+          "CoA": 1
+        },
+        "outputs": {
+          "A": 2
+        },
+        "note": "thiolase; reverse of condensation"
+      },
+      "residual": {},
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289363/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9694619/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-CHOL-R1",
+      "before": {
+        "id": "P-CHOL-R1",
+        "inputs": [
+          "G-8"
+        ],
+        "outputs": [
+          "K-acetoacetyl-coa"
+        ],
+        "catalyst": "K-thiolase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": {
+          "A": 2
+        },
+        "outputs": {
+          "B": 1,
+          "CoA": 1
+        },
+        "note": "cytosolic thiolase; do not merge enzyme context"
+      },
+      "residual": {},
+      "evidence": [],
+      "status": "candidate"
+    },
+    {
+      "id": "P-CHOL-R2",
+      "before": {
+        "id": "P-CHOL-R2",
+        "inputs": [
+          "K-acetoacetyl-coa",
+          "G-8"
+        ],
+        "outputs": [
+          "K-hmg-coa"
+        ],
+        "catalyst": "K-hmg-coa-synthase-1",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": {
+          "A": 1,
+          "B": 1,
+          "W": 1
+        },
+        "outputs": {
+          "HMG": 1,
+          "CoA": 1,
+          "H": 1
+        },
+        "note": "HMGCS1 cytosol"
+      },
+      "residual": {},
+      "evidence": [
+        "https://www.rhea-db.org/rhea/10188"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-CHOL-R3",
+      "before": {
+        "id": "P-CHOL-R3",
+        "inputs": [
+          "K-hmg-coa",
+          "G-4"
+        ],
+        "outputs": [
+          "K-mevalonat"
+        ],
+        "catalyst": "G-140",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": {
+          "HMG": 1,
+          "NADPH": 2,
+          "H": 2
+        },
+        "outputs": {
+          "Mev": 1,
+          "CoA": 1,
+          "NADP": 2
+        },
+        "note": "HMGCR ER cytosolic domain; exact source pending"
+      },
+      "residual": {},
+      "evidence": [],
+      "status": "candidate"
+    },
+    {
+      "id": "P-CHOL-R4",
+      "before": {
+        "id": "P-CHOL-R4",
+        "inputs": [
+          "K-mevalonat"
+        ],
+        "outputs": [
+          "K-squalen"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "summary: mevalonate→IPP/DMAPP→FPP→squalene; 6 mevalonate per squalene"
+      },
+      "residual": null,
+      "evidence": [],
+      "status": "candidate"
+    },
+    {
+      "id": "P-CHOL-R5",
+      "before": {
+        "id": "P-CHOL-R5",
+        "inputs": [
+          "K-squalen"
+        ],
+        "outputs": [
+          "G-11"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "summary: squalene→oxidosqualene→lanosterol→cholesterol; not elementary"
+      },
+      "residual": null,
+      "evidence": [],
+      "status": "candidate"
+    },
+    {
+      "id": "P-TG-R1",
+      "before": {
+        "id": "P-TG-R1",
+        "inputs": [
+          "K-glycerol-3-p",
+          "K-fatty-acyl-coa"
+        ],
+        "outputs": [
+          "K-phosphatidat"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "G3P + 2 acyl-CoA → phosphatidate + 2 CoA; split GPAT then AGPAT"
+      },
+      "residual": null,
+      "evidence": [
+        "https://journals.physiology.org/doi/10.1152/physrev.00024.2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3837458/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-TG-R2",
+      "before": {
+        "id": "P-TG-R2",
+        "inputs": [
+          "K-phosphatidat"
+        ],
+        "outputs": [
+          "K-diacylglycerol"
+        ],
+        "catalyst": "K-phosphatidate-phosphatase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "phosphatidate + water → DAG + phosphate; lipin"
+      },
+      "residual": null,
+      "evidence": [
+        "https://journals.physiology.org/doi/10.1152/physrev.00024.2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3837458/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-TG-R3",
+      "before": {
+        "id": "P-TG-R3",
+        "inputs": [
+          "K-diacylglycerol",
+          "K-fatty-acyl-coa"
+        ],
+        "outputs": [
+          "G-10"
+        ],
+        "catalyst": "K-dgat",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "DAG + acyl-CoA → TAG + CoA; DGAT1/2"
+      },
+      "residual": null,
+      "evidence": [
+        "https://journals.physiology.org/doi/10.1152/physrev.00024.2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3837458/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-TG-R4",
+      "before": {
+        "id": "P-TG-R4",
+        "inputs": [
+          "G-10"
+        ],
+        "outputs": [
+          "K-diacylglycerol",
+          "G-9"
+        ],
+        "catalyst": "K-atgl",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "TAG + water → DAG + fatty acid; ATGL"
+      },
+      "residual": null,
+      "evidence": [
+        "https://journals.physiology.org/doi/10.1152/physrev.00024.2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3837458/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-TG-R5",
+      "before": {
+        "id": "P-TG-R5",
+        "inputs": [
+          "K-diacylglycerol"
+        ],
+        "outputs": [
+          "K-monoacylglycerol",
+          "G-9"
+        ],
+        "catalyst": "K-hsl",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "DAG + water → MAG + fatty acid; HSL"
+      },
+      "residual": null,
+      "evidence": [
+        "https://journals.physiology.org/doi/10.1152/physrev.00024.2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3837458/"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "P-TG-R6",
+      "before": {
+        "id": "P-TG-R6",
+        "inputs": [
+          "K-monoacylglycerol"
+        ],
+        "outputs": [
+          "G-124",
+          "G-9"
+        ],
+        "catalyst": "K-monoacylglycerol-lipase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "inputs": null,
+        "outputs": null,
+        "note": "MAG + water → glycerol + fatty acid; MGL"
+      },
+      "residual": null,
+      "evidence": [
+        "https://journals.physiology.org/doi/10.1152/physrev.00024.2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3837458/"
+      ],
+      "status": "candidate"
+    }
+  ],
+  "formulaRoster": {
+    "A": [
+      "C23H34N7O17P3S",
+      -4,
+      57288
+    ],
+    "B": [
+      "C25H36N7O18P3S",
+      -4,
+      57286
+    ],
+    "HMG": [
+      "C27H39N7O20P3S",
+      -5,
+      43074
+    ],
+    "CoA": [
+      "C21H32N7O16P3S",
+      -4,
+      57287
+    ],
+    "W": [
+      "H2O",
+      0,
+      15377
+    ],
+    "H": [
+      "H",
+      1,
+      15378
+    ],
+    "AcAc": [
+      "C4H5O3",
+      -1
+    ],
+    "BHB": [
+      "C4H7O3",
+      -1
+    ],
+    "NADH": [
+      "C21H27N7O14P2",
+      -2
+    ],
+    "NAD": [
+      "C21H26N7O14P2",
+      -1
+    ],
+    "Acetone": [
+      "C3H6O",
+      0
+    ],
+    "CO2": [
+      "CO2",
+      0
+    ],
+    "SucCoA": [
+      "C25H35N7O19P3S",
+      -5
+    ],
+    "Suc": [
+      "C4H4O4",
+      -2
+    ],
+    "NADPH": [
+      "C21H27N7O17P3",
+      -4
+    ],
+    "NADP": [
+      "C21H26N7O17P3",
+      -3
+    ],
+    "Mev": [
+      "C6H11O4",
+      -1
+    ]
+  },
+  "rosterProvenance": "first six species direct Rhea 10188; remainder editorial; ChEBI neutral acetoacetyl-CoA 15345 independently confirms conjugate base 57286, not interchangeable",
+  "chebiSource": "https://www.ebi.ac.uk/chebi/CHEBI%3A2392",
+  "duplicates": [
+    [
+      "P-KET-R1",
+      "P-CHOL-R1",
+      "same chemistry; distinct context"
+    ],
+    [
+      "P-KET-R2",
+      "P-CHOL-R2",
+      "RHEA:10188; distinct isoenzyme"
+    ],
+    [
+      "P-KET-R1",
+      "P-KET-R7",
+      "reverse reaction"
+    ]
+  ],
+  "regulation": {
+    "ketogenesis": "insulin suppresses substrate supply and HMGCS2 transcription",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8922216/"
+  },
+  "closedBacklog": [],
+  "priorBacklog": "Lot01–04 unchanged; not independently resolved",
+  "limitations": "TG and cholesterol summaries not machine-balanced; direct cholesterol source pending; all residuals retained; no graph edits"
+}
