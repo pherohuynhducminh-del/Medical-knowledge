@@ -2914,6 +2914,126 @@ function createBankStudy() {
   };
 }
 
+const preciseProcessLinks = {
+  "b12-carbon-clinical:0:1": [
+    {
+      "id": "tca",
+      "lane": 0,
+      "step": 4,
+      "label": "Succinyl-CoA từ nhánh vitamin B12 đi vào đoạn tạo succinat của Krebs"
+    }
+  ],
+  "tca:0:4": [
+    {
+      "id": "b12-carbon-clinical",
+      "lane": 0,
+      "step": 1,
+      "label": "Xem nguồn succinyl-CoA từ nhánh vitamin B12"
+    }
+  ],
+  "b12-carbon-clinical:0:2": [
+    {
+      "id": "tca",
+      "lane": 0,
+      "step": 4,
+      "label": "Xem phản ứng succinyl-CoA synthetase trong Krebs"
+    }
+  ],
+  "urea-joint:1:0": [
+    {
+      "id": "tca",
+      "lane": 0,
+      "step": 6,
+      "label": "Fumarat từ chu trình urê có thể đi qua malat"
+    }
+  ],
+  "tca:0:6": [
+    {
+      "id": "urea-joint",
+      "lane": 1,
+      "step": 0,
+      "label": "Xem fumarat được tạo ở bước nào của chu trình urê"
+    }
+  ],
+  "heme-joint:0:0": [
+    {
+      "id": "tca",
+      "lane": 0,
+      "step": 3,
+      "label": "Xem bước tạo succinyl-CoA cung cấp tiền chất cho tổng hợp hem"
+    }
+  ],
+  "tca:0:3": [
+    {
+      "id": "heme-joint",
+      "lane": 0,
+      "step": 0,
+      "label": "Xem succinyl-CoA đi vào tổng hợp hem"
+    }
+  ],
+  "heme-joint:2:4": [
+    {
+      "id": "uronate-joint",
+      "lane": 0,
+      "step": 2,
+      "label": "Theo nhánh tạo UDP-glucuronat dùng để liên hợp bilirubin"
+    },
+    {
+      "id": "jaundice-study",
+      "lane": 0,
+      "step": 2,
+      "label": "Xem vị trí liên hợp trong sơ đồ vàng da"
+    }
+  ],
+  "uronate-joint:0:2": [
+    {
+      "id": "heme-joint",
+      "lane": 2,
+      "step": 4,
+      "label": "Theo UDP-glucuronat sang bước liên hợp bilirubin"
+    }
+  ],
+  "jaundice-study:0:2": [
+    {
+      "id": "heme-joint",
+      "lane": 2,
+      "step": 4,
+      "label": "Xem liên hợp bilirubin trong sơ đồ chuyển hóa hem"
+    }
+  ],
+  "heme-joint:2:5": [
+    {
+      "id": "jaundice-study",
+      "lane": 3,
+      "step": 0,
+      "label": "Đối chiếu với nhánh tắc mật làm cản dòng bilirubin liên hợp"
+    }
+  ],
+  "jaundice-study:3:0": [
+    {
+      "id": "heme-joint",
+      "lane": 2,
+      "step": 5,
+      "label": "Xem đường bình thường từ mật đến ruột"
+    }
+  ],
+  "gng-joint:0:0": [
+    {
+      "id": "cori-alanine",
+      "lane": 0,
+      "step": 2,
+      "label": "Theo lactat từ cơ về gan trong chu trình Cori"
+    }
+  ],
+  "cori-alanine:0:2": [
+    {
+      "id": "gng-joint",
+      "lane": 0,
+      "step": 0,
+      "label": "Mở bước lactat về pyruvat trong tân tạo glucose"
+    }
+  ]
+};
 function buildProcessViewer() {
   const panel = $('process-viewer');
   const picker = $('process-picker');
@@ -2925,6 +3045,7 @@ function buildProcessViewer() {
   controls.className = 'nav';
   const previousMap = add(controls, 'button', 'Quay lại sơ đồ trước');
   previousMap.disabled = true;
+  const atlasLink = add(controls, 'a', 'Xem vị trí trong Atlas');
   const resumeQuestion = add(controls, 'a', 'Quay lại câu đang làm');
   resumeQuestion.href = '#bank-active-question';
   resumeQuestion.hidden = true;
@@ -2992,6 +3113,12 @@ function buildProcessViewer() {
 
   function drawProgress() {
     const step = current.lanes[laneIndex][stepIndex];
+    const lessons = lessonsByMap.get(current.id);
+    const requestedLesson = Number(params.get('lesson'));
+    const contextLesson = lessons.has(requestedLesson) ? requestedLesson : [...lessons][0];
+    atlasLink.href = './atlas.html?' + new URLSearchParams({
+      lesson: contextLesson || 9, backProcess: current.id, backLane: laneIndex, backStep: stepIndex
+    }) + '#atlas-bai';
     drawClinicalStep(step);
     backward.disabled = stepIndex === 0;
     forward.disabled = stepIndex === current.lanes[laneIndex].length - 1;
@@ -3012,11 +3139,16 @@ function buildProcessViewer() {
       ' · Bước ' + (stepIndex + 1) + '/' + current.lanes[laneIndex].length);
     if (step.regulation) add(detail, 'p', step.regulation);
     continuation.replaceChildren();
+    const direct = preciseProcessLinks[current.id + ':' + laneIndex + ':' + stepIndex] || [];
+    for (const target of direct) {
+      const jump = add(continuation, 'button', target.label);
+      jump.onclick = () => openMap(target.id, true, target.lane, target.step);
+    }
     const compounds = [step.to, step.from];
     const keys = new Set(compounds.map(compoundKey));
     const next = [];
     for (const map of jointProcesses) {
-      if (map.id === current.id) continue;
+      if (map.id === current.id || direct.some(target => target.id === map.id)) continue;
       const matches = s => keys.has(compoundKey(s.from)) || keys.has(compoundKey(s.to));
       const lane = map.lanes.findIndex(steps => steps.some(matches));
       if (lane >= 0) {
@@ -3149,7 +3281,12 @@ function buildProcessViewer() {
     openMap(id, false, lane, step, false);
   };
   const requested = params.get('process');
-  openMap(maps.has(requested) ? requested : 'gng-joint');
+  const initial = maps.get(requested) || maps.get('gng-joint');
+  const requestedLane = Number(params.get('lane'));
+  const initialLane = Number.isInteger(requestedLane) && initial.lanes[requestedLane] ? requestedLane : 0;
+  const requestedStep = Number(params.get('step'));
+  const initialStep = Number.isInteger(requestedStep) && initial.lanes[initialLane][requestedStep] ? requestedStep : 0;
+  openMap(initial.id, false, initialLane, initialStep);
   const clinical = clinicalCases.find(item => item.id === params.get('clinical'));
   if (clinical) openClinicalCase(clinical);
   return openMap;
