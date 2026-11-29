@@ -1307,7 +1307,13 @@
               "node": "org-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Không điều trị thiếu máu này.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -1318,7 +1324,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Không phải thuốc hạ đường huyết.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -1329,7 +1341,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Không phải thuốc trị loét.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -1340,7 +1358,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Glycosid tim có ứng dụng chọn lọc trong suy tim.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -1593,7 +1617,13 @@
               "node": "poly-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-iodine",
+            "relation": "individual contextual explanation",
+            "note": "Đảo màu tinh bột và glycogen.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -1617,7 +1647,13 @@
               "node": "poly-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-iodine",
+            "relation": "individual contextual explanation",
+            "note": "Phù hợp bảng màu nguồn.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -1641,7 +1677,13 @@
               "node": "poly-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-iodine",
+            "relation": "individual contextual explanation",
+            "note": "Sai màu cả ba.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -1652,7 +1694,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-iodine",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose không cho màu xanh tím.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -1682,7 +1730,13 @@
               "node": "poly-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-starch",
+            "relation": "individual contextual explanation",
+            "note": "Đảo tỷ lệ và cấu trúc.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -1702,7 +1756,13 @@
               "node": "poly-n10"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-starch",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose và dextrin không phải hai phân đoạn tinh bột.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -1722,7 +1782,13 @@
               "node": "poly-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-starch",
+            "relation": "individual contextual explanation",
+            "note": "Đúng tỷ lệ gần đúng và liên kết.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -1742,7 +1808,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-starch",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen là glucan dự trữ động vật.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -1768,7 +1840,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Không hấp thu cellulose nguyên vẹn.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -1784,7 +1862,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen mới là dạng dự trữ.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -1808,7 +1892,13 @@
               "node": "dig-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose không được tiêu hóa như tinh bột.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -1824,7 +1914,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Đúng về thiếu cellulase; chất xơ hỗ trợ đại tiện.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -1854,7 +1950,13 @@
               "node": "poly-n11"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dextran",
+            "relation": "individual contextual explanation",
+            "note": "Dextran phù hợp, lưu ý lỗi thuật ngữ dextrin.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -1865,7 +1967,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dextran",
+            "relation": "individual contextual explanation",
+            "note": "Inulin là fructan.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -1881,7 +1989,13 @@
               "node": "poly-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dextran",
+            "relation": "individual contextual explanation",
+            "note": "Amylose là thành phần tinh bột.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -1897,7 +2011,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dextran",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose là glucan cấu trúc.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -1923,7 +2043,13 @@
               "node": "gag-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Hyaluronan thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -1955,7 +2081,13 @@
               "node": "org-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen là glucan thuần, đáp án ngoại trừ.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -1966,7 +2098,13 @@
             "group": "gag"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Chondroitin sulfate thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -1982,7 +2120,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Heparin thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -2212,7 +2356,13 @@
               "node": "dig-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Maltose có thể là trung gian, không phải cuối cùng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -2228,7 +2378,13 @@
               "node": "poly-n10"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Dextrin là chuỗi ngắn trung gian.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -2244,7 +2400,13 @@
               "node": "poly-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Amylopectin là polymer riêng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -2260,7 +2422,13 @@
               "node": "poly-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Glucose là monomer cuối.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -2286,7 +2454,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Heparin là GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -2302,7 +2476,13 @@
               "node": "gag-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Proteoglycan là phức hợp, không đồng nghĩa GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -2318,7 +2498,13 @@
               "node": "gag-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Glycosaminoglycan là tên nhóm.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -2334,7 +2520,13 @@
               "node": "gag-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Hyaluronan là GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -2380,7 +2572,13 @@
               "node": "gal-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Galactose không phải dạng dự trữ chính.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -2396,7 +2594,13 @@
               "node": "role-n10"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose không được dự trữ trong cơ.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -2420,7 +2624,13 @@
               "node": "org-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen cần phục hồi sau vận động.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -2440,7 +2650,13 @@
               "node": "pol-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Sorbitol không phải glucan dự trữ.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -2466,7 +2682,13 @@
               "node": "role-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen là polymer dự trữ.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -2494,7 +2716,13 @@
               "node": "pol-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Fructose không phải đường tự do chủ yếu trong máu.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -2514,7 +2742,13 @@
               "node": "dig-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Sucrose không lưu hành chủ yếu.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -2530,7 +2764,13 @@
               "node": "role-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Glucose là đường máu chính.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -2685,7 +2925,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Mệnh đề 1 sai vì amylose không phân nhánh kiểu amylopectin.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -2696,7 +2942,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Mệnh đề 2 đúng về mức phân nhánh.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -2707,7 +2959,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Không thể cả hai đúng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -2718,7 +2976,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Mệnh đề 2 không sai.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -2827,7 +3091,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Có thể làm chậm dẫn truyền AV, không phải mục tiêu ức chế hoàn toàn.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -2859,7 +3129,13 @@
               "node": "org-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Không tác dụng chính qua thủy phân glycogen.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -2870,7 +3146,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Không phải cơ chế hạ đường huyết.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -2881,7 +3163,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-cardiac",
+            "relation": "individual contextual explanation",
+            "note": "Tăng lực co cơ tim là tác dụng inotropic dương.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -3129,7 +3417,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Heparin không là thành phần nâng đỡ chính của thực vật.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -3145,7 +3439,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose tạo thành vách thực vật.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -3165,7 +3465,13 @@
               "node": "dig-n6"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Lactose là disacarid.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -3181,7 +3487,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen là glucan dự trữ động vật.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -3345,7 +3657,13 @@
               "node": "role-n12"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Glucose là cơ chất chuyển hóa.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -3356,7 +3674,13 @@
             "group": "role"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Không phải vitamin.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -3372,7 +3696,13 @@
               "node": "org-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Có trong máu người.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -3388,7 +3718,13 @@
               "node": "role-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Gan chuyển hóa glucose.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -3561,7 +3897,13 @@
               "node": "dig-n6"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-nucleic",
+            "relation": "individual contextual explanation",
+            "note": "Hai disacarid không phải đường cấu tạo acid nucleic.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -3577,7 +3919,13 @@
               "node": "role-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-nucleic",
+            "relation": "individual contextual explanation",
+            "note": "Hai hexose không phải pentose acid nucleic.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -3597,7 +3945,13 @@
               "node": "role-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-nucleic",
+            "relation": "individual contextual explanation",
+            "note": "Ribose và deoxyribose đúng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -3629,7 +3983,13 @@
               "node": "pol-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-nucleic",
+            "relation": "individual contextual explanation",
+            "note": "Hai hexose không phải đường cấu tạo acid nucleic.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -4271,7 +4631,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose là cấu trúc thực vật.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -4287,7 +4653,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen đúng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -4303,7 +4675,13 @@
               "node": "gag-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Pectin thuộc polysacarid thực vật.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -4319,7 +4697,13 @@
               "node": "poly-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Tinh bột dự trữ thực vật.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -4591,7 +4975,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose không phân nhánh.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -4611,7 +5001,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Cả hai có nhánh α1→6.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -4631,7 +5027,13 @@
               "node": "poly-n10"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose không phân nhánh.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -4651,7 +5053,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Amylose chủ yếu mạch thẳng.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -4672,7 +5080,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Amylase không thủy phân cellulose.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -4683,7 +5097,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose không có tính tan và màu iod nêu trên.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -4694,7 +5114,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Cellulase thủy phân được nhưng cellulose không tan trong nước.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -4705,7 +5131,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Phù hợp tính chất nguồn.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -4878,7 +5310,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glycoside",
+            "relation": "individual contextual explanation",
+            "note": "Đây là ester phosphat.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -4894,7 +5332,13 @@
               "node": "test-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glycoside",
+            "relation": "individual contextual explanation",
+            "note": "Đây là phức iod.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -4914,7 +5358,13 @@
               "node": "gng-n14"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glycoside",
+            "relation": "individual contextual explanation",
+            "note": "Amin không tạo peptide với đường theo mô tả.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -4934,7 +5384,13 @@
               "node": "der-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glycoside",
+            "relation": "individual contextual explanation",
+            "note": "Aglycon có nhóm nhận phù hợp tạo O-glycosid.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -5385,7 +5841,13 @@
               "node": "org-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Gan và cơ đúng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -5405,7 +5867,13 @@
               "node": "org-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Không phải hai kho dự trữ chính.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -5416,7 +5884,13 @@
             "group": "role"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Không phải hai kho dự trữ chính.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -5427,7 +5901,13 @@
             "group": "role"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fuel",
+            "relation": "individual contextual explanation",
+            "note": "Không phải hai kho dự trữ glycogen chính.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -5599,7 +6079,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Liên kết β không phải cấu trúc glycogen.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -5610,7 +6096,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Đúng α1→4 và α1→6.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -5621,7 +6113,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Sai vị trí liên kết.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -5641,7 +6139,13 @@
               "node": "gng-n14"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Không phải liên kết giữa các gốc glucose.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -5893,7 +6397,13 @@
               "node": "poly-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "β không mô tả liên kết polymer glycogen.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -5909,7 +6419,13 @@
               "node": "poly-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Gốc α-D-glucose phù hợp.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -5945,7 +6461,13 @@
               "node": "gal-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Galactose không phải monomer glycogen.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -5977,7 +6499,13 @@
               "node": "pol-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Fructose không phải monomer glycogen.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -11986,7 +12514,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose và tinh bột không thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -12002,7 +12536,13 @@
               "node": "gag-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Glycogen và cellulose không thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -12018,7 +12558,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Tinh bột không thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -12038,7 +12584,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Cả ba thuộc GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -12068,7 +12620,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Amylose chủ yếu thẳng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -12088,7 +12646,13 @@
               "node": "poly-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose thẳng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -12108,7 +12672,13 @@
               "node": "poly-n10"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Cellulose thẳng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -12128,7 +12698,13 @@
               "node": "poly-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-branch",
+            "relation": "individual contextual explanation",
+            "note": "Cả hai phân nhánh.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -12243,7 +12819,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Sai độ tan và màu iod.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -12254,7 +12836,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Phù hợp tính chất cellulose.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -12265,7 +12853,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Amylase không thủy phân cellulose.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -12276,7 +12870,13 @@
             "group": "poly"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-fiber",
+            "relation": "individual contextual explanation",
+            "note": "Cellulase có thể thủy phân nhưng cellulose không tan.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -12450,7 +13050,13 @@
               "node": "poly-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Amylopectin là polymer riêng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -12466,7 +13072,13 @@
               "node": "poly-n10"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Dextrin không phải sản phẩm cuối.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -12482,7 +13094,13 @@
               "node": "poly-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Glucose đúng.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -12502,7 +13120,13 @@
               "node": "dig-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-storage",
+            "relation": "individual contextual explanation",
+            "note": "Maltose chưa phải thủy phân hoàn toàn.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -12528,7 +13152,13 @@
               "node": "gag-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Hyaluronan là GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 1,
@@ -12544,7 +13174,13 @@
               "node": "gag-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Heparin là GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 2,
@@ -12560,7 +13196,13 @@
               "node": "gag-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Glycosaminoglycan là tên nhóm.",
+            "status": "individual explanation; not independently certified"
+          }
         },
         {
           "index": 3,
@@ -12576,7 +13218,13 @@
               "node": "gag-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-gag",
+            "relation": "individual contextual explanation",
+            "note": "Proteoglycan là phức hợp protein-GAG.",
+            "status": "individual explanation; not independently certified"
+          }
         }
       ]
     },
@@ -14260,12 +14908,255 @@
       "statement": "Nhóm hydroxyl của đường có thể tạo este với acid, ví dụ glucose phosphat.",
       "sources": [],
       "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-iodine",
+      "statement": "Theo giáo trình: tinh bột xanh tím, glycogen đỏ nâu, cellulose không cho màu đặc trưng với iod.",
+      "sources": [],
+      "status": "model synthesis; source verification pending",
+      "graphTargets": [
+        {
+          "graph": "poly",
+          "node": "poly-n6"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n7"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n8"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-starch",
+      "statement": "Tinh bột gồm amylose và amylopectin; tỷ lệ 20:80 là gần đúng và thay đổi theo nguồn thực vật.",
+      "sources": [
+        "https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis"
+      ],
+      "status": "core concept checked against retrieved reference",
+      "graphTargets": [
+        {
+          "graph": "poly",
+          "node": "poly-n2"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n3"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n9"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-fiber",
+      "statement": "Cellulose là polymer β1→4 glucose; enzyme tiêu hóa người không thủy phân được liên kết này.",
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      "status": "core concept checked against retrieved reference",
+      "graphTargets": [
+        {
+          "graph": "poly",
+          "node": "poly-n5"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-dextran",
+      "statement": "Dextran là glucan khác dextrin (sản phẩm thủy phân tinh bột); từng được dùng làm dịch tăng thể tích huyết tương.",
+      "sources": [],
+      "status": "model synthesis; source verification pending",
+      "graphTargets": [
+        {
+          "graph": "poly",
+          "node": "poly-n10"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n11"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-gag",
+      "statement": "Hyaluronan, heparin, chondroitin sulfate là GAG; proteoglycan gồm protein lõi gắn GAG; hyaluronan không sulfate.",
+      "sources": [],
+      "status": "model synthesis; source verification pending",
+      "graphTargets": [
+        {
+          "graph": "gag",
+          "node": "gag-n1"
+        },
+        {
+          "graph": "gag",
+          "node": "gag-n2"
+        },
+        {
+          "graph": "gag",
+          "node": "gag-n3"
+        },
+        {
+          "graph": "gag",
+          "node": "gag-n4"
+        },
+        {
+          "graph": "gag",
+          "node": "gag-n5"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-storage",
+      "statement": "Glycogen là polymer glucose dự trữ chủ yếu ở gan và cơ; thủy phân hoàn toàn cho glucose.",
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      "status": "core concept checked against retrieved reference",
+      "graphTargets": [
+        {
+          "graph": "poly",
+          "node": "poly-n1"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n4"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-branch",
+      "statement": "Amylose chủ yếu mạch α1→4; amylopectin và glycogen có nhánh α1→6; cellulose mạch β1→4.",
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+        "https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis"
+      ],
+      "status": "core concept checked against retrieved reference",
+      "graphTargets": [
+        {
+          "graph": "poly",
+          "node": "poly-n2"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n3"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n4"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n5"
+        },
+        {
+          "graph": "poly",
+          "node": "poly-n12"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-fuel",
+      "statement": "Glucose là cơ chất năng lượng và nguyên liệu sinh tổng hợp; glycogen dự trữ ở gan và cơ.",
+      "sources": [
+        "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
+      ],
+      "status": "core concept checked against retrieved reference",
+      "graphTargets": [
+        {
+          "graph": "role",
+          "node": "role-n1"
+        },
+        {
+          "graph": "role",
+          "node": "role-n2"
+        },
+        {
+          "graph": "role",
+          "node": "role-n3"
+        },
+        {
+          "graph": "role",
+          "node": "role-n4"
+        },
+        {
+          "graph": "role",
+          "node": "role-n5"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-nucleic",
+      "statement": "Ribose thuộc RNA, deoxyribose thuộc DNA.",
+      "sources": [],
+      "status": "model synthesis; source verification pending",
+      "graphTargets": [
+        {
+          "graph": "role",
+          "node": "role-n6"
+        },
+        {
+          "graph": "role",
+          "node": "role-n7"
+        },
+        {
+          "graph": "role",
+          "node": "role-n8"
+        },
+        {
+          "graph": "role",
+          "node": "role-n9"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-cardiac",
+      "statement": "Glycosid tim ức chế Na+/K+-ATPase, gián tiếp tăng calcium nội bào và lực co cơ tim.",
+      "sources": [],
+      "status": "model synthesis; source verification pending",
+      "graphTargets": [
+        {
+          "graph": "der",
+          "node": "der-n8"
+        },
+        {
+          "graph": "der",
+          "node": "der-n9"
+        },
+        {
+          "graph": "der",
+          "node": "der-n10"
+        }
+      ]
+    },
+    {
+      "id": "CHEM-glycoside",
+      "statement": "Liên kết O-glycosid hình thành qua carbon anomer với oxygen của nhóm nhận.",
+      "sources": [],
+      "status": "model synthesis; source verification pending",
+      "graphTargets": [
+        {
+          "graph": "der",
+          "node": "der-n5"
+        },
+        {
+          "graph": "der",
+          "node": "der-n6"
+        },
+        {
+          "graph": "der",
+          "node": "der-n7"
+        }
+      ]
     }
   ],
   "semanticProgress": {
-    "contextualized": 140,
-    "previouslyUnmappedContextualized": 88,
+    "contextualized": 248,
+    "previouslyUnmappedContextualized": 116,
     "exactGraphMappingsAdded": 0,
-    "individualExplanationsAdded": 64
+    "individualExplanationsAdded": 172
   }
 }
