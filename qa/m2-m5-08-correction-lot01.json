@@ -1,0 +1,681 @@
+{
+  "parent": "007823b7b109961b6dd082a28da80e30997cd7c9",
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "formulaRoster": {
+    "Oxaloacetat": [
+      "C4H2O5",
+      -2
+    ],
+    "Acetyl-CoA": [
+      "C23H34N7O17P3S",
+      -4
+    ],
+    "H2O": [
+      "H2O",
+      0
+    ],
+    "Citrat": [
+      "C6H5O7",
+      -3
+    ],
+    "CoA-SH": [
+      "C21H32N7O16P3S",
+      -4
+    ],
+    "H+": [
+      "H",
+      1
+    ],
+    "Isocitrat": [
+      "C6H5O7",
+      -3
+    ],
+    "α-cetoglutarat": [
+      "C5H4O5",
+      -2
+    ],
+    "Succinyl-CoA": [
+      "C25H35N7O19P3S",
+      -5
+    ],
+    "NAD+": [
+      "C21H26N7O14P2",
+      -1
+    ],
+    "NADH": [
+      "C21H27N7O14P2",
+      -2
+    ],
+    "CO2": [
+      "CO2",
+      0
+    ],
+    "GDP": [
+      "C10H12N5O11P2",
+      -3
+    ],
+    "GTP": [
+      "C10H12N5O14P3",
+      -4
+    ],
+    "Pi": [
+      "HO4P",
+      -2
+    ],
+    "Succinat": [
+      "C4H4O4",
+      -2
+    ],
+    "Fumarat": [
+      "C4H2O4",
+      -2
+    ],
+    "Malat": [
+      "C4H4O5",
+      -2
+    ],
+    "Coenzyme Q": [
+      "C59H90O4",
+      0
+    ],
+    "QH2": [
+      "C59H92O4",
+      0
+    ],
+    "Pyruvat": [
+      "C3H3O3",
+      -1
+    ]
+  },
+  "formulaProvenance": "Rhea 16847 and ASM 10.1128/ecosalplus.10.2.1 for subset; other species editorial, not independently retrieved",
+  "patches": [
+    {
+      "id": "P-TCA-R1",
+      "before": {
+        "id": "P-TCA-R1",
+        "inputs": [
+          "G-14",
+          "G-8"
+        ],
+        "outputs": [
+          "K-citrat"
+        ],
+        "catalyst": "K-citrate-synthase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R1",
+        "inputs": [
+          "G-14",
+          "G-8",
+          "K-h2o"
+        ],
+        "outputs": [
+          "K-citrat",
+          "K-coa-sh",
+          "K-h-"
+        ],
+        "catalyst": "K-citrate-synthase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "G-14",
+              "coefficient": 1
+            },
+            {
+              "id": "G-8",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-citrat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R2",
+      "before": {
+        "id": "P-TCA-R2",
+        "inputs": [
+          "K-citrat"
+        ],
+        "outputs": [
+          "K-isocitrat"
+        ],
+        "catalyst": "K-aconitase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R2",
+        "inputs": [
+          "K-citrat"
+        ],
+        "outputs": [
+          "K-isocitrat"
+        ],
+        "catalyst": "K-aconitase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "K-citrat",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-isocitrat",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R3",
+      "before": {
+        "id": "P-TCA-R3",
+        "inputs": [
+          "K-isocitrat"
+        ],
+        "outputs": [
+          "G-15"
+        ],
+        "catalyst": "K-isocitrate-dehydrogenase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R3",
+        "inputs": [
+          "K-isocitrat",
+          "K-nad-"
+        ],
+        "outputs": [
+          "G-15",
+          "K-co2",
+          "G-27"
+        ],
+        "catalyst": "K-isocitrate-dehydrogenase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "K-isocitrat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-15",
+              "coefficient": 1
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R4",
+      "before": {
+        "id": "P-TCA-R4",
+        "inputs": [
+          "G-15"
+        ],
+        "outputs": [
+          "G-16"
+        ],
+        "catalyst": "K--ketoglutarate-dehydrogenase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R4",
+        "inputs": [
+          "G-15",
+          "K-coa-sh",
+          "K-nad-"
+        ],
+        "outputs": [
+          "G-16",
+          "K-co2",
+          "G-27"
+        ],
+        "catalyst": "K--ketoglutarate-dehydrogenase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "G-15",
+              "coefficient": 1
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-16",
+              "coefficient": 1
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R5",
+      "before": {
+        "id": "P-TCA-R5",
+        "inputs": [
+          "G-16"
+        ],
+        "outputs": [
+          "K-succinat"
+        ],
+        "catalyst": "K-succinyl-coa-synthetase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R5",
+        "inputs": [
+          "G-16",
+          "K-gdp",
+          "K-pi"
+        ],
+        "outputs": [
+          "K-succinat",
+          "K-gtp",
+          "K-coa-sh"
+        ],
+        "catalyst": "K-succinyl-coa-synthetase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "G-16",
+              "coefficient": 1
+            },
+            {
+              "id": "K-gdp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-succinat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-gtp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R6",
+      "before": {
+        "id": "P-TCA-R6",
+        "inputs": [
+          "K-succinat"
+        ],
+        "outputs": [
+          "K-fumarat"
+        ],
+        "catalyst": "K-succinate-dehydrogenase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R6",
+        "inputs": [
+          "K-succinat",
+          "K-coenzyme-q"
+        ],
+        "outputs": [
+          "K-fumarat",
+          "K-qh2"
+        ],
+        "catalyst": "K-succinate-dehydrogenase",
+        "direction": "physiologically_forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "K-succinat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-coenzyme-q",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-fumarat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-qh2",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "inner mitochondrial membrane, matrix-facing",
+        "canonicalReaction": "P-ETC-R2",
+        "boundCofactor": "FAD"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R7",
+      "before": {
+        "id": "P-TCA-R7",
+        "inputs": [
+          "K-fumarat"
+        ],
+        "outputs": [
+          "K-malat"
+        ],
+        "catalyst": "K-fumarase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R7",
+        "inputs": [
+          "K-fumarat",
+          "K-h2o"
+        ],
+        "outputs": [
+          "K-malat"
+        ],
+        "catalyst": "K-fumarase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "K-fumarat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-malat",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-TCA-R8",
+      "before": {
+        "id": "P-TCA-R8",
+        "inputs": [
+          "K-malat"
+        ],
+        "outputs": [
+          "G-14"
+        ],
+        "catalyst": "K-malate-dehydrogenase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-TCA-R8",
+        "inputs": [
+          "K-malat",
+          "K-nad-"
+        ],
+        "outputs": [
+          "G-14",
+          "G-27",
+          "K-h-"
+        ],
+        "catalyst": "K-malate-dehydrogenase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "K-malat",
+              "coefficient": 1
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-14",
+              "coefficient": 1
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    },
+    {
+      "id": "P-PDH-R1",
+      "before": {
+        "id": "P-PDH-R1",
+        "inputs": [
+          "G-5",
+          "K-coa-sh",
+          "K-nad-"
+        ],
+        "outputs": [
+          "G-8",
+          "K-co2",
+          "G-27",
+          "K-h-"
+        ],
+        "catalyst": "G-116",
+        "direction": "forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "id": "P-PDH-R1",
+        "inputs": [
+          "G-5",
+          "K-coa-sh",
+          "K-nad-"
+        ],
+        "outputs": [
+          "G-8",
+          "K-co2",
+          "G-27"
+        ],
+        "catalyst": "G-116",
+        "direction": "forward",
+        "kind": "reaction",
+        "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit",
+        "stoichiometry": {
+          "inputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-8",
+              "coefficient": 1
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1
+            }
+          ]
+        },
+        "compartment": "mitochondrial matrix"
+      },
+      "balanceResidual": {},
+      "source": "https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_III/lecture-10/overheads/Chem352-Lecture_10-Part_II-view.pdf",
+      "status": "candidate; formula roster partially curated, independent species verification pending"
+    }
+  ],
+  "tests": {
+    "uniqueIDs": 9,
+    "allReferencesValid": true,
+    "zeroResidual": 9
+  },
+  "duplicates": [
+    {
+      "canonical": "P-ETC-R2",
+      "alias": "P-TCA-R6",
+      "status": "candidate only; no merge applied"
+    }
+  ],
+  "closedBacklog": [],
+  "scope": "TCA and PDH only; glycolysis ETC glycogen GNG remaining; no Graph edits"
+}
