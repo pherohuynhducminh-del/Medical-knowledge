@@ -1,0 +1,1297 @@
+{
+  "parent": "b917448c2ea317c463e2d7fa17f625875cba394b",
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "patches": [
+    {
+      "id": "P-PUR-R1",
+      "before": {
+        "id": "P-PUR-R1",
+        "inputs": [
+          "G-3",
+          "G-32"
+        ],
+        "outputs": [
+          "G-120",
+          "K-amp"
+        ],
+        "catalyst": "K-prpp-synthetase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "R5P + ATP → PRPP + AMP + H+; PRPS",
+        "equation": {
+          "inputs": {
+            "R5P": 1,
+            "ATP": 1
+          },
+          "outputs": {
+            "PRPP": 1,
+            "AMP": 1,
+            "H": 1
+          }
+        },
+        "compartment": "cytosol"
+      },
+      "source": "https://www.rhea-db.org/rhea/15609",
+      "scope": "exact reaction and roster",
+      "residual": {},
+      "status": "candidate"
+    },
+    {
+      "id": "P-PUR-R2",
+      "before": {
+        "id": "P-PUR-R2",
+        "inputs": [
+          "G-120",
+          "G-123",
+          "K-glycin",
+          "G-18"
+        ],
+        "outputs": [
+          "G-142"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "PRPP → IMP; PPAT then GART PFAS PAICS ADSL ATIC; glycine, 2 glutamine, aspartate, bicarbonate, 2 formyl-THF; ATP dependent",
+        "equation": null,
+        "compartment": "cytosol"
+      },
+      "source": "https://doi.org/10.1093/nar/gkv047",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PUR-R3",
+      "before": {
+        "id": "P-PUR-R3",
+        "inputs": [
+          "G-142",
+          "G-18"
+        ],
+        "outputs": [
+          "K-amp"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "IMP + aspartate + GTP → adenylosuccinate → AMP + fumarate; ADSS/ADSL",
+        "equation": null,
+        "compartment": "cytosol"
+      },
+      "source": "https://doi.org/10.1093/nar/gkv047",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PUR-R4",
+      "before": {
+        "id": "P-PUR-R4",
+        "inputs": [
+          "G-142",
+          "G-123"
+        ],
+        "outputs": [
+          "K-gmp"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "IMP → XMP (IMPDH, NAD+) → GMP (GMPS, glutamine, ATP→AMP+PPi)",
+        "equation": null,
+        "compartment": "cytosol"
+      },
+      "source": "https://doi.org/10.1093/nar/gkv047",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PYR-R1",
+      "before": {
+        "id": "P-PYR-R1",
+        "inputs": [
+          "G-123",
+          "K-hco3-",
+          "G-32"
+        ],
+        "outputs": [
+          "K-carbamoyl-phosphat"
+        ],
+        "catalyst": "K-cpsii",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "glutamine + bicarbonate + 2 ATP → carbamoyl phosphate + glutamate + 2 ADP + Pi; proton/water pending; CAD CPSII cytosol",
+        "equation": null,
+        "compartment": "cytosol"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386658/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PYR-R2",
+      "before": {
+        "id": "P-PYR-R2",
+        "inputs": [
+          "K-carbamoyl-phosphat",
+          "G-18"
+        ],
+        "outputs": [
+          "K-orotat"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "carbamoyl phosphate + aspartate → carbamoylaspartate → dihydroorotate → orotate; CAD then mitochondrial DHODH, Q acceptor",
+        "equation": null,
+        "compartment": "cytosol and mitochondrial inner membrane"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386658/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PYR-R3",
+      "before": {
+        "id": "P-PYR-R3",
+        "inputs": [
+          "K-orotat",
+          "G-120"
+        ],
+        "outputs": [
+          "K-omp",
+          "K-ppi"
+        ],
+        "catalyst": "K-orotate-phosphoribosyltransferase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "orotate + PRPP → OMP + PPi; UMPS OPRT",
+        "equation": null,
+        "compartment": "cytosol"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386658/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PYR-R4",
+      "before": {
+        "id": "P-PYR-R4",
+        "inputs": [
+          "K-omp"
+        ],
+        "outputs": [
+          "K-ump",
+          "K-co2"
+        ],
+        "catalyst": "K-omp-decarboxylase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "OMP → UMP + CO2; UMPS decarboxylase",
+        "equation": null,
+        "compartment": "cytosol"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386658/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PURDEG-R1",
+      "before": {
+        "id": "P-PURDEG-R1",
+        "inputs": [
+          "K-amp"
+        ],
+        "outputs": [
+          "K-hypoxanthin"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "AMP→ IMP→ inosine→ hypoxanthine or AMP→ adenosine→ inosine→ hypoxanthine",
+        "equation": null,
+        "compartment": "tissue dependent"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PURDEG-R2",
+      "before": {
+        "id": "P-PURDEG-R2",
+        "inputs": [
+          "K-gmp"
+        ],
+        "outputs": [
+          "K-xanthin"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "GMP→guanosine→guanine→xanthine",
+        "equation": null,
+        "compartment": "tissue dependent"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PURDEG-R3",
+      "before": {
+        "id": "P-PURDEG-R3",
+        "inputs": [
+          "K-hypoxanthin"
+        ],
+        "outputs": [
+          "K-xanthin"
+        ],
+        "catalyst": "K-xanthine-oxidoreductase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "hypoxanthine→xanthine; XOR; distinguish NAD+ and O2 acceptors",
+        "equation": null,
+        "compartment": "tissue dependent"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PURDEG-R4",
+      "before": {
+        "id": "P-PURDEG-R4",
+        "inputs": [
+          "K-xanthin"
+        ],
+        "outputs": [
+          "K-acid-uric"
+        ],
+        "catalyst": "K-xanthine-oxidoreductase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "xanthine→urate; XOR; distinguish NAD+ and O2 acceptors",
+        "equation": null,
+        "compartment": "tissue dependent"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PYRDEG-R1",
+      "before": {
+        "id": "P-PYRDEG-R1",
+        "inputs": [
+          "K-uracil"
+        ],
+        "outputs": [
+          "K-beta-alanin"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "uracil→dihydrouracil→N-carbamoyl-beta-alanine→beta-alanine + CO2 + ammonia; DPYD NADPH, DPYS, UPB1",
+        "equation": null,
+        "compartment": "tissue dependent"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-PYRDEG-R2",
+      "before": {
+        "id": "P-PYRDEG-R2",
+        "inputs": [
+          "K-thymin"
+        ],
+        "outputs": [
+          "K-beta-aminoisobutyrat"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "thymine→dihydrothymine→N-carbamoyl-beta-aminoisobutyrate→beta-aminoisobutyrate + CO2 + ammonia; DPYD DPYS UPB1",
+        "equation": null,
+        "compartment": "tissue dependent"
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-DNA-R1",
+      "before": {
+        "id": "P-DNA-R1",
+        "inputs": [
+          "G-24"
+        ],
+        "outputs": [
+          "G-24"
+        ],
+        "catalyst": "K-helicase",
+        "kind": "strand_separation",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "ATP-dependent helicase separates template strands; nuclear S phase",
+        "equation": null,
+        "compartment": "nucleus"
+      },
+      "source": null,
+      "scope": "editorial; source fetch failed",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-DNA-R2",
+      "before": {
+        "id": "P-DNA-R2",
+        "inputs": [
+          "G-24"
+        ],
+        "outputs": [
+          "K-arn-moi"
+        ],
+        "catalyst": "K-primase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "primase uses NTP to synthesize RNA primer 5′→3′; Pol alpha extends with DNA",
+        "equation": null,
+        "compartment": "nucleus"
+      },
+      "source": null,
+      "scope": "editorial; source fetch failed",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-DNA-R3",
+      "before": {
+        "id": "P-DNA-R3",
+        "inputs": [
+          "G-24",
+          "K-arn-moi",
+          "K-dntp"
+        ],
+        "outputs": [
+          "G-24"
+        ],
+        "catalyst": "K-dna-polymerase",
+        "kind": "template_directed_synthesis",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "DNA polymerase extends 3′OH using dNTP, releases PPi per residue; template read 3′→5′; leading and lagging",
+        "equation": null,
+        "compartment": "nucleus"
+      },
+      "source": null,
+      "scope": "editorial; source fetch failed",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-DNA-R4",
+      "before": {
+        "id": "P-DNA-R4",
+        "inputs": [
+          "G-24"
+        ],
+        "outputs": [
+          "G-24"
+        ],
+        "catalyst": "K-dna-ligase",
+        "kind": "nick_sealing",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "ATP-dependent ligase seals nick after primer removal and gap filling; AMP/PPi products",
+        "equation": null,
+        "compartment": "nucleus"
+      },
+      "source": null,
+      "scope": "editorial; source fetch failed",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-RNA-R1",
+      "before": {
+        "id": "P-RNA-R1",
+        "inputs": [
+          "G-24",
+          "K-ntp"
+        ],
+        "outputs": [
+          "G-25"
+        ],
+        "catalyst": "K-rna-polymerase",
+        "kind": "template_directed_synthesis",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "RNA polymerase II uses NTP, releases PPi per residue; template DNA retained; RNA 5′→3′; nucleus",
+        "equation": null,
+        "compartment": "nucleus"
+      },
+      "source": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-RNA-R2",
+      "before": {
+        "id": "P-RNA-R2",
+        "inputs": [
+          "G-25"
+        ],
+        "outputs": [
+          "K-marn"
+        ],
+        "catalyst": null,
+        "kind": "eukaryotic_mRNA_processing",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "pre-mRNA processing: cap, splice, cleavage/polyadenylation; separate events; nucleus",
+        "equation": null,
+        "compartment": "nucleus"
+      },
+      "source": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-TRANSL-R1",
+      "before": {
+        "id": "P-TRANSL-R1",
+        "inputs": [
+          "K-acid-amin",
+          "K-tarn",
+          "G-32"
+        ],
+        "outputs": [
+          "K-aminoacyl-tarn",
+          "K-amp",
+          "K-ppi"
+        ],
+        "catalyst": "K-aminoacyl-trna-synthetase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "note": "amino acid + tRNA + ATP → aminoacyl-tRNA + AMP + PPi; 2 ATP equivalents",
+        "equation": null,
+        "compartment": "cytosol or rough ER"
+      },
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-TRANSL-R2",
+      "before": {
+        "id": "P-TRANSL-R2",
+        "inputs": [
+          "K-marn",
+          "K-ribosome",
+          "K-aminoacyl-tarn"
+        ],
+        "outputs": [
+          "K-phuc-hop-khoi-au-dich-ma"
+        ],
+        "catalyst": null,
+        "kind": "initiation",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "note": "40S + initiator Met-tRNA + mRNA + initiation factors → 80S initiation complex; ATP/GTP context",
+        "equation": null,
+        "compartment": "cytosol or rough ER"
+      },
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-TRANSL-R3",
+      "before": {
+        "id": "P-TRANSL-R3",
+        "inputs": [
+          "K-aminoacyl-tarn",
+          "K-gtp"
+        ],
+        "outputs": [
+          "K-chuoi-polypeptide",
+          "K-tarn"
+        ],
+        "catalyst": "K-ribosome",
+        "kind": "elongation",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "note": "peptidyl-tRNA + aminoacyl-tRNA → extended peptidyl-tRNA + deacylated tRNA; 2 GTP per typical elongation cycle; N→C",
+        "equation": null,
+        "compartment": "cytosol or rough ER"
+      },
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    },
+    {
+      "id": "P-TRANSL-R4",
+      "before": {
+        "id": "P-TRANSL-R4",
+        "inputs": [
+          "K-chuoi-polypeptide"
+        ],
+        "outputs": [
+          "G-26"
+        ],
+        "catalyst": null,
+        "kind": "termination_and_maturation_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "note": "stop codon release factors hydrolyze peptidyl-tRNA; recycling and maturation separate",
+        "equation": null,
+        "compartment": "cytosol or rough ER"
+      },
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "scope": "core mechanism; detailed coefficients pending",
+      "residual": null,
+      "status": "candidate"
+    }
+  ],
+  "formulaRoster": {
+    "R5P": [
+      "C5H9O8P",
+      -2,
+      78346
+    ],
+    "ATP": [
+      "C10H12N5O13P3",
+      -4,
+      30616
+    ],
+    "PRPP": [
+      "C5H8O14P3",
+      -5,
+      58017
+    ],
+    "AMP": [
+      "C10H12N5O7P",
+      -2,
+      456215
+    ],
+    "H": [
+      "H",
+      1,
+      15378
+    ]
+  },
+  "tests": {
+    "unique": 136,
+    "missing": [],
+    "duplicates": [],
+    "extra": [],
+    "prppResidual": {}
+  },
+  "priorIndex": [
+    {
+      "id": "P-TCA-R1",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R2",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R3",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R4",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R5",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R6",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R7",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-TCA-R8",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-PDH-R1",
+      "status": "candidate; formula roster partially curated, independent species verification pending",
+      "residual": null
+    },
+    {
+      "id": "P-GLY-R1",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R2",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R3",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R4",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R5",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R6",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R7",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R8",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R9",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-GLY-R10",
+      "status": "candidate; ion roster editorial",
+      "residual": {}
+    },
+    {
+      "id": "P-ETC-R1",
+      "status": "candidate; compartment redox and exact stoichiometry pending direct evidence",
+      "residual": null
+    },
+    {
+      "id": "P-ETC-R2",
+      "status": "candidate; compartment redox and exact stoichiometry pending direct evidence",
+      "residual": null
+    },
+    {
+      "id": "P-ETC-R3",
+      "status": "candidate; compartment redox and exact stoichiometry pending direct evidence",
+      "residual": null
+    },
+    {
+      "id": "P-ETC-R4",
+      "status": "candidate; compartment redox and exact stoichiometry pending direct evidence",
+      "residual": null
+    },
+    {
+      "id": "P-ETC-R5",
+      "status": "candidate; compartment redox and exact stoichiometry pending direct evidence",
+      "residual": null
+    },
+    {
+      "id": "P-OXPHOS-R1",
+      "status": "candidate; compartment redox and exact stoichiometry pending direct evidence",
+      "residual": null
+    },
+    {
+      "id": "P-GS-R1",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GS-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GS-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GS-R4",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-GS-R5",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-GB-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-GB-R2",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-GB-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GB-R4",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GNG-R1",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GNG-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GNG-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GNG-R4",
+      "status": "candidate",
+      "residual": {
+        "charge": 2,
+        "C": -42,
+        "H": -52,
+        "O": -28,
+        "P": -4,
+        "N": -14
+      }
+    },
+    {
+      "id": "P-GNG-R5",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GNG-R6",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-GNG-R7",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-PPP-R1",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R2",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R3",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R4",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R5",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R6",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R7",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-PPP-R8",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-CORI-R1",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-CORI-R2",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-CORI-R3",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-CORI-R4",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R1",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R2",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R3",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R4",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R5",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R6",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R7",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-BOX-R8",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-FAS-R1",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-FAS-R2",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-FAS-R3",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending",
+      "residual": null
+    },
+    {
+      "id": "P-KET-R1",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-KET-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-KET-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-KET-R4",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-KET-R5",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-KET-R6",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-KET-R7",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-CHOL-R1",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-CHOL-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-CHOL-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-CHOL-R4",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-CHOL-R5",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TG-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TG-R2",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TG-R3",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TG-R4",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TG-R5",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TG-R6",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-TRANS-R1",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-TRANS-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-UREA-R1",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-UREA-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-UREA-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-UREA-R4",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-UREA-R5",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-HEME-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R2",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R3",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R4",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R5",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R6",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R7",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEME-R8",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEMDEG-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEMDEG-R2",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-HEMDEG-R3",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-BIL-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-BIL-R2",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-BIL-R3",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-ENTERO-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-ENTERO-R2",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-ENTERO-R3",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-ENTERO-R4",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-AA-R1",
+      "status": "candidate",
+      "residual": null
+    },
+    {
+      "id": "P-AA-R2",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-AA-R3",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-AA-R4",
+      "status": "candidate",
+      "residual": {}
+    },
+    {
+      "id": "P-AA-R5",
+      "status": "candidate",
+      "residual": null
+    }
+  ],
+  "backlog": {
+    "originalCount": 232,
+    "closed": [],
+    "status": "original backlog retained in earlier checkpoint; not independently consolidated by issue ID"
+  },
+  "limitations": "23 equations not machine balanced; DNA source 404; direct ChEBI relevant record not retrieved; no prior scientific revalidation; no graph edits"
+}
