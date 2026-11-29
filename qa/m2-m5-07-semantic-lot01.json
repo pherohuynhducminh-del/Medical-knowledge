@@ -1,0 +1,118 @@
+{
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "parent": "235a666660b5202ab9b15a871a7a77993500bd91",
+  "verifiedClaims": [
+    {
+      "id": "F-R6",
+      "source": "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate",
+      "section": "Energy coupling",
+      "result": "supported; ATP hydrolysis can drive coupled reactions"
+    },
+    {
+      "id": "F-R11",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "section": "Enzyme Active Site and Substrate Specificity",
+      "result": "active site binds substrates"
+    },
+    {
+      "id": "F-R12",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "section": "Enzyme Active Site and Substrate Specificity",
+      "result": "lowers activation energy, not delta G"
+    },
+    {
+      "id": "F-R13",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "section": "Enzyme Active Site and Substrate Specificity",
+      "result": "substrate binds active site"
+    },
+    {
+      "id": "F-R14",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "section": "Enzyme Active Site and Substrate Specificity",
+      "result": "pH affects activity"
+    },
+    {
+      "id": "F-R15",
+      "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "section": "Enzyme Active Site and Substrate Specificity",
+      "result": "temperature affects activity"
+    }
+  ],
+  "issues": [
+    {
+      "id": "HS-0631",
+      "status": "scientific conflict",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+      "note": "Lingual lipase exists; distinguish secretion from site of major action."
+    },
+    {
+      "id": "HS-0841",
+      "status": "qualification required",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK448204/",
+      "additional": "https://pubmed.ncbi.nlm.nih.gov/9460807/",
+      "note": "Dietary heme is relatively bioavailable; do not equate unabsorbed heme with negligible nutritional iron absorption."
+    },
+    {
+      "id": "13.5",
+      "status": "transcription artifact",
+      "note": "Trailing header Mục tiêu bài học &; original PDF required"
+    }
+  ],
+  "objectiveCandidates": [
+    {
+      "id": "6.1",
+      "questions": [
+        "HS-0392",
+        "HS-0398"
+      ]
+    },
+    {
+      "id": "10.1",
+      "questions": [
+        "HS-0631"
+      ],
+      "status": "conflict flagged"
+    },
+    {
+      "id": "10.4",
+      "questions": [
+        "HS-0636",
+        "HS-0663",
+        "HS-0699"
+      ]
+    },
+    {
+      "id": "11.1",
+      "questions": [
+        "HS-0725",
+        "HS-0726",
+        "HS-0727"
+      ]
+    },
+    {
+      "id": "13.1",
+      "questions": [
+        "HS-0841"
+      ],
+      "status": "qualification required"
+    },
+    {
+      "id": "13.5",
+      "questions": [
+        "HS-0876",
+        "HS-0897",
+        "HS-0898",
+        "HS-0859",
+        "HS-0860",
+        "HS-0861"
+      ]
+    },
+    {
+      "id": "1.2",
+      "questions": [],
+      "status": "pending"
+    }
+  ],
+  "limitations": "Candidates derived from knowledge statements, not original MCQs. No baseline edits; remaining 151 missing-source records not resolved in this lot; objective links not applied. Full semantic review pending."
+}
