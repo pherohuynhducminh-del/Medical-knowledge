@@ -1,0 +1,1560 @@
+{
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "parent": "56569c1960d11b25a5e6005ffc7ce7db8a7b9939",
+  "sourcePolicy": "Current lot retrieved visible source excerpts; prior source claims not independently revalidated. No whole-equation certification.",
+  "reviews": [
+    {
+      "id": "P-PDH-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "note": "Core net substrates and products and matrix supported; H+ convention and cofactors/regulation pending",
+      "status": "partial",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PUR-R1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "PRPP formation supported; AMP supported by GKV047",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PUR-R2",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "summary: missing formyl-THF, bicarbonate, ATP and intermediates",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PUR-R3",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "summary: GTP/fumarate and enzymes require direct source",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PUR-R4",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "summary: IMP dehydrogenase/GMP synthetase and ATP require direct source",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PYR-R1",
+      "source": "https://doi.org/10.1093/NAR/GKV047",
+      "note": "CPSII two ATP and cytosolic CAD supported; missing glutamate ADP Pi",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PYR-R2",
+      "source": "https://doi.org/10.1093/NAR/GKV047",
+      "note": "summary omits carbamoylaspartate, dihydroorotate and mitochondrial DHODH",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PYR-R3",
+      "source": "https://doi.org/10.1093/NAR/GKV047",
+      "note": "OPRT core supported; PPi direct evidence pending",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PYR-R4",
+      "source": "https://doi.org/10.1093/NAR/GKV047",
+      "note": "OMP decarboxylase core supported; CO2 supported by PMC3243375",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PURDEG-R1",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "AMP via IMP or adenosine then inosine supported",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PURDEG-R2",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "GMP via guanosine and guanine supported",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PURDEG-R3",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "hypoxanthine oxidation supported; acceptor-specific equation pending",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PURDEG-R4",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8247561/",
+      "note": "uric acid formation supported; distinguish oxidase/dehydrogenase",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PYRDEG-R1",
+      "source": "https://faculty.ksu.edu.sa/sites/default/files/color_atlas_of_biochemistry_2nd_ed.pdf",
+      "note": "uracil beta alanine and two intermediates supported; summary not equation",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-PYRDEG-R2",
+      "source": "https://faculty.ksu.edu.sa/sites/default/files/color_atlas_of_biochemistry_2nd_ed.pdf",
+      "note": "thymine beta aminoisobutyrate and intermediates supported; summary not equation",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-DNA-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes",
+      "note": "ATP helicase and topoisomerase supported; distinguish duplex and separated strands",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-DNA-R2",
+      "source": "https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes",
+      "note": "primase supported; NTP/PPi pending",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-DNA-R3",
+      "source": "https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes",
+      "note": "primer and 5 to 3 extension supported; distinguish template from product; PPi pending",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-DNA-R4",
+      "source": "https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes",
+      "note": "ligase seals nick supported; ATP balance pending",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-RNA-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription",
+      "note": "template-directed RNA; specify polymerase and PPi; detailed direction pending",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-RNA-R2",
+      "source": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription",
+      "note": "pre-mRNA specificity; capping splicing polyadenylation supported by OpenStax 15.4",
+      "status": "partial",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TRANSL-R1",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "note": "charging core; ATP AMP PPi direct passage pending",
+      "status": "partial",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-TRANSL-R2",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "note": "initiator Met-tRNA and eukaryotic GTP factors supported",
+      "status": "partial",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-TRANSL-R3",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "note": "elongation uses peptide donor, GTP; distinguish peptide transfer from translocation",
+      "status": "partial",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-TRANSL-R4",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "note": "release factor termination distinct from folding/maturation; supported",
+      "status": "partial",
+      "previouslyMissing": true
+    }
+  ],
+  "questionCandidates": [
+    {
+      "process": "P-PDH",
+      "candidates": [
+        "HS-0117",
+        "HS-0153",
+        "HS-0164",
+        "HS-0165",
+        "HS-0191",
+        "HS-0207",
+        "HS-0590",
+        "HS-0912",
+        "HS-0916",
+        "HS-0936",
+        "HS-0957",
+        "HS-0978"
+      ]
+    },
+    {
+      "process": "P-PUR",
+      "candidates": [
+        "HS-0441",
+        "HS-0784",
+        "HS-0828",
+        "HS-0833"
+      ]
+    },
+    {
+      "process": "P-PYR",
+      "candidates": []
+    },
+    {
+      "process": "P-PURDEG",
+      "candidates": [
+        "HS-0441",
+        "HS-0779",
+        "HS-0784",
+        "HS-0823",
+        "HS-0834"
+      ]
+    },
+    {
+      "process": "P-PYRDEG",
+      "candidates": [
+        "HS-0781",
+        "HS-0782",
+        "HS-0812",
+        "HS-0832"
+      ]
+    },
+    {
+      "process": "P-DNA",
+      "candidates": [
+        "HS-0450",
+        "HS-0453",
+        "HS-0789",
+        "HS-0790",
+        "HS-0791",
+        "HS-0792",
+        "HS-0796",
+        "HS-0797",
+        "HS-0798",
+        "HS-0799",
+        "HS-0815",
+        "HS-0819",
+        "HS-0820",
+        "HS-0823",
+        "HS-0830",
+        "HS-0837"
+      ]
+    },
+    {
+      "process": "P-RNA",
+      "candidates": [
+        "HS-0431",
+        "HS-0434",
+        "HS-0437",
+        "HS-0442",
+        "HS-0450",
+        "HS-0470",
+        "HS-0757",
+        "HS-0794",
+        "HS-0798",
+        "HS-0800",
+        "HS-0802",
+        "HS-0817",
+        "HS-0822",
+        "HS-0827",
+        "HS-0829",
+        "HS-0836",
+        "HS-0931",
+        "HS-0948",
+        "HS-0956",
+        "HS-0964"
+      ]
+    },
+    {
+      "process": "P-TRANSL",
+      "candidates": [
+        "HS-0018",
+        "HS-0045",
+        "HS-0099",
+        "HS-0434",
+        "HS-0442",
+        "HS-0450",
+        "HS-0459",
+        "HS-0479",
+        "HS-0480",
+        "HS-0483",
+        "HS-0720",
+        "HS-0721",
+        "HS-0722",
+        "HS-0723",
+        "HS-0738",
+        "HS-0739",
+        "HS-0740",
+        "HS-0741",
+        "HS-0758",
+        "HS-0760",
+        "HS-0761",
+        "HS-0960",
+        "HS-0964"
+      ]
+    }
+  ],
+  "manualMappings": [
+    [
+      "HS-0117",
+      "P-PDH",
+      "direct"
+    ],
+    [
+      "HS-0153",
+      "P-PDH",
+      "direct"
+    ],
+    [
+      "HS-0784",
+      "P-PUR",
+      "direct regulatory/salvage association; not a reaction link"
+    ],
+    [
+      "HS-0779",
+      "P-PURDEG",
+      "direct"
+    ],
+    [
+      "HS-0781",
+      "P-PYRDEG",
+      "direct"
+    ],
+    [
+      "HS-0782",
+      "P-PYRDEG",
+      "direct downstream gap"
+    ],
+    [
+      "HS-0812",
+      "P-PYRDEG",
+      "direct"
+    ],
+    [
+      "HS-0789",
+      "P-DNA",
+      "direct"
+    ],
+    [
+      "HS-0431",
+      "P-RNA",
+      "direct processing"
+    ],
+    [
+      "HS-0434",
+      "P-RNA",
+      "direct processing"
+    ],
+    [
+      "HS-0099",
+      "P-TRANSL",
+      "direct"
+    ],
+    [
+      "HS-0018",
+      "P-TRANSL",
+      "reject direct mechanism"
+    ],
+    [
+      "HS-0045",
+      "P-TRANSL",
+      "reject direct mechanism"
+    ],
+    [
+      "HS-0437",
+      "P-RNA",
+      "reject direct mechanism"
+    ],
+    [
+      "HS-0784",
+      "P-PURDEG",
+      "reject direct degradation reaction; clinical association only"
+    ]
+  ],
+  "previousReports": [
+    "qa/m2-m5-07-semantic-lot01.json",
+    "qa/m2-m5-07-semantic-lot02.json",
+    "qa/m2-m5-07-semantic-lot03.json",
+    "qa/m2-m5-07-semantic-lot04.json"
+  ],
+  "backlog": [
+    {
+      "id": "P-GLY-R1",
+      "issue": "core supported; consider glucokinase",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R2",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R3",
+      "issue": "core supported; ATP inhibition",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R4",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R5",
+      "issue": "core supported; two G3P total",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R6",
+      "issue": "core supported; proton balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R7",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R8",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R9",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GLY-R10",
+      "issue": "core supported; physiological direction needs separate source",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R1",
+      "issue": "missing CoA release and water",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R2",
+      "issue": "net intermediate supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R3",
+      "issue": "missing NAD+/NADH and CO2",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R4",
+      "issue": "missing CoA NAD+/NADH CO2",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R5",
+      "issue": "missing nucleotide phosphate and CoA",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R6",
+      "issue": "bound FAD electron transfer omitted; reconcile ETC",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R7",
+      "issue": "missing water",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TCA-R8",
+      "issue": "missing NAD+/NADH",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ETC-R1",
+      "issue": "core supported; proton balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ETC-R2",
+      "issue": "core supported; reconcile TCA duplicate",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ETC-R3",
+      "issue": "oxidized/reduced cytochrome c and electron stoichiometry absent",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ETC-R4",
+      "issue": "oxidized cytochrome c output and oxygen stoichiometry absent",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ETC-R5",
+      "issue": "summary supported; complexes are agents not consumed reactants",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-OXPHOS-R1",
+      "issue": "coupling supported; gradient is driving force not consumed substrate",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GS-R1",
+      "issue": "core supported; liver glucokinase",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GS-R2",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GS-R3",
+      "issue": "core supported; effective forward via PPi hydrolysis",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GS-R4",
+      "issue": "core supported; primer required",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GS-R5",
+      "issue": "summary supported; alpha 1-6 linkage annotation needed",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GB-R1",
+      "issue": "core supported; PLP cofactor",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GB-R2",
+      "issue": "incomplete bifunctional enzyme transferase plus glucosidase",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GB-R3",
+      "issue": "core supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GB-R4",
+      "issue": "core supported; tissue restriction liver kidney intestine",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R1",
+      "issue": "precursor supported only; exact LDH equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R2",
+      "issue": "bypass enzyme supported; exact equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R3",
+      "issue": "bypass enzyme supported; exact equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R4",
+      "issue": "summary only; individual reverse steps pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R5",
+      "issue": "bypass enzyme supported; exact equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R6",
+      "issue": "general reversal supported; exact step pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-GNG-R7",
+      "issue": "bypass enzyme supported; exact equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R1",
+      "issue": "G6PD/NADPH supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R2",
+      "issue": "lactonase sequence supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R3",
+      "issue": "second NADPH supported; proton convention pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R4",
+      "issue": "isomerase supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R5",
+      "issue": "epimerase supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R6",
+      "issue": "transketolase family supported; exact substrates pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R7",
+      "issue": "transaldolase supported; exact substrates pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PPP-R8",
+      "issue": "transketolase family supported; exact substrates pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CORI-R1",
+      "issue": "peripheral lactate formation supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CORI-R2",
+      "issue": "blood transport supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CORI-R3",
+      "issue": "hepatic glucose formation supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CORI-R4",
+      "issue": "return to muscle/RBC supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R1",
+      "issue": "activation ATP to AMP needs direct evidence",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R2",
+      "issue": "CPT1 role supported in overview; equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R3",
+      "issue": "exchange direction and carnitine countertransport pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R4",
+      "issue": "CPT2 exact equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R5",
+      "issue": "FAD/electron transfer missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R6",
+      "issue": "hydration supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R7",
+      "issue": "NADH supported; proton omitted",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BOX-R8",
+      "issue": "product must specify chain shortened by two carbons",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-FAS-R1",
+      "issue": "citrate-derived acetyl-CoA supported; equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-FAS-R2",
+      "issue": "ACC regulation supported; equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-FAS-R3",
+      "issue": "palmitate synthesis supported; multiplicity missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R1",
+      "issue": "two acetyl-CoA required; CoA output missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R2",
+      "issue": "HMG-CoA synthase sequence supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R3",
+      "issue": "lyase sequence supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R4",
+      "issue": "reduction supported; proton convention pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R5",
+      "issue": "decarboxylation supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R6",
+      "issue": "SCOT equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-KET-R7",
+      "issue": "two acetyl-CoA outputs required; direct ketolysis evidence pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CHOL-R1",
+      "issue": "two acetyl-CoA required; CoA output missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CHOL-R2",
+      "issue": "cytosolic isoform supported; water and CoA missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CHOL-R3",
+      "issue": "reductase supported; full NADPH stoichiometry pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CHOL-R4",
+      "issue": "summary omits activated isoprene intermediates",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-CHOL-R5",
+      "issue": "summary omits lanosterol",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TG-R1",
+      "issue": "summary requires two acyl transfers",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TG-R2",
+      "issue": "phosphate and water missing; source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TG-R3",
+      "issue": "CoA output missing; source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TG-R4",
+      "issue": "water missing; exact enzyme source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TG-R5",
+      "issue": "water missing; exact enzyme source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TG-R6",
+      "issue": "water missing; exact enzyme source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TRANS-R1",
+      "issue": "ALT core editorial; exact source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TRANS-R2",
+      "issue": "AST core and PLP supported by NBK513323",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-UREA-R1",
+      "issue": "CPS1 requires 2 ATP, 2 ADP; NAG activator; source schematic itself incomplete",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-UREA-R2",
+      "issue": "OTC core, mitochondrial; phosphate balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-UREA-R3",
+      "issue": "ASS core, cytosolic; AMP/PPi direct evidence from Voet companion",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-UREA-R4",
+      "issue": "ASL products supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-UREA-R5",
+      "issue": "arginase equation supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R1",
+      "issue": "ALAS PLP and isoform regulation supported; CO2/CoA omitted",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R2",
+      "issue": "2 ALA required; water omitted",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R3",
+      "issue": "4 PBG required; ammonia omitted",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R4",
+      "issue": "HMB cyclization supported; water balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R5",
+      "issue": "UROD decarboxylation products pending independent source",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R6",
+      "issue": "CPOX core supported; oxygen/CO2 details pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R7",
+      "issue": "PPOX core supported; oxygen/byproducts pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEME-R8",
+      "issue": "ferrous insertion supported; proton balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEMDEG-R1",
+      "issue": "Hb degradation overview; not dietary digestion",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEMDEG-R2",
+      "issue": "heme to biliverdin supported; CO and Fe2+ from WSU diagram; oxygen/reductant omitted",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-HEMDEG-R3",
+      "issue": "biliverdin reduction supported; exact NADPH balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BIL-R1",
+      "issue": "albumin transport supported; represent complex/dissociation",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BIL-R2",
+      "issue": "UGT1A1 mono/diglucuronide distinction supported; UDP omitted",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-BIL-R3",
+      "issue": "MRP2 exact source pending; transport compartment missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ENTERO-R1",
+      "issue": "intestinal deconjugation/reduction overview supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ENTERO-R2",
+      "issue": "stercobilin fate supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ENTERO-R3",
+      "issue": "portal recycling precise source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-ENTERO-R4",
+      "issue": "urobilin urine supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-AA-R1",
+      "issue": "PAH and BH4 supported; oxygen/cofactor products missing",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-AA-R2",
+      "issue": "GDH redox equation source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-AA-R3",
+      "issue": "GS ADP/Pi missing; source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-AA-R4",
+      "issue": "glutaminase water missing; source pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-AA-R5",
+      "issue": "two-step serotonin pathway supported by PMC9048412; split into TPH and decarboxylase",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PDH-R1",
+      "issue": "Core net substrates and products and matrix supported; H+ convention and cofactors/regulation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PUR-R1",
+      "issue": "PRPP formation supported; AMP supported by GKV047",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PUR-R2",
+      "issue": "summary: missing formyl-THF, bicarbonate, ATP and intermediates",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PUR-R3",
+      "issue": "summary: GTP/fumarate and enzymes require direct source",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PUR-R4",
+      "issue": "summary: IMP dehydrogenase/GMP synthetase and ATP require direct source",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PYR-R1",
+      "issue": "CPSII two ATP and cytosolic CAD supported; missing glutamate ADP Pi",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PYR-R2",
+      "issue": "summary omits carbamoylaspartate, dihydroorotate and mitochondrial DHODH",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PYR-R3",
+      "issue": "OPRT core supported; PPi direct evidence pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PYR-R4",
+      "issue": "OMP decarboxylase core supported; CO2 supported by PMC3243375",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PURDEG-R1",
+      "issue": "AMP via IMP or adenosine then inosine supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PURDEG-R2",
+      "issue": "GMP via guanosine and guanine supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PURDEG-R3",
+      "issue": "hypoxanthine oxidation supported; acceptor-specific equation pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PURDEG-R4",
+      "issue": "uric acid formation supported; distinguish oxidase/dehydrogenase",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PYRDEG-R1",
+      "issue": "uracil beta alanine and two intermediates supported; summary not equation",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-PYRDEG-R2",
+      "issue": "thymine beta aminoisobutyrate and intermediates supported; summary not equation",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-DNA-R1",
+      "issue": "ATP helicase and topoisomerase supported; distinguish duplex and separated strands",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-DNA-R2",
+      "issue": "primase supported; NTP/PPi pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-DNA-R3",
+      "issue": "primer and 5 to 3 extension supported; distinguish template from product; PPi pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-DNA-R4",
+      "issue": "ligase seals nick supported; ATP balance pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-RNA-R1",
+      "issue": "template-directed RNA; specify polymerase and PPi; detailed direction pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-RNA-R2",
+      "issue": "pre-mRNA specificity; capping splicing polyadenylation supported by OpenStax 15.4",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TRANSL-R1",
+      "issue": "charging core; ATP AMP PPi direct passage pending",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TRANSL-R2",
+      "issue": "initiator Met-tRNA and eukaryotic GTP factors supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TRANSL-R3",
+      "issue": "elongation uses peptide donor, GTP; distinguish peptide transfer from translocation",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "P-TRANSL-R4",
+      "issue": "release factor termination distinct from folding/maturation; supported",
+      "status": "open; revalidate exact claim and applicable balance"
+    },
+    {
+      "id": "HS-0631",
+      "issue": "Lingual lipase exists; distinguish secretion from site of major action.",
+      "status": "open"
+    },
+    {
+      "id": "HS-0841",
+      "issue": "Dietary heme is relatively bioavailable; do not equate unabsorbed heme with negligible nutritional iron absorption.",
+      "status": "open"
+    },
+    {
+      "id": "13.5",
+      "issue": "Trailing header Mục tiêu bài học &; original PDF required",
+      "status": "open"
+    },
+    {
+      "id": "F-R1",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R2",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R3",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R4",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R5",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R6",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R7",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R8",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R9",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R10",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R11",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R12",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R13",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R14",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R15",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R16",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R17",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R18",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R19",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R20",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R21",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R22",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R23",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R24",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R25",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R26",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R27",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R28",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R29",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R30",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R31",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R32",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R33",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R34",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R35",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R36",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R37",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R38",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R39",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R40",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R41",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R42",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R43",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R44",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R45",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R46",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R47",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R48",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R49",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R50",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R51",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R52",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R53",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R54",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R55",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R56",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R57",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R58",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R59",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R60",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R61",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R62",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R63",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R64",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R65",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R66",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R67",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R68",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R69",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R70",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R71",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R72",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R73",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R74",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R75",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R76",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R77",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R78",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R79",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R80",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R81",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R82",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R83",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R84",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R85",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "F-R86",
+      "issue": "independent relation verification and semantic mapping required",
+      "status": "open"
+    },
+    {
+      "id": "objective-1.2",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    },
+    {
+      "id": "objective-6.1",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    },
+    {
+      "id": "objective-10.1",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    },
+    {
+      "id": "objective-10.4",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    },
+    {
+      "id": "objective-11.1",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    },
+    {
+      "id": "objective-13.1",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    },
+    {
+      "id": "objective-13.5",
+      "issue": "candidate mapping and original PDF verification",
+      "status": "open"
+    }
+  ],
+  "counts": {
+    "uniqueSteps": 136,
+    "lotSteps": 25,
+    "uniqueCandidates": 75,
+    "missingSourceCandidates": 21,
+    "bank": 980
+  },
+  "limitations": "P-PYR zero keyword hits not proof of no coverage; no full semantic review; no objective PDF; backlog is record-level first pass, not complete atomic issue inventory; no graph changes."
+}
