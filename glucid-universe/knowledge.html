@@ -1719,6 +1719,93 @@ const jointProcesses = [
         }
       ]
     ]
+  },
+  {
+    "id": "phe-clinical",
+    "name": "Phenylalanin và tyrosin · ba điểm rối loạn",
+    "description": "So sánh vị trí thay đổi trong con đường để phân biệt phenylceton niệu, bạch tạng type 1 và alkapton niệu.",
+    "groups": [
+      "b11-6",
+      "b11-9",
+      "tca"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Phenylalanin",
+          "label": "Phenylalanin hydroxylase · cần BH₄",
+          "to": "Tyrosin"
+        },
+        {
+          "from": "Tyrosin",
+          "label": "Tyrosinase · qua các chất trung gian",
+          "to": "Melanin"
+        }
+      ],
+      [
+        {
+          "from": "Tyrosin",
+          "label": "Qua các bước thoái hóa đầu",
+          "to": "Homogentisat"
+        },
+        {
+          "from": "Homogentisat",
+          "label": "Homogentisat 1,2-dioxygenase",
+          "to": "Maleylacetoacetat"
+        },
+        {
+          "from": "Maleylacetoacetat",
+          "label": "Qua các bước tiếp theo",
+          "to": "Fumarat và acetoacetat"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "sphingo-clinical",
+    "name": "Glucosylceramid · bước liên quan Gaucher",
+    "description": "Đặt phản ứng trong lysosome để thấy chất nào tích khi enzyme suy giảm.",
+    "groups": [
+      "lip-pl"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Glucosylceramid",
+          "label": "Glucocerebrosidase · lysosome",
+          "to": "Ceramid và glucose"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "b12-carbon-clinical",
+    "name": "Propionyl-CoA · vitamin B12 và Krebs",
+    "description": "Theo carbon của các cơ chất tạo propionyl-CoA đến bước cần coenzym B12.",
+    "groups": [
+      "lip-box",
+      "b2-5",
+      "tca"
+    ],
+    "lanes": [
+      [
+        {
+          "from": "Propionyl-CoA",
+          "label": "Carboxyl hóa rồi đổi đồng phân methylmalonyl-CoA",
+          "to": "L-Methylmalonyl-CoA"
+        },
+        {
+          "from": "L-Methylmalonyl-CoA",
+          "label": "Methylmalonyl-CoA mutase · cần adenosylcobalamin",
+          "to": "Succinyl-CoA"
+        },
+        {
+          "from": "Succinyl-CoA",
+          "label": "Đi vào Krebs",
+          "to": "Succinat"
+        }
+      ]
+    ]
   }
 ];
 function processFromGroup(group) {
@@ -1726,6 +1813,806 @@ function processFromGroup(group) {
     from: step.in, to: step.out, label: step.enzyme, direction: step.direction, regulation: step.regulation
   })) : group.flow.map(([from, to, label, direction]) => ({ from, to, label, direction }));
   return { id: group.id, name: group.name, groups: [group.id], lanes: [steps] };
+}
+
+const clinicalCases = [
+  {
+    "id": "GSD-I",
+    "name": "Von Gierke (Ia/Ib)",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "gb",
+      "gng",
+      "blood"
+    ],
+    "maps": [
+      "gng-joint",
+      "glycogen-joint",
+      "gng",
+      "gb"
+    ],
+    "anchors": [
+      "Glucose-6-phosphatase"
+    ],
+    "questions": [
+      "HS-0622"
+    ],
+    "tier": "core",
+    "tissue": "gan, thận",
+    "chain": [
+      "Thiếu glucose-6-phosphatase (Ia) hoặc vận chuyển G6P vào lưới nội chất (Ib)",
+      "Giảm tạo glucose tự do",
+      "Tích glycogen ở gan, thận; tăng lactat",
+      "Hạ đường huyết lúc đói, gan to"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK534196/"
+  },
+  {
+    "id": "GSD-II",
+    "name": "Pompe",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "gb"
+    ],
+    "maps": [
+      "glycogen-joint",
+      "gb"
+    ],
+    "anchors": [],
+    "questions": [],
+    "tier": "extension",
+    "tissue": "cơ",
+    "chain": [
+      "Thiếu acid α-glucosidase lysosome",
+      "Giảm thoái hóa glycogen trong lysosome",
+      "Tích glycogen lysosome",
+      "Yếu cơ; thể nhũ nhi có bệnh cơ tim"
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6331362/"
+  },
+  {
+    "id": "GSD-III",
+    "name": "Cori–Forbes",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "gb"
+    ],
+    "maps": [
+      "glycogen-joint",
+      "gb"
+    ],
+    "anchors": [
+      "enzyme giải nhánh"
+    ],
+    "questions": [],
+    "tier": "extension",
+    "tissue": "gan, cơ",
+    "chain": [
+      "Thiếu enzyme cắt nhánh glycogen (AGL)",
+      "Thoái hóa glycogen không hoàn toàn",
+      "Tích glycogen dạng limit dextrin",
+      "Gan to, hạ đường huyết lúc đói; thể IIIa có bệnh cơ"
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6796997/"
+  },
+  {
+    "id": "GSD-V",
+    "name": "McArdle",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "gb",
+      "gly"
+    ],
+    "maps": [
+      "glycogen-joint",
+      "gb",
+      "gly"
+    ],
+    "anchors": [
+      "Glycogen phosphorylase"
+    ],
+    "questions": [],
+    "tier": "extension",
+    "tissue": "cơ",
+    "chain": [
+      "Thiếu glycogen phosphorylase cơ (PYGM)",
+      "Giảm huy động glycogen cơ",
+      "Giảm cung cấp cơ chất đường phân khi vận động",
+      "Đau cơ, mỏi cơ khi gắng sức; có thể tiêu cơ vân"
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6331362/"
+  },
+  {
+    "id": "G6PD",
+    "name": "Thiếu glucose-6-phosphate dehydrogenase",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "ppp",
+      "rbc"
+    ],
+    "maps": [
+      "ppp",
+      "hpp-joint",
+      "oxygen-joint"
+    ],
+    "anchors": [
+      "G6PD",
+      "Nhánh oxy hóa của HMP"
+    ],
+    "questions": [
+      "HS-0572"
+    ],
+    "tier": "core",
+    "tissue": "hồng cầu",
+    "chain": [
+      "Giảm hoạt độ enzyme bước đầu HMP",
+      "Giảm khả năng tạo NADPH khi stress oxy hóa",
+      "Giảm tái sinh glutathion khử",
+      "Tan máu, vàng da, nước tiểu sẫm"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470315/?report=classic"
+  },
+  {
+    "id": "HFI",
+    "name": "Bất dung nạp fructose di truyền",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "fru",
+      "gng"
+    ],
+    "maps": [
+      "sugar-joint",
+      "gng-joint"
+    ],
+    "anchors": [
+      "Aldolase B"
+    ],
+    "questions": [
+      "HS-0576"
+    ],
+    "tier": "core",
+    "tissue": "gan, thận",
+    "chain": [
+      "Thiếu aldolase B",
+      "Tích fructose-1-phosphat, giữ phosphat",
+      "Giảm ATP, cản huy động glycogen và tân tạo glucose",
+      "Nôn, hạ đường huyết sau ăn fructose, tổn thương gan/thận"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK333439/"
+  },
+  {
+    "id": "GAL",
+    "name": "Galactosemia cổ điển",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "gal"
+    ],
+    "maps": [
+      "sugar-joint"
+    ],
+    "anchors": [
+      "Galactose-1-P uridyltransferase"
+    ],
+    "questions": [
+      "HS-0578",
+      "HS-0628"
+    ],
+    "tier": "core",
+    "tissue": "gan, máu",
+    "chain": [
+      "Thiếu galactose-1-phosphate uridylyltransferase",
+      "Tích galactose-1-phosphat",
+      "Rối loạn chuyển hóa galactose",
+      "Trẻ bú kém, vàng da, suy gan, nguy cơ nhiễm khuẩn huyết E. coli"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1518/"
+  },
+  {
+    "id": "LAC",
+    "name": "Không dung nạp lactose",
+    "lessons": [
+      4,
+      9
+    ],
+    "groups": [
+      "dig",
+      "di"
+    ],
+    "maps": [
+      "glucid-structure"
+    ],
+    "anchors": [
+      "Lactase"
+    ],
+    "questions": [
+      "HS-0607"
+    ],
+    "tier": "core",
+    "tissue": "ruột",
+    "chain": [
+      "Giảm lactase bờ bàn chải",
+      "Lactose không được thủy phân đầy đủ",
+      "Tăng áp lực thẩm thấu và lên men ở đại tràng",
+      "Đầy hơi, đau bụng, tiêu chảy"
+    ],
+    "source": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/diagnosis"
+  },
+  {
+    "id": "DM1",
+    "name": "Đái tháo đường type 1",
+    "lessons": [
+      9,
+      10
+    ],
+    "groups": [
+      "horm",
+      "blood"
+    ],
+    "maps": [
+      "fed-fast",
+      "acetyl-joint",
+      "lip-ket"
+    ],
+    "anchors": [],
+    "questions": [
+      "HS-0602"
+    ],
+    "tier": "core",
+    "tissue": "gan, cơ, mô mỡ, máu",
+    "chain": [
+      "Phá hủy tự miễn tế bào beta tụy",
+      "Thiếu insulin tuyệt đối",
+      "Giảm thu nhận glucose phụ thuộc insulin, tăng sản xuất glucose ở gan",
+      "Tăng đường huyết, đa niệu, khát, nguy cơ nhiễm toan ceton"
+    ],
+    "source": "https://doi.org/10.2337/dc26-s002"
+  },
+  {
+    "id": "DM2",
+    "name": "Đái tháo đường type 2",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "horm",
+      "blood"
+    ],
+    "maps": [
+      "fed-fast"
+    ],
+    "anchors": [],
+    "questions": [],
+    "tier": "support",
+    "tissue": "gan, cơ, mô mỡ, máu",
+    "chain": [
+      "Kháng insulin kèm suy giảm khả năng tiết insulin",
+      "Giảm đáp ứng insulin ở mô đích",
+      "Tăng sản xuất glucose gan và giảm thu nhận glucose ở cơ",
+      "Tăng đường huyết; có thể không triệu chứng"
+    ],
+    "source": "https://doi.org/10.2337/dc26-s002"
+  },
+  {
+    "id": "POL",
+    "name": "Biến chứng con đường polyol",
+    "lessons": [
+      9
+    ],
+    "groups": [
+      "pol",
+      "blood"
+    ],
+    "maps": [
+      "sugar-joint"
+    ],
+    "anchors": [],
+    "questions": [
+      "HS-0577"
+    ],
+    "tier": "core",
+    "tissue": "thận",
+    "chain": [
+      "Tăng glucose máu kéo dài",
+      "Glucose chuyển thành sorbitol rồi fructose",
+      "Tích sorbitol và thay đổi cân bằng oxy hóa khử góp phần gây tổn thương",
+      "Theo câu nguồn: thủy tinh thể, thần kinh ngoại biên và cầu thận; đục thủy tinh thể"
+    ],
+    "source": ""
+  },
+  {
+    "id": "gaucher",
+    "name": "Gaucher",
+    "lessons": [
+      5
+    ],
+    "groups": [
+      "lip-pl"
+    ],
+    "maps": [
+      "sphingo-clinical"
+    ],
+    "anchors": [
+      "Glucocerebrosidase"
+    ],
+    "tissue": "Lysosome của đại thực bào",
+    "chain": [
+      "Giảm hoạt tính glucocerebrosidase",
+      "Tích lũy glucosylceramid",
+      "Gan lách to và có thể có tổn thương xương"
+    ],
+    "questions": [
+      "HS-0297"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1269/"
+  },
+  {
+    "id": "b12",
+    "name": "Thiếu vitamin B12 · nhánh methylmalonyl-CoA",
+    "lessons": [
+      2,
+      10
+    ],
+    "groups": [
+      "b2-5",
+      "lip-box"
+    ],
+    "maps": [
+      "b12-carbon-clinical"
+    ],
+    "anchors": [
+      "Methylmalonyl-CoA mutase"
+    ],
+    "tissue": "Ty thể",
+    "chain": [
+      "Giảm hoạt động của methylmalonyl-CoA mutase do thiếu coenzym B12",
+      "Methylmalonyl-CoA chuyển thành succinyl-CoA kém",
+      "Tăng acid methylmalonic"
+    ],
+    "questions": [
+      "HS-0643",
+      "HS-0082"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1328/"
+  },
+  {
+    "id": "ketone",
+    "name": "Tăng thể ceton và nhiễm toan ceton",
+    "lessons": [
+      9,
+      10,
+      14
+    ],
+    "groups": [
+      "lip-ket",
+      "horm"
+    ],
+    "maps": [
+      "acetyl-joint",
+      "fed-fast",
+      "lip-ket"
+    ],
+    "anchors": [
+      "Tạo thể ceton tại gan"
+    ],
+    "tissue": "Mô mỡ và gan",
+    "chain": [
+      "Thiếu insulin nặng làm tăng huy động acid béo",
+      "Gan tăng tạo acetoacetat và β-hydroxybutyrat",
+      "Khi tích lũy quá mức có thể gây nhiễm toan ceton"
+    ],
+    "questions": [
+      "HS-0684",
+      "HS-0647"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK620701/"
+  },
+  {
+    "id": "steatosis",
+    "name": "Gan nhiễm mỡ",
+    "lessons": [
+      10
+    ],
+    "groups": [
+      "lip-org",
+      "lip-tgm"
+    ],
+    "maps": [
+      "lip-org",
+      "fed-fast",
+      "lipid-balance"
+    ],
+    "anchors": [
+      "Xuất lipid"
+    ],
+    "tissue": "Tế bào gan",
+    "chain": [
+      "Mất cân bằng giữa acid béo vào hoặc được tổng hợp và lượng bị oxy hóa hoặc xuất qua VLDL",
+      "Triglycerid tích lại trong tế bào gan",
+      "Hình thành giọt lipid trong tế bào gan"
+    ],
+    "questions": [
+      "HS-0662",
+      "HS-0674",
+      "HS-0677",
+      "HS-0678",
+      "LG10-07",
+      "LG10-11"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK326742/"
+  },
+  {
+    "id": "atheroma",
+    "name": "Xơ vữa động mạch",
+    "lessons": [
+      10
+    ],
+    "groups": [
+      "lip-lp",
+      "lip-chol"
+    ],
+    "maps": [
+      "cholesterol-joint",
+      "lipid-transport"
+    ],
+    "anchors": [
+      "LDL"
+    ],
+    "tissue": "Thành động mạch",
+    "chain": [
+      "Các hạt chứa apoB, gồm LDL, bị giữ ở lớp dưới nội mô",
+      "Lipid tích tụ và kích hoạt phản ứng viêm tại chỗ",
+      "Góp phần hình thành mảng xơ vữa"
+    ],
+    "questions": [
+      "HS-0670",
+      "HS-0688",
+      "LG10-03"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK343489/"
+  },
+  {
+    "id": "pku",
+    "name": "Phenylceton niệu · thiếu PAH",
+    "lessons": [
+      11
+    ],
+    "groups": [
+      "b11-6"
+    ],
+    "maps": [
+      "phe-clinical",
+      "b11-6"
+    ],
+    "anchors": [
+      "Phenylalanin hydroxylase"
+    ],
+    "tissue": "Gan",
+    "chain": [
+      "Giảm hoạt tính phenylalanin hydroxylase",
+      "Giảm chuyển phenylalanin thành tyrosin, phenylalanin tăng",
+      "Nồng độ phenylalanin cao kéo dài ảnh hưởng phát triển thần kinh"
+    ],
+    "questions": [
+      "HS-0718"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1504/"
+  },
+  {
+    "id": "oca1",
+    "name": "Bạch tạng mắt–da type 1",
+    "lessons": [
+      11
+    ],
+    "groups": [
+      "b11-6"
+    ],
+    "maps": [
+      "phe-clinical"
+    ],
+    "anchors": [
+      "Tyrosinase"
+    ],
+    "tissue": "Tế bào sắc tố",
+    "chain": [
+      "Giảm hoặc mất hoạt tính tyrosinase",
+      "Giảm tổng hợp melanin từ tyrosin",
+      "Giảm sắc tố ở da, tóc và mắt"
+    ],
+    "questions": [
+      "HS-0718"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK590568/"
+  },
+  {
+    "id": "aku",
+    "name": "Alkapton niệu",
+    "lessons": [
+      11
+    ],
+    "groups": [
+      "b11-6"
+    ],
+    "maps": [
+      "phe-clinical"
+    ],
+    "anchors": [
+      "Homogentisat 1,2-dioxygenase"
+    ],
+    "tissue": "Nhánh thoái hóa tyrosin",
+    "chain": [
+      "Thiếu homogentisat 1,2-dioxygenase",
+      "Tích lũy acid homogentisic",
+      "Nước tiểu có thể sẫm khi để lâu, sắc tố tích trong mô liên kết"
+    ],
+    "questions": [
+      "HS-0718"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1454/"
+  },
+  {
+    "id": "ammonia",
+    "name": "Tăng amoniac do rối loạn chu trình urê",
+    "lessons": [
+      11,
+      14
+    ],
+    "groups": [
+      "b11-4",
+      "b14-3"
+    ],
+    "maps": [
+      "urea-joint"
+    ],
+    "anchors": [
+      "Carbamoyl phosphat"
+    ],
+    "tissue": "Gan và não",
+    "chain": [
+      "Giảm khả năng đưa nitơ vào chu trình urê",
+      "Amoniac tích trong máu",
+      "Có thể gây rối loạn chức năng não"
+    ],
+    "questions": [
+      "HS-0713"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1217/"
+  },
+  {
+    "id": "gout",
+    "name": "Gout · urat và thoái hóa purin",
+    "lessons": [
+      7,
+      12
+    ],
+    "groups": [
+      "b7-8",
+      "b12-3",
+      "b12-5"
+    ],
+    "maps": [
+      "purine-joint",
+      "b12-3"
+    ],
+    "anchors": [
+      "Xanthin oxidase"
+    ],
+    "tissue": "Khớp",
+    "chain": [
+      "Tăng urat kéo dài do giảm thải hoặc tăng tạo",
+      "Tinh thể urat monosodium lắng đọng",
+      "Tinh thể có thể kích hoạt viêm khớp"
+    ],
+    "questions": [
+      "HS-0778",
+      "HS-0784",
+      "HS-0814",
+      "HS-0441"
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3051156/"
+  },
+  {
+    "id": "metHb",
+    "name": "Methemoglobin huyết",
+    "lessons": [
+      8,
+      13
+    ],
+    "groups": [
+      "b8-8"
+    ],
+    "maps": [
+      "oxygen-joint"
+    ],
+    "anchors": [
+      "Oxy hóa sắt"
+    ],
+    "tissue": "Hồng cầu",
+    "chain": [
+      "Fe²⁺ trong hem bị oxy hóa thành Fe³⁺",
+      "Hem dạng Fe³⁺ mất khả năng gắn O₂",
+      "Methemoglobin tăng làm giảm khả năng vận chuyển oxy"
+    ],
+    "questions": [
+      "HS-0529",
+      "HS-0541",
+      "HS-0554",
+      "LG8-04",
+      "LG13-04"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK537317/"
+  },
+  {
+    "id": "hbs",
+    "name": "Hemoglobin S và hồng cầu hình liềm",
+    "lessons": [
+      8
+    ],
+    "groups": [
+      "b8-5"
+    ],
+    "maps": [
+      "heme-joint",
+      "oxygen-joint"
+    ],
+    "anchors": [
+      "Kết hợp globin"
+    ],
+    "tissue": "Chuỗi β-globin và hồng cầu",
+    "chain": [
+      "Thay glutamat bằng valin tại vị trí β6 của chuỗi globin trưởng thành",
+      "HbS dễ polymer hóa khi khử oxy",
+      "Hồng cầu dễ biến dạng và tan máu"
+    ],
+    "questions": [
+      "HS-0503",
+      "HS-0523",
+      "LG8-01"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK1377/"
+  },
+  {
+    "id": "hemolysis",
+    "name": "Vàng da trước gan · tan máu",
+    "lessons": [
+      8,
+      13
+    ],
+    "groups": [
+      "b13-2",
+      "b13-7"
+    ],
+    "maps": [
+      "jaundice-study",
+      "heme-joint"
+    ],
+    "anchors": [
+      "Tăng lượng bilirubin đưa đến gan"
+    ],
+    "tissue": "Hồng cầu và gan",
+    "chain": [
+      "Tăng thoái hóa hồng cầu",
+      "Tăng lượng bilirubin tự do đưa đến gan",
+      "Bilirubin tự do có thể tăng"
+    ],
+    "questions": [
+      "HS-0859",
+      "HS-0876",
+      "HS-0879"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK549796/"
+  },
+  {
+    "id": "gilbert",
+    "name": "Gilbert · giảm liên hợp bilirubin",
+    "lessons": [
+      13
+    ],
+    "groups": [
+      "b13-3",
+      "b13-7"
+    ],
+    "maps": [
+      "jaundice-study",
+      "uronate-joint"
+    ],
+    "anchors": [
+      "Liên hợp glucuronid"
+    ],
+    "tissue": "Gan",
+    "chain": [
+      "Giảm hoạt tính UGT1A1",
+      "Giảm liên hợp bilirubin",
+      "Bilirubin tự do có thể tăng từng đợt"
+    ],
+    "questions": [
+      "HS-0860",
+      "HS-0874"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/medgen/4891"
+  },
+  {
+    "id": "obstruction",
+    "name": "Vàng da sau gan · tắc mật",
+    "lessons": [
+      13
+    ],
+    "groups": [
+      "b13-4",
+      "b13-7"
+    ],
+    "maps": [
+      "jaundice-study",
+      "bile-joint"
+    ],
+    "anchors": [
+      "Bilirubin liên hợp khó đi xuống ruột"
+    ],
+    "tissue": "Đường mật và ruột",
+    "chain": [
+      "Dòng mật bị cản trở",
+      "Bilirubin liên hợp khó xuống ruột",
+      "Bilirubin liên hợp tăng trong máu, phân có thể bạc màu khi tắc mật rõ"
+    ],
+    "questions": [
+      "HS-0861",
+      "HS-0875",
+      "HS-0882",
+      "HS-0898"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK562172/"
+  }
+];
+const compoundAliases = new Map([
+  ['pyruvat tại gan', 'pyruvat'], ['pyruvat ở cơ', 'pyruvat'], ['pyruvate', 'pyruvat'],
+  ['lactat từ cơ', 'lactat'], ['lactate', 'lactat'], ['alanin tại gan', 'alanin'],
+  ['glucose-6-phosphat', 'glucose-6-p'], ['g6p', 'glucose-6-p'], ['oxaloacetate', 'oxaloacetat'],
+  ['bilirubin không liên hợp', 'bilirubin tự do'], ['dhap', 'dihydroxyaceton phosphat'],
+  ['acid methylmalonic', 'methylmalonat']
+]);
+function compoundKey(label) {
+  const key = label.normalize('NFC').trim().toLowerCase();
+  return compoundAliases.get(key) || key;
+}
+
+function caseCard(container, item) {
+  const detail = add(container, 'details', '');
+  add(detail, 'summary', item.name + ' · ' + item.lessons.map(lesson => 'B' + lesson).join(', '));
+  if (item.tissue) add(detail, 'p', 'Cơ quan hoặc vị trí · ' + item.tissue);
+  const chain = add(detail, 'ol', '');
+  for (const description of item.chain) add(chain, 'li', description);
+  if (item.tier === 'extension') add(detail, 'small', 'Nội dung mở rộng kế thừa từ Glucid.');
+  else if (item.tier === 'support') add(detail, 'small', 'Nội dung hỗ trợ kế thừa từ Glucid.');
+  if (item.questions.length) {
+    const list = add(detail, 'ul', '');
+    for (const id of item.questions) link(add(list, 'li', ''), id, '?q=' + id + '#study-filters');
+  }
+  if (item.source) link(detail, 'Nguồn đối chiếu', item.source);
+  return detail;
+}
+
+function clinicalCaseLinks(container, id) {
+  const related = clinicalCases.filter(item => item.questions.includes(id));
+  if (!related.length) return;
+  const list = add(container, 'ul', '');
+  for (const item of related) {
+    link(add(list, 'li', ''), item.name, '?' + new URLSearchParams({
+      process: item.maps[0], clinical: item.id
+    }) + '#so-do-qua-trinh');
+  }
 }
 
 function processGroups() {
@@ -1927,6 +2814,7 @@ function createBankStudy() {
         add(feedback, 'p', correct ? (guess.checked ? 'Đúng khóa nguồn · đã đánh dấu để ôn.' : 'Đúng theo khóa nguồn.')
           : 'Lệch khóa nguồn · đã đánh dấu để ôn.');
         if (row.explanation) add(feedback, 'p', row.explanation);
+        clinicalCaseLinks(feedback, row.id);
         const map = mapForQuestion.get(row.id);
         if (map) {
           const diagram = add(feedback, 'button', 'Xem lại sơ đồ liên quan');
@@ -2006,6 +2894,18 @@ function buildProcessViewer() {
   const continuation = add(panel, 'div', '');
   continuation.className = 'nav';
   panel.insertBefore(continuation, stepsPanel);
+  const clinicalAtStep = add(panel, 'div', '');
+  panel.insertBefore(clinicalAtStep, stepsPanel);
+  const illnessIndex = add(panel, 'details', '');
+  add(illnessIndex, 'summary', 'Tra bệnh lý theo bài');
+  const illnessPicker = add(add(illnessIndex, 'label', 'Bài '), 'select', '');
+  option(illnessPicker, '', 'Tất cả bệnh lý đã nối');
+  for (const lesson of D.objectives) {
+    if (clinicalCases.some(item => item.lessons.includes(lesson.lesson))) {
+      option(illnessPicker, String(lesson.lesson), 'B' + lesson.lesson + ' · ' + lesson.title);
+    }
+  }
+  const illnessList = add(illnessIndex, 'div', '');
   const practice = add(panel, 'details', '');
   const practiceHeading = add(practice, 'summary', '');
   const runBank = add(practice, 'button', 'Làm câu ngân hàng từ sơ đồ này');
@@ -2041,6 +2941,7 @@ function buildProcessViewer() {
 
   function drawProgress() {
     const step = current.lanes[laneIndex][stepIndex];
+    drawClinicalStep(step);
     backward.disabled = stepIndex === 0;
     forward.disabled = stepIndex === current.lanes[laneIndex].length - 1;
     branch.value = String(laneIndex);
@@ -2061,15 +2962,17 @@ function buildProcessViewer() {
     if (step.regulation) add(detail, 'p', step.regulation);
     continuation.replaceChildren();
     const compounds = [step.to, step.from];
+    const keys = new Set(compounds.map(compoundKey));
     const next = [];
     for (const map of jointProcesses) {
       if (map.id === current.id) continue;
-      for (const compound of compounds) {
-        const lane = map.lanes.findIndex(steps => steps.some(s => s.from === compound || s.to === compound));
-        if (lane < 0) continue;
-        const index = map.lanes[lane].findIndex(s => s.from === compound || s.to === compound);
+      const matches = s => keys.has(compoundKey(s.from)) || keys.has(compoundKey(s.to));
+      const lane = map.lanes.findIndex(steps => steps.some(matches));
+      if (lane >= 0) {
+        const index = map.lanes[lane].findIndex(matches);
+        const compound = [map.lanes[lane][index].from, map.lanes[lane][index].to]
+          .find(term => keys.has(compoundKey(term)));
         next.push({ map, lane, index, compound });
-        break;
       }
       if (next.length === 4) break;
     }
@@ -2078,6 +2981,53 @@ function buildProcessViewer() {
       button.onclick = () => openMap(map.id, true, lane, index);
     }
   }
+
+  function isClinicalStep(item, step) {
+    const text = [step.from, step.label || '', step.to].map(compoundKey);
+    return item.anchors.some(anchor => text.some(part => part.includes(compoundKey(anchor))));
+  }
+
+  function drawClinicalStep(step) {
+    clinicalAtStep.replaceChildren();
+    const candidates = clinicalCases.filter(item => item.maps.includes(current.id) ||
+      item.groups.some(group => current.groups.includes(group)));
+    const direct = candidates.filter(item => item.maps.includes(current.id) && isClinicalStep(item, step));
+    if (direct.length) {
+      add(clinicalAtStep, 'h3', 'Bệnh lý tại bước này');
+      for (const item of direct) caseCard(clinicalAtStep, item);
+    }
+    const related = candidates.filter(item => !direct.includes(item));
+    if (!related.length) return;
+    const overview = add(clinicalAtStep, 'details', '');
+    add(overview, 'summary', 'Bệnh lý liên quan đến quá trình (' + related.length + ')');
+    for (const item of related) caseCard(overview, item);
+  }
+
+  function openClinicalCase(item) {
+    const map = maps.get(item.maps[0]);
+    const lane = map.lanes.findIndex(steps => steps.some(step => isClinicalStep(item, step)));
+    const index = lane < 0 ? 0 : map.lanes[lane].findIndex(step => isClinicalStep(item, step));
+    openMap(map.id, true, Math.max(0, lane), index);
+    for (const summary of clinicalAtStep.querySelectorAll('summary')) {
+      if (summary.textContent.startsWith(item.name + ' · ')) {
+        summary.parentElement.open = true;
+        const overview = summary.parentElement.parentElement.closest('details');
+        if (overview) overview.open = true;
+      }
+    }
+  }
+
+  function showIllnessIndex() {
+    illnessList.replaceChildren();
+    const lesson = Number(illnessPicker.value);
+    for (const item of clinicalCases.filter(item => !lesson || item.lessons.includes(lesson))) {
+      const card = caseCard(illnessList, item);
+      const button = add(card, 'button', item.anchors.length ? 'Mở bước trên sơ đồ' : 'Mở sơ đồ liên quan');
+      button.onclick = () => openClinicalCase(item);
+    }
+  }
+  illnessPicker.onchange = showIllnessIndex;
+  showIllnessIndex();
 
   function openMap(id, scroll = false, lane = 0, step = 0, remember = true, fromQuestion = '') {
     const target = maps.get(id);
@@ -2149,6 +3099,8 @@ function buildProcessViewer() {
   };
   const requested = params.get('process');
   openMap(maps.has(requested) ? requested : 'gng-joint');
+  const clinical = clinicalCases.find(item => item.id === params.get('clinical'));
+  if (clinical) openClinicalCase(clinical);
   return openMap;
 }
 
@@ -3045,6 +3997,16 @@ function selectedSection() {
     link(panel, '← Quay về ' + objectiveId, '?objective=' + objectiveId + '#study-filters');
   }
   add(panel, 'h2', group.name);
+  const cases = clinicalCases.filter(item => item.groups.includes(group.id));
+  if (cases.length) {
+    const box = add(panel, 'details', '');
+    add(box, 'summary', 'Bệnh lý và cơ chế (' + cases.length + ')');
+    for (const item of cases) {
+      link(add(box, 'p', ''), item.name, '?' + new URLSearchParams({
+        process: item.maps[0], clinical: item.id
+      }) + '#so-do-qua-trinh');
+    }
+  }
   if (group.subject === 'glucid' && !group.id.startsWith('assessment-')) {
     for (const step of group.steps) {
       const detail = add(panel, 'details', '');
@@ -3138,6 +4100,7 @@ function showQuestion(panel, row) {
     }
   }
 
+  clinicalCaseLinks(detail, row.id);
   const links = add(detail, 'ul', '');
   for (const id of studyGroups(row)) {
     link(add(links, 'li', ''), groups.get(id).name, groupLink(id));
