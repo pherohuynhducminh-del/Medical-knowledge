@@ -198,12 +198,16 @@
         "Tính chất"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+          "scope": "Đơn vị cấu tạo; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -261,12 +265,16 @@
         "Acid béo"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
+          "scope": "Acid béo; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -279,12 +287,16 @@
         "Tính chất hóa học"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
+          "scope": "Acid béo; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -296,12 +308,16 @@
         "Acid amin"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "scope": "Acid amin; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -314,12 +330,16 @@
         "Peptide và protein"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "scope": "Acid amin; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -333,12 +353,16 @@
         "Nhận diện và chức năng"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "scope": "Acid amin; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -361,12 +385,16 @@
         "Nhận diện và chức năng"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "scope": "Acid amin; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -378,12 +406,16 @@
         "Nucleotid"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+          "scope": "ADN và ARN; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -396,12 +428,16 @@
         "ADN và ARN"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+          "scope": "ADN và ARN; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
@@ -426,12 +462,16 @@
         "Tính chất và ứng dụng"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": null,
       "audit_evidence": [
         {
           "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
           "scope": "Đối chiếu một phần cấu trúc và tính chất; chưa đủ toàn mục tiêu"
+        },
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+          "scope": "ADN và ARN; chưa nghiệm thu toàn mục tiêu"
         }
       ]
     },
