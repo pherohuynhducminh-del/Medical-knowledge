@@ -1,0 +1,440 @@
+{
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "parent": "01e02834be31015517b4313fab0ae071760420cf",
+  "previousReports": [
+    "qa/m2-m5-07-semantic-lot02.json",
+    "qa/m2-m5-07-semantic-lot03.json"
+  ],
+  "reviews": [
+    {
+      "id": "P-TRANS-R1",
+      "note": "ALT core editorial; exact source pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TRANS-R2",
+      "note": "AST core and PLP supported by NBK513323",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-UREA-R1",
+      "note": "CPS1 requires 2 ATP, 2 ADP; NAG activator; source schematic itself incomplete",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-UREA-R2",
+      "note": "OTC core, mitochondrial; phosphate balance pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-UREA-R3",
+      "note": "ASS core, cytosolic; AMP/PPi direct evidence from Voet companion",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-UREA-R4",
+      "note": "ASL products supported",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-UREA-R5",
+      "note": "arginase equation supported",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513323/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-HEME-R1",
+      "note": "ALAS PLP and isoform regulation supported; CO2/CoA omitted",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEME-R2",
+      "note": "2 ALA required; water omitted",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEME-R3",
+      "note": "4 PBG required; ammonia omitted",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEME-R4",
+      "note": "HMB cyclization supported; water balance pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEME-R5",
+      "note": "UROD decarboxylation products pending independent source",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-HEME-R6",
+      "note": "CPOX core supported; oxygen/CO2 details pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEME-R7",
+      "note": "PPOX core supported; oxygen/byproducts pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEME-R8",
+      "note": "ferrous insertion supported; proton balance pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEMDEG-R1",
+      "note": "Hb degradation overview; not dietary digestion",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549796/?report=classic",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEMDEG-R2",
+      "note": "heme to biliverdin supported; CO and Fe2+ from WSU diagram; oxygen/reductant omitted",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549796/?report=classic",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-HEMDEG-R3",
+      "note": "biliverdin reduction supported; exact NADPH balance pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549796/?report=classic",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-BIL-R1",
+      "note": "albumin transport supported; represent complex/dissociation",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549796/?report=classic",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-BIL-R2",
+      "note": "UGT1A1 mono/diglucuronide distinction supported; UDP omitted",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549796/?report=classic",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-BIL-R3",
+      "note": "MRP2 exact source pending; transport compartment missing",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549796/?report=classic",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-ENTERO-R1",
+      "note": "intestinal deconjugation/reduction overview supported",
+      "source": "https://learning.medicine.wsu.edu/wp-content/uploads/sites/4/2024/08/2024-21a-aminoacids-conversion.docx.pdf",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-ENTERO-R2",
+      "note": "stercobilin fate supported",
+      "source": "https://learning.medicine.wsu.edu/wp-content/uploads/sites/4/2024/08/2024-21a-aminoacids-conversion.docx.pdf",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-ENTERO-R3",
+      "note": "portal recycling precise source pending",
+      "source": "https://learning.medicine.wsu.edu/wp-content/uploads/sites/4/2024/08/2024-21a-aminoacids-conversion.docx.pdf",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-ENTERO-R4",
+      "note": "urobilin urine supported",
+      "source": "https://learning.medicine.wsu.edu/wp-content/uploads/sites/4/2024/08/2024-21a-aminoacids-conversion.docx.pdf",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-AA-R1",
+      "note": "PAH and BH4 supported; oxygen/cofactor products missing",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251883/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-AA-R2",
+      "note": "GDH redox equation source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251883/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-AA-R3",
+      "note": "GS ADP/Pi missing; source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251883/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-AA-R4",
+      "note": "glutaminase water missing; source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251883/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-AA-R5",
+      "note": "two-step serotonin pathway supported by PMC9048412; split into TPH and decarboxylase",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251883/",
+      "scope": "core/partial or editorial only; not balanced certification",
+      "previouslyMissing": true
+    }
+  ],
+  "questionCandidates": [
+    {
+      "process": "P-TRANS",
+      "ids": [
+        "HS-0081",
+        "HS-0705",
+        "HS-0706",
+        "HS-0731",
+        "HS-0746",
+        "HS-0750",
+        "HS-0763",
+        "HS-0959"
+      ]
+    },
+    {
+      "process": "P-UREA",
+      "ids": [
+        "HS-0046",
+        "HS-0706",
+        "HS-0711",
+        "HS-0713",
+        "HS-0730",
+        "HS-0731",
+        "HS-0751",
+        "HS-0752",
+        "HS-0917",
+        "HS-0921",
+        "HS-0922",
+        "HS-0940",
+        "HS-0954",
+        "HS-0968"
+      ]
+    },
+    {
+      "process": "P-HEME",
+      "ids": [
+        "HS-0177",
+        "HS-0853",
+        "HS-0854",
+        "HS-0855",
+        "HS-0856",
+        "HS-0872",
+        "HS-0880",
+        "HS-0883",
+        "HS-0886",
+        "HS-0887",
+        "HS-0888",
+        "HS-0889",
+        "HS-0891",
+        "HS-0895",
+        "HS-0902",
+        "HS-0904",
+        "HS-0910",
+        "HS-0921",
+        "HS-0940"
+      ]
+    },
+    {
+      "process": "P-HEMDEG",
+      "ids": [
+        "HS-0843",
+        "HS-0844",
+        "HS-0845",
+        "HS-0864",
+        "HS-0865",
+        "HS-0877",
+        "HS-0901",
+        "HS-0909",
+        "HS-0910"
+      ]
+    },
+    {
+      "process": "P-BIL",
+      "ids": [
+        "HS-0629",
+        "HS-0842",
+        "HS-0845",
+        "HS-0846",
+        "HS-0847",
+        "HS-0848",
+        "HS-0849",
+        "HS-0850",
+        "HS-0857",
+        "HS-0859",
+        "HS-0860",
+        "HS-0861",
+        "HS-0865",
+        "HS-0866",
+        "HS-0867",
+        "HS-0868",
+        "HS-0869",
+        "HS-0873",
+        "HS-0874",
+        "HS-0876",
+        "HS-0877",
+        "HS-0881",
+        "HS-0885",
+        "HS-0892",
+        "HS-0894",
+        "HS-0899",
+        "HS-0900",
+        "HS-0901",
+        "HS-0903",
+        "HS-0905",
+        "HS-0906",
+        "HS-0907",
+        "HS-0908",
+        "HS-0909"
+      ]
+    },
+    {
+      "process": "P-ENTERO",
+      "ids": [
+        "HS-0850",
+        "HS-0851",
+        "HS-0858",
+        "HS-0859",
+        "HS-0861",
+        "HS-0869",
+        "HS-0870",
+        "HS-0875",
+        "HS-0882",
+        "HS-0890",
+        "HS-0893",
+        "HS-0899",
+        "HS-0903",
+        "HS-0909"
+      ]
+    },
+    {
+      "process": "P-AA",
+      "ids": [
+        "HS-0368",
+        "HS-0380",
+        "HS-0381",
+        "HS-0418",
+        "HS-0443",
+        "HS-0709",
+        "HS-0710",
+        "HS-0715",
+        "HS-0716",
+        "HS-0717",
+        "HS-0718",
+        "HS-0733",
+        "HS-0735",
+        "HS-0746",
+        "HS-0785",
+        "HS-0786",
+        "HS-0810",
+        "HS-0811",
+        "HS-0932",
+        "HS-0948",
+        "HS-0956",
+        "HS-0977"
+      ]
+    }
+  ],
+  "manualMappings": [
+    [
+      "HS-0705",
+      "P-TRANS",
+      "direct"
+    ],
+    [
+      "HS-0711",
+      "P-UREA",
+      "direct"
+    ],
+    [
+      "HS-0853",
+      "P-HEME",
+      "direct"
+    ],
+    [
+      "HS-0854",
+      "P-HEME",
+      "direct; ALAS isoform caveat"
+    ],
+    [
+      "HS-0843",
+      "P-HEMDEG",
+      "direct"
+    ],
+    [
+      "HS-0844",
+      "P-HEMDEG",
+      "direct; iron oxidation state conflict, preserve key"
+    ],
+    [
+      "HS-0845",
+      "P-HEMDEG",
+      "direct"
+    ],
+    [
+      "HS-0850",
+      "P-ENTERO",
+      "direct"
+    ],
+    [
+      "HS-0851",
+      "P-ENTERO",
+      "direct; numeric ratio not independently validated"
+    ],
+    [
+      "HS-0629",
+      "P-BIL",
+      "direct"
+    ],
+    [
+      "HS-0368",
+      "P-AA",
+      "reject direct pathway link"
+    ]
+  ],
+  "additionalSources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9048412/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11625177/",
+    "https://ibf.iuh.edu.vn/wp-content/uploads/2017/06/Student-Companion-to-Accompany-Fundamentals-of-Biochemistry_Akif-Uzman-Jerry-Johnson-Wiliam-Widger-Joseph-Eikberg-Donald-Voet-Judith-G.-Voet-Charlotte-W.-Pratt_Wiley-2012.pdf"
+  ],
+  "limitations": "Lot02/03 open; no graph or bank edits; regex candidates not semantic coverage; no full balance; source pending where specified"
+}
