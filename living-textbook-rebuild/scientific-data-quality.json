@@ -1,0 +1,1139 @@
+{
+  "baseline": "4486f5745ca8c67a46f909060cc348095c268a62",
+  "reviews": [
+    {
+      "id": "P-PPP-R1",
+      "inputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-nadp-",
+          "coefficient": 1,
+          "formula": "C21H25N7O17P3",
+          "charge": -3
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-6-phosphogluconolacton",
+          "coefficient": 1,
+          "formula": "C6H9O9P",
+          "charge": -2
+        },
+        {
+          "id": "G-4",
+          "coefficient": 1,
+          "formula": "C21H26N7O17P3",
+          "charge": -4
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R2",
+      "inputs": [
+        {
+          "id": "K-6-phosphogluconolacton",
+          "coefficient": 1,
+          "formula": "C6H9O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-h2o",
+          "coefficient": 1,
+          "formula": "H2O",
+          "charge": 0
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-6-phosphogluconat",
+          "coefficient": 1,
+          "formula": "C6H10O10P",
+          "charge": -3
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R3",
+      "inputs": [
+        {
+          "id": "K-6-phosphogluconat",
+          "coefficient": 1,
+          "formula": "C6H10O10P",
+          "charge": -3
+        },
+        {
+          "id": "K-nadp-",
+          "coefficient": 1,
+          "formula": "C21H25N7O17P3",
+          "charge": -3
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-ribulose-5-p",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        },
+        {
+          "id": "K-co2",
+          "coefficient": 1,
+          "formula": "CO2",
+          "charge": 0
+        },
+        {
+          "id": "G-4",
+          "coefficient": 1,
+          "formula": "C21H26N7O17P3",
+          "charge": -4
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R4",
+      "inputs": [
+        {
+          "id": "K-ribulose-5-p",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-3",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R5",
+      "inputs": [
+        {
+          "id": "K-ribulose-5-p",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-xylulose-5-p",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R6",
+      "inputs": [
+        {
+          "id": "K-xylulose-5-p",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        },
+        {
+          "id": "G-3",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-sedoheptulose-7-p",
+          "coefficient": 1,
+          "formula": "C7H13O10P",
+          "charge": -2
+        },
+        {
+          "id": "K-glyceraldehyde-3-p",
+          "coefficient": 1,
+          "formula": "C3H5O6P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R7",
+      "inputs": [
+        {
+          "id": "K-sedoheptulose-7-p",
+          "coefficient": 1,
+          "formula": "C7H13O10P",
+          "charge": -2
+        },
+        {
+          "id": "K-glyceraldehyde-3-p",
+          "coefficient": 1,
+          "formula": "C3H5O6P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-fructose-6-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-erythrose-4-p",
+          "coefficient": 1,
+          "formula": "C4H7O7P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-PPP-R8",
+      "inputs": [
+        {
+          "id": "K-xylulose-5-p",
+          "coefficient": 1,
+          "formula": "C5H9O8P",
+          "charge": -2
+        },
+        {
+          "id": "K-erythrose-4-p",
+          "coefficient": 1,
+          "formula": "C4H7O7P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-fructose-6-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-glyceraldehyde-3-p",
+          "coefficient": 1,
+          "formula": "C3H5O6P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://journals.asm.org/doi/10.1128/ecosalplus.10.2.1",
+        "https://onlinelibrary.wiley.com/doi/10.1111/brv.12140"
+      ],
+      "scope": "equation and species convention from microbial model; human pathway source supports reaction class",
+      "context": "cytosol"
+    },
+    {
+      "id": "P-GS-R1",
+      "inputs": [
+        {
+          "id": "G-0",
+          "coefficient": 1,
+          "formula": "C6H12O6",
+          "charge": 0
+        },
+        {
+          "id": "G-32",
+          "coefficient": 1,
+          "formula": "C10H12N5O13P3",
+          "charge": -4
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-adp",
+          "coefficient": 1,
+          "formula": "C10H12N5O10P2",
+          "charge": -3
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GS-R2",
+      "inputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-glucose-1-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GS-R3",
+      "inputs": [
+        {
+          "id": "K-glucose-1-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-utp",
+          "coefficient": 1,
+          "formula": "C9H11N2O15P3",
+          "charge": -4
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-udp-glucose",
+          "coefficient": 1,
+          "formula": "C15H22N2O17P2",
+          "charge": -2
+        },
+        {
+          "id": "K-ppi",
+          "coefficient": 1,
+          "formula": "HP2O7",
+          "charge": -3
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GS-R4",
+      "inputs": [
+        {
+          "id": "K-udp-glucose",
+          "coefficient": null
+        },
+        {
+          "id": "G-2",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-2",
+          "coefficient": null
+        },
+        {
+          "id": "K-udp",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GS-R5",
+      "inputs": [
+        {
+          "id": "G-2",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-2",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GB-R1",
+      "inputs": [
+        {
+          "id": "G-2",
+          "coefficient": null
+        },
+        {
+          "id": "K-pi",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-glucose-1-p",
+          "coefficient": null
+        },
+        {
+          "id": "G-2",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GB-R2",
+      "inputs": [
+        {
+          "id": "G-2",
+          "coefficient": null
+        },
+        {
+          "id": "K-h2o",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-0",
+          "coefficient": null
+        },
+        {
+          "id": "G-2",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GB-R3",
+      "inputs": [
+        {
+          "id": "K-glucose-1-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GB-R4",
+      "inputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-h2o",
+          "coefficient": 1,
+          "formula": "H2O",
+          "charge": 0
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-0",
+          "coefficient": 1,
+          "formula": "C6H12O6",
+          "charge": 0
+        },
+        {
+          "id": "K-pi",
+          "coefficient": 1,
+          "formula": "HO4P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R1",
+      "inputs": [
+        {
+          "id": "G-6",
+          "coefficient": 1,
+          "formula": "C3H5O3",
+          "charge": -1
+        },
+        {
+          "id": "K-nad-",
+          "coefficient": 1,
+          "formula": "C21H26N7O14P2",
+          "charge": -1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-5",
+          "coefficient": 1,
+          "formula": "C3H3O3",
+          "charge": -1
+        },
+        {
+          "id": "G-27",
+          "coefficient": 1,
+          "formula": "C21H27N7O14P2",
+          "charge": -2
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R2",
+      "inputs": [
+        {
+          "id": "G-5",
+          "coefficient": 1,
+          "formula": "C3H3O3",
+          "charge": -1
+        },
+        {
+          "id": "G-32",
+          "coefficient": 1,
+          "formula": "C10H12N5O13P3",
+          "charge": -4
+        },
+        {
+          "id": "K-hco3-",
+          "coefficient": 1,
+          "formula": "CHO3",
+          "charge": -1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-14",
+          "coefficient": 1,
+          "formula": "C4H2O5",
+          "charge": -2
+        },
+        {
+          "id": "K-adp",
+          "coefficient": 1,
+          "formula": "C10H12N5O10P2",
+          "charge": -3
+        },
+        {
+          "id": "K-pi",
+          "coefficient": 1,
+          "formula": "HO4P",
+          "charge": -2
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R3",
+      "inputs": [
+        {
+          "id": "G-14",
+          "coefficient": 1,
+          "formula": "C4H2O5",
+          "charge": -2
+        },
+        {
+          "id": "K-gtp",
+          "coefficient": 1,
+          "formula": "C10H12N5O14P3",
+          "charge": -4
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-pep",
+          "coefficient": 1,
+          "formula": "C3H2O6P",
+          "charge": -3
+        },
+        {
+          "id": "K-gdp",
+          "coefficient": 1,
+          "formula": "C10H12N5O11P2",
+          "charge": -3
+        },
+        {
+          "id": "K-co2",
+          "coefficient": 1,
+          "formula": "CO2",
+          "charge": 0
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R4",
+      "inputs": [
+        {
+          "id": "K-pep",
+          "coefficient": 2,
+          "formula": "C3H2O6P",
+          "charge": -3
+        },
+        {
+          "id": "K-h2o",
+          "coefficient": 2,
+          "formula": "H2O",
+          "charge": 0
+        },
+        {
+          "id": "G-32",
+          "coefficient": 2,
+          "formula": "C10H12N5O13P3",
+          "charge": -4
+        },
+        {
+          "id": "G-27",
+          "coefficient": 2,
+          "formula": "C21H27N7O14P2",
+          "charge": -2
+        },
+        {
+          "id": "K-h-",
+          "coefficient": 2,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-adp",
+          "coefficient": 2,
+          "formula": "C10H12N5O10P2",
+          "charge": -3
+        },
+        {
+          "id": "K-nad-",
+          "coefficient": 2,
+          "formula": "C21H26N7O14P2",
+          "charge": -1
+        },
+        {
+          "id": "K-pi",
+          "coefficient": 2,
+          "formula": "HO4P",
+          "charge": -2
+        },
+        {
+          "id": "K-fructose-1-6-bisp",
+          "coefficient": 1,
+          "formula": "C6H10O12P2",
+          "charge": -4
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R5",
+      "inputs": [
+        {
+          "id": "K-fructose-1-6-bisp",
+          "coefficient": 1,
+          "formula": "C6H10O12P2",
+          "charge": -4
+        },
+        {
+          "id": "K-h2o",
+          "coefficient": 1,
+          "formula": "H2O",
+          "charge": 0
+        }
+      ],
+      "outputs": [
+        {
+          "id": "K-fructose-6-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-pi",
+          "coefficient": 1,
+          "formula": "HO4P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R6",
+      "inputs": [
+        {
+          "id": "K-fructose-6-p",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-GNG-R7",
+      "inputs": [
+        {
+          "id": "G-1",
+          "coefficient": 1,
+          "formula": "C6H11O9P",
+          "charge": -2
+        },
+        {
+          "id": "K-h2o",
+          "coefficient": 1,
+          "formula": "H2O",
+          "charge": 0
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-0",
+          "coefficient": 1,
+          "formula": "C6H12O6",
+          "charge": 0
+        },
+        {
+          "id": "K-pi",
+          "coefficient": 1,
+          "formula": "HO4P",
+          "charge": -2
+        }
+      ],
+      "residual": {},
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": null
+    },
+    {
+      "id": "P-CORI-R1",
+      "inputs": [
+        {
+          "id": "G-0",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-6",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": "peripheral tissue / blood / liver, step-specific context pending"
+    },
+    {
+      "id": "P-CORI-R2",
+      "inputs": [
+        {
+          "id": "G-6",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-6",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": "peripheral tissue / blood / liver, step-specific context pending"
+    },
+    {
+      "id": "P-CORI-R3",
+      "inputs": [
+        {
+          "id": "G-6",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-0",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": "peripheral tissue / blood / liver, step-specific context pending"
+    },
+    {
+      "id": "P-CORI-R4",
+      "inputs": [
+        {
+          "id": "G-0",
+          "coefficient": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-0",
+          "coefficient": null
+        }
+      ],
+      "residual": null,
+      "source": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+      ],
+      "scope": "pathway reference only; exact equation independent verification pending",
+      "context": "peripheral tissue / blood / liver, step-specific context pending"
+    }
+  ],
+  "aliases": [
+    {
+      "id": "A",
+      "candidate": "acetyl-CoA",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "B",
+      "candidate": "acetoacetyl-CoA",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "CoA",
+      "candidate": "coenzyme A",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "W",
+      "candidate": "water",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "HMG",
+      "candidate": "HMG-CoA",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "H",
+      "candidate": "proton",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "AcAc",
+      "candidate": "acetoacetate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "BHB",
+      "candidate": "beta-hydroxybutyrate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "NAD",
+      "candidate": "NAD+",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Acetone",
+      "candidate": "acetone",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "SucCoA",
+      "candidate": "succinyl-CoA",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Suc",
+      "candidate": "succinate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "KG",
+      "candidate": "alpha-ketoglutarate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Pyr",
+      "candidate": "pyruvate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Glu",
+      "candidate": "glutamate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Asp",
+      "candidate": "aspartate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "OAA",
+      "candidate": "oxaloacetate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "NH4",
+      "candidate": "ammonium",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "HCO3",
+      "candidate": "bicarbonate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "CP",
+      "candidate": "carbamoyl phosphate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Orn",
+      "candidate": "ornithine",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Cit",
+      "candidate": "citrulline",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "AS",
+      "candidate": "argininosuccinate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Arg",
+      "candidate": "arginine",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Fum",
+      "candidate": "fumarate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Urea",
+      "candidate": "urea",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "R5P",
+      "candidate": "ribose-5-phosphate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Mev",
+      "candidate": "mevalonate",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "NADP",
+      "candidate": "NADP+",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    },
+    {
+      "id": "Gln",
+      "candidate": "glutamine",
+      "status": "candidate from reaction context; not externally verified; no merge"
+    }
+  ],
+  "contexts": [
+    {
+      "process": "P-GS",
+      "context": "cytoplasm; fed state; insulin",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+    },
+    {
+      "process": "P-GB",
+      "context": "cytoplasm; hepatic fasting glucagon; skeletal muscle contraction; G6Pase in ER of gluconeogenic tissues",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK539802/"
+    },
+    {
+      "process": "P-CORI",
+      "context": "erythrocytes or exercising muscle, blood, liver",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/"
+    }
+  ],
+  "policy": "overlay only; original and website untouched"
+}
