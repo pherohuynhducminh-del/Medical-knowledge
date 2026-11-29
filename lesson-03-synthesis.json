@@ -1,0 +1,193 @@
+{
+  "lesson": 3,
+  "status": "editorial synthesis; independent verification pending",
+  "units": [
+    {
+      "title": "Năng lượng và công",
+      "content": "Dị hóa giải phóng năng lượng, đồng hóa sử dụng năng lượng. ATP liên kết các quá trình cung cấp và tiêu thụ năng lượng. Vận chuyển tích cực thực hiện công vận chuyển; co cơ thực hiện công cơ học.",
+      "source_ids": [
+        "HS-0141",
+        "HS-0152",
+        "HS-0178"
+      ],
+      "supplement": "Bổ sung: ΔG âm biểu thị chiều tự phát về nhiệt động; không quyết định tốc độ. Phản ứng liên hợp có tổng ΔG âm."
+    },
+    {
+      "title": "Oxy hóa – khử",
+      "content": "Oxy hóa là mất electron, khử là nhận electron. Electron chuyển thuận lợi từ cặp có thế khử thấp đến cặp có thế khử cao. NAD nhận hydride; các phản ứng khác gồm chuyển electron, khử hydro và gắn oxygen.",
+      "source_ids": [
+        "HS-0142",
+        "HS-0143",
+        "HS-0144",
+        "HS-0145",
+        "HS-0146",
+        "HS-0179",
+        "HS-0180",
+        "HS-0184",
+        "HS-0194",
+        "HS-0195",
+        "HS-0200"
+      ],
+      "supplement": "ΔG°′ = −nFΔE°′; F xấp xỉ 96.485 C/mol. Thế khử thực tế phụ thuộc hoạt độ và điều kiện."
+    },
+    {
+      "title": "Phosphoryl hóa",
+      "content": "Kinase chuyển nhóm phosphoryl; phosphatase thủy phân nhóm phosphate. Phosphoryl hóa có thể hoạt hóa hoặc ức chế enzyme. PEP và ATP có thế chuyển phosphoryl cao; acetyl-CoA có liên kết thioester.",
+      "source_ids": [
+        "HS-0147",
+        "HS-0148",
+        "HS-0149",
+        "HS-0150",
+        "HS-0151",
+        "HS-0181",
+        "HS-0182"
+      ],
+      "supplement": "Không đồng nhất mọi phosphoryl hóa với phản ứng thu năng; xét toàn bộ phản ứng liên hợp. Phân biệt phosphoryl hóa mức cơ chất và oxy hóa."
+    },
+    {
+      "title": "Đường phân và PDH",
+      "content": "Một glucose tạo 2 pyruvat, 2 ATP ròng và 2 NADH qua đường phân. PDH chuyển 2 pyruvat thành 2 acetyl-CoA, 2 CO₂ và 2 NADH. E1 dùng TPP, E2 lipoamide, E3 FAD; CoA và NAD⁺ cũng tham gia.",
+      "source_ids": [
+        "HS-0153",
+        "HS-0165",
+        "HS-0166",
+        "HS-0183",
+        "HS-0191",
+        "HS-0197",
+        "HS-0207"
+      ],
+      "supplement": "Thiếu PDH làm tăng lactate và alanine; PDHA1 là nguyên nhân thường gặp."
+    },
+    {
+      "title": "Krebs: tám phản ứng",
+      "content": "Acetyl-CoA + oxaloacetat → citrat → isocitrat → α-cetoglutarat → succinyl-CoA → succinat → fumarat → malat → oxaloacetat. Các enzyme lần lượt: citrate synthase, aconitase, isocitrate DH, α-ketoglutarate DH, succinyl-CoA synthetase, succinate DH, fumarase, malate DH. Một vòng tạo 3 NADH, 1 FADH₂, 1 GTP/ATP và 2 CO₂.",
+      "source_ids": [
+        "HS-0167",
+        "HS-0168",
+        "HS-0169",
+        "HS-0170",
+        "HS-0171",
+        "HS-0172",
+        "HS-0173",
+        "HS-0188",
+        "HS-0189",
+        "HS-0190",
+        "HS-0198",
+        "HS-0199",
+        "HS-0203",
+        "HS-0210"
+      ],
+      "supplement": "Aconitase thuận nghịch. Hai carbon acetyl không bị thải ngay trong vòng đầu. Malonat ức chế cạnh tranh succinate DH."
+    },
+    {
+      "title": "Điều hòa và liên hệ Krebs",
+      "content": "Citrate synthase, isocitrate DH và α-ketoglutarate DH là các điểm điều hòa. Citrat cung cấp carbon tổng hợp acid béo; α-cetoglutarat liên hệ glutamat; succinyl-CoA tham gia tổng hợp hem; oxaloacetat liên hệ aspartat và tân tạo glucose.",
+      "source_ids": [
+        "HS-0174",
+        "HS-0175",
+        "HS-0176",
+        "HS-0177",
+        "HS-0202",
+        "HS-0209"
+      ],
+      "supplement": "Krebs vừa dị hóa vừa đồng hóa; phản ứng bổ sung trung gian như pyruvate carboxylase duy trì oxaloacetat. Các liên hệ bệnh lý không đồng nghĩa quan hệ nhân quả đơn nhất."
+    },
+    {
+      "title": "Chuỗi vận chuyển electron",
+      "content": "NADH → I → CoQ → III → cytochrom c → IV → O₂. Electron từ succinate đi qua II đến CoQ. I, III, IV chuyển proton qua màng trong; II không bơm proton. O₂ là chất nhận electron cuối cùng. SOD và catalase tham gia bảo vệ chống ROS.",
+      "source_ids": [
+        "HS-0154",
+        "HS-0155",
+        "HS-0156",
+        "HS-0157",
+        "HS-0185",
+        "HS-0196",
+        "HS-0204",
+        "HS-0206"
+      ],
+      "supplement": "Mỗi cặp electron từ NADH tương ứng khoảng 10 H⁺ chuyển qua màng; từ succinate khoảng 6 H⁺. SOD tạo H₂O₂, catalase phân hủy H₂O₂."
+    },
+    {
+      "title": "ATP synthase và hiệu suất",
+      "content": "F₀ dẫn proton và tạo chuyển động quay; F₁ chứa các vị trí xúc tác β, trục γ và khối α₃β₃. Các trạng thái lỏng, chặt, mở cho phép gắn cơ chất, tạo và giải phóng ATP. Ước tính hiện đại: NADH 2,5 ATP; FADH₂ 1,5 ATP; acetyl-CoA 10 ATP; pyruvat 12,5 ATP.",
+      "source_ids": [
+        "HS-0158",
+        "HS-0159",
+        "HS-0161",
+        "HS-0162",
+        "HS-0163",
+        "HS-0164",
+        "HS-0186",
+        "HS-0192",
+        "HS-0193",
+        "HS-0201",
+        "HS-0208"
+      ],
+      "supplement": "Động lực proton gồm điện thế màng và gradient pH. P/O cổ điển 3/2 khác ước tính hiện đại 2,5/1,5; không áp dụng số tiểu đơn vị của một mô hình cho mọi loài."
+    },
+    {
+      "title": "Ức chế và tháo ghép",
+      "content": "Rotenon ức chế I; antimycin A ức chế III; cyanide và CO ức chế IV.",
+      "source_ids": [
+        "HS-0160",
+        "HS-0187",
+        "HS-0205"
+      ],
+      "supplement": "Chất tháo ghép làm tiêu tán gradient proton, khác chất chặn vận chuyển electron. CO còn làm giảm vận chuyển oxygen bởi hemoglobin."
+    }
+  ],
+  "objectives": [
+    {
+      "id": 1,
+      "units": [
+        1,
+        4
+      ],
+      "gap": "Nhiệt động và liên hợp phản ứng"
+    },
+    {
+      "id": 2,
+      "units": [
+        2
+      ],
+      "gap": "Liên hệ ΔG và ΔE"
+    },
+    {
+      "id": 3,
+      "units": [
+        3,
+        8
+      ],
+      "gap": "Phân biệt các kiểu phosphoryl hóa"
+    },
+    {
+      "id": 4,
+      "units": [
+        5,
+        6
+      ],
+      "gap": "Bổ sung trung gian và điều hòa"
+    },
+    {
+      "id": 5,
+      "units": [
+        7,
+        8,
+        9
+      ],
+      "gap": "Động lực proton, tháo ghép, shuttle NADH"
+    }
+  ],
+  "flags": [
+    147,
+    152,
+    159,
+    161,
+    178,
+    186,
+    187,
+    193,
+    203
+  ],
+  "reference_for_review": "https://open.oregonstate.education/biochemfreeforall/"
+}
