@@ -1,0 +1,1037 @@
+{
+  "parent": "cf50a251f6a68dd70aa87d6065aabcdb4a9eac56",
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "patches": [
+    {
+      "id": "P-GS-R1",
+      "before": {
+        "id": "P-GS-R1",
+        "inputs": [
+          "G-0",
+          "G-32"
+        ],
+        "outputs": [
+          "G-1",
+          "K-adp"
+        ],
+        "catalyst": "G-114",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "GLY-R1 alias candidate; hepatic glucokinase"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/"
+    },
+    {
+      "id": "P-GS-R2",
+      "before": {
+        "id": "P-GS-R2",
+        "inputs": [
+          "G-1"
+        ],
+        "outputs": [
+          "K-glucose-1-p"
+        ],
+        "catalyst": "K-phosphoglucomutase",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-glucose-1-p",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "GB-R3 reverse; alpha anomer RHEA:23536"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": "https://www.rhea-db.org/rhea/23536"
+    },
+    {
+      "id": "P-GS-R3",
+      "before": {
+        "id": "P-GS-R3",
+        "inputs": [
+          "K-glucose-1-p",
+          "K-utp"
+        ],
+        "outputs": [
+          "K-udp-glucose",
+          "K-ppi"
+        ],
+        "catalyst": "K-udp-glucose-pyrophosphorylase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "K-glucose-1-p",
+              "coefficient": 1
+            },
+            {
+              "id": "K-utp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-udp-glucose",
+              "coefficient": 1
+            },
+            {
+              "id": "K-ppi",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "PPi hydrolysis drives reaction; roster provisional"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/"
+    },
+    {
+      "id": "P-GS-R4",
+      "before": {
+        "id": "P-GS-R4",
+        "inputs": [
+          "K-udp-glucose",
+          "G-2"
+        ],
+        "outputs": [
+          "G-2",
+          "K-udp"
+        ],
+        "catalyst": "G-127",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": null,
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "UDP-glucose + glycogen(n) → UDP + glycogen(n+1); primer required"
+      },
+      "residual": null,
+      "status": "candidate",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/"
+    },
+    {
+      "id": "P-GS-R5",
+      "before": {
+        "id": "P-GS-R5",
+        "inputs": [
+          "G-2"
+        ],
+        "outputs": [
+          "G-2"
+        ],
+        "catalyst": "K-branching-enzyme",
+        "kind": "branch_formation",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": null,
+        "multiplicity": null,
+        "compartment": "cytosol",
+        "note": "transfer alpha1,4 segment to alpha1,6 branch; polymer topology"
+      },
+      "residual": null,
+      "status": "candidate",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/"
+    },
+    {
+      "id": "P-GB-R1",
+      "before": {
+        "id": "P-GB-R1",
+        "inputs": [
+          "G-2",
+          "K-pi"
+        ],
+        "outputs": [
+          "K-glucose-1-p",
+          "G-2"
+        ],
+        "catalyst": "K-glycogen-phosphorylase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": null,
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "glycogen(n)+Pi → glycogen(n-1)+G1P; PLP"
+      },
+      "residual": null,
+      "status": "candidate",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
+    },
+    {
+      "id": "P-GB-R2",
+      "before": {
+        "id": "P-GB-R2",
+        "inputs": [
+          "G-2",
+          "K-h2o"
+        ],
+        "outputs": [
+          "G-0",
+          "G-2"
+        ],
+        "catalyst": "K-debranching-enzyme",
+        "kind": "branch_removal",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": null,
+        "multiplicity": null,
+        "compartment": "cytosol",
+        "note": "split transferase of three residues then alpha1,6 hydrolysis"
+      },
+      "residual": null,
+      "status": "candidate",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
+    },
+    {
+      "id": "P-GB-R3",
+      "before": {
+        "id": "P-GB-R3",
+        "inputs": [
+          "K-glucose-1-p"
+        ],
+        "outputs": [
+          "G-1"
+        ],
+        "catalyst": "K-phosphoglucomutase",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "K-glucose-1-p",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "RHEA:23536; alpha anomer"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": "https://www.rhea-db.org/rhea/23536"
+    },
+    {
+      "id": "P-GB-R4",
+      "before": {
+        "id": "P-GB-R4",
+        "inputs": [
+          "G-1",
+          "K-h2o"
+        ],
+        "outputs": [
+          "G-0",
+          "K-pi"
+        ],
+        "catalyst": "G-125",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "ER lumen",
+        "note": "RHEA:16690; liver kidney intestine; not skeletal muscle"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": "https://www.rhea-db.org/rhea/16690"
+    },
+    {
+      "id": "P-GNG-R1",
+      "before": {
+        "id": "P-GNG-R1",
+        "inputs": [
+          "G-6",
+          "K-nad-"
+        ],
+        "outputs": [
+          "G-5",
+          "G-27"
+        ],
+        "catalyst": "G-117",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-6",
+              "coefficient": 1
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 2,
+        "compartment": "cytosol",
+        "note": "lactate route only"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": null
+    },
+    {
+      "id": "P-GNG-R2",
+      "before": {
+        "id": "P-GNG-R2",
+        "inputs": [
+          "G-5",
+          "G-32",
+          "K-hco3-"
+        ],
+        "outputs": [
+          "G-14",
+          "K-adp",
+          "K-pi"
+        ],
+        "catalyst": "G-126",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1
+            },
+            {
+              "id": "K-hco3-",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-14",
+              "coefficient": 1
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 2,
+        "compartment": "mitochondrial matrix",
+        "note": "biotin; acetyl-CoA activation candidate"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": null
+    },
+    {
+      "id": "P-GNG-R3",
+      "before": {
+        "id": "P-GNG-R3",
+        "inputs": [
+          "G-14",
+          "K-gtp"
+        ],
+        "outputs": [
+          "K-pep",
+          "K-gdp",
+          "K-co2"
+        ],
+        "catalyst": "G-139",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-14",
+              "coefficient": 1
+            },
+            {
+              "id": "K-gtp",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-pep",
+              "coefficient": 1
+            },
+            {
+              "id": "K-gdp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 2,
+        "compartment": "cytosol or mitochondria",
+        "note": "PCK1/PCK2 context"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": null
+    },
+    {
+      "id": "P-GNG-R4",
+      "before": {
+        "id": "P-GNG-R4",
+        "inputs": [
+          "K-pep"
+        ],
+        "outputs": [
+          "K-fructose-1-6-bisp"
+        ],
+        "catalyst": null,
+        "kind": "shared_reversible_glycolysis_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "K-pep",
+              "coefficient": 2
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 2
+            },
+            {
+              "id": "G-32",
+              "coefficient": 2
+            },
+            {
+              "id": "G-27",
+              "coefficient": 2
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 2
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-fructose-1-6-bisp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 2
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 2
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 2
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "summary reverse enolase, mutase, PGK, GAPDH, TPI, aldolase"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": null
+    },
+    {
+      "id": "P-GNG-R5",
+      "before": {
+        "id": "P-GNG-R5",
+        "inputs": [
+          "K-fructose-1-6-bisp",
+          "K-h2o"
+        ],
+        "outputs": [
+          "K-fructose-6-p",
+          "K-pi"
+        ],
+        "catalyst": "K-fructose-1-6-bisphosphatase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "K-fructose-1-6-bisp",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-fructose-6-p",
+              "coefficient": 1
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "FBPase1; AMP and F2,6BP inhibition candidate"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": null
+    },
+    {
+      "id": "P-GNG-R6",
+      "before": {
+        "id": "P-GNG-R6",
+        "inputs": [
+          "K-fructose-6-p"
+        ],
+        "outputs": [
+          "G-1"
+        ],
+        "catalyst": "K-phosphoglucose-isomerase",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "K-fructose-6-p",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "cytosol",
+        "note": "reverse GLY-R2"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": null
+    },
+    {
+      "id": "P-GNG-R7",
+      "before": {
+        "id": "P-GNG-R7",
+        "inputs": [
+          "G-1",
+          "K-h2o"
+        ],
+        "outputs": [
+          "G-0",
+          "K-pi"
+        ],
+        "catalyst": "G-125",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1
+            }
+          ]
+        },
+        "multiplicity": 1,
+        "compartment": "ER lumen",
+        "note": "GB-R4 canonical candidate"
+      },
+      "residual": {},
+      "status": "candidate",
+      "source": "https://www.rhea-db.org/rhea/16690"
+    }
+  ],
+  "formulaRoster": {
+    "G-14": [
+      "C4H2O5",
+      -2
+    ],
+    "G-8": [
+      "C23H34N7O17P3S",
+      -4
+    ],
+    "K-h2o": [
+      "H2O",
+      0
+    ],
+    "K-citrat": [
+      "C6H5O7",
+      -3
+    ],
+    "K-coa-sh": [
+      "C21H32N7O16P3S",
+      -4
+    ],
+    "K-h-": [
+      "H",
+      1
+    ],
+    "K-isocitrat": [
+      "C6H5O7",
+      -3
+    ],
+    "G-15": [
+      "C5H4O5",
+      -2
+    ],
+    "G-16": [
+      "C25H35N7O19P3S",
+      -5
+    ],
+    "K-nad-": [
+      "C21H26N7O14P2",
+      -1
+    ],
+    "G-27": [
+      "C21H27N7O14P2",
+      -2
+    ],
+    "K-co2": [
+      "CO2",
+      0
+    ],
+    "K-gdp": [
+      "C10H12N5O11P2",
+      -3
+    ],
+    "K-gtp": [
+      "C10H12N5O14P3",
+      -4
+    ],
+    "K-pi": [
+      "HO4P",
+      -2
+    ],
+    "K-succinat": [
+      "C4H4O4",
+      -2
+    ],
+    "K-fumarat": [
+      "C4H2O4",
+      -2
+    ],
+    "K-malat": [
+      "C4H4O5",
+      -2
+    ],
+    "K-coenzyme-q": [
+      "C59H90O4",
+      0
+    ],
+    "K-qh2": [
+      "C59H92O4",
+      0
+    ],
+    "G-5": [
+      "C3H3O3",
+      -1
+    ],
+    "G-0": [
+      "C6H12O6",
+      0
+    ],
+    "G-32": [
+      "C10H12N5O13P3",
+      -4
+    ],
+    "K-adp": [
+      "C10H12N5O10P2",
+      -3
+    ],
+    "G-1": [
+      "C6H11O9P",
+      -2
+    ],
+    "K-fructose-6-p": [
+      "C6H11O9P",
+      -2
+    ],
+    "K-fructose-1-6-bisp": [
+      "C6H10O12P2",
+      -4
+    ],
+    "K-dhap": [
+      "C3H5O6P",
+      -2
+    ],
+    "K-glyceraldehyde-3-p": [
+      "C3H5O6P",
+      -2
+    ],
+    "K-1-3-bisphosphoglycerat": [
+      "C3H4O10P2",
+      -4
+    ],
+    "K-3-phosphoglycerat": [
+      "C3H4O7P",
+      -3
+    ],
+    "K-2-phosphoglycerat": [
+      "C3H4O7P",
+      -3
+    ],
+    "K-pep": [
+      "C3H2O6P",
+      -3
+    ],
+    "K-o2": [
+      "O2",
+      0
+    ],
+    "K-glucose-1-p": [
+      "C6H11O9P",
+      -2
+    ],
+    "K-utp": [
+      "C9H11N2O15P3",
+      -4
+    ],
+    "K-udp": [
+      "C9H11N2O12P2",
+      -3
+    ],
+    "K-udp-glucose": [
+      "C15H22N2O17P2",
+      -2
+    ],
+    "K-ppi": [
+      "HP2O7",
+      -3
+    ],
+    "G-6": [
+      "C3H5O3",
+      -1
+    ],
+    "K-hco3-": [
+      "CHO3",
+      -1
+    ]
+  },
+  "additionalCandidates": [
+    {
+      "id": "C-GS-PRIMER",
+      "parent": "P-GS-R4",
+      "kind": "primer formation",
+      "enzyme": "glycogenin",
+      "status": "direct source pending"
+    },
+    {
+      "id": "C-GB-TRANSFER",
+      "parent": "P-GB-R2",
+      "kind": "polymer transfer",
+      "residues": 3,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
+    },
+    {
+      "id": "C-GB-HYDROLYSIS",
+      "parent": "P-GB-R2",
+      "kind": "alpha1,6 hydrolysis",
+      "freeGlucose": 1,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
+    }
+  ],
+  "regulation": {
+    "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539802/",
+    "insulin": "promotes glycogen synthesis",
+    "glucagon": "promotes hepatic glycogen breakdown",
+    "epinephrine": "candidate tissue-specific regulation; direct evidence pending"
+  },
+  "tests": {
+    "unique": 16,
+    "residuals": [
+      [
+        "P-GS-R1",
+        {}
+      ],
+      [
+        "P-GS-R2",
+        {}
+      ],
+      [
+        "P-GS-R3",
+        {}
+      ],
+      [
+        "P-GS-R4",
+        null
+      ],
+      [
+        "P-GS-R5",
+        null
+      ],
+      [
+        "P-GB-R1",
+        null
+      ],
+      [
+        "P-GB-R2",
+        null
+      ],
+      [
+        "P-GB-R3",
+        {}
+      ],
+      [
+        "P-GB-R4",
+        {}
+      ],
+      [
+        "P-GNG-R1",
+        {}
+      ],
+      [
+        "P-GNG-R2",
+        {}
+      ],
+      [
+        "P-GNG-R3",
+        {}
+      ],
+      [
+        "P-GNG-R4",
+        {}
+      ],
+      [
+        "P-GNG-R5",
+        {}
+      ],
+      [
+        "P-GNG-R6",
+        {}
+      ],
+      [
+        "P-GNG-R7",
+        {}
+      ]
+    ],
+    "netPyruvate": {
+      "G-5": -2,
+      "G-32": -4,
+      "K-hco3-": -2,
+      "K-adp": 4,
+      "K-pi": 6,
+      "K-gtp": -2,
+      "K-gdp": 2,
+      "K-co2": 2,
+      "K-h2o": -4,
+      "G-27": -2,
+      "K-nad-": 2,
+      "G-0": 1
+    },
+    "netBalance": {}
+  },
+  "verifiedPriorSpecies": [
+    {
+      "name": "Glucose",
+      "chebi": 4167,
+      "formula": "C6H12O6",
+      "charge": 0
+    },
+    {
+      "name": "glucose 6-phosphate",
+      "chebi": 61548,
+      "formula": "C6H11O9P",
+      "charge": -2
+    },
+    {
+      "name": "water",
+      "chebi": 15377,
+      "formula": "H2O",
+      "charge": 0
+    },
+    {
+      "name": "phosphate",
+      "chebi": 43474,
+      "formula": "HO4P",
+      "charge": -2
+    },
+    {
+      "name": "proton",
+      "chebi": 15378,
+      "formula": "H",
+      "charge": 1
+    }
+  ],
+  "closedBacklog": [],
+  "limitations": "No direct ChEBI retrieval; GNG direct source absent this lot; candidate roster not certified; polymer equations not tested; no graph edits",
+  "revision": "Add missing 2 NAD+ to GNG-R4 products and rerun balance tests"
+}
