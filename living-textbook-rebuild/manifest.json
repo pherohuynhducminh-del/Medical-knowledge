@@ -1,0 +1,14 @@
+{
+  "baseline": "4486f5745ca8c67a46f909060cc348095c268a62",
+  "source": "living-textbook/p1-p2-foundation.json",
+  "counts": {
+    "entities": 324,
+    "reactions": 136,
+    "processes": 29,
+    "assertions": 86,
+    "reactionEdges": 602,
+    "unresolved": 30
+  },
+  "policy": "Original data retained unchanged; no existing application files modified",
+  "status": "Foundation deployment probe; scientific validation pending"
+}
