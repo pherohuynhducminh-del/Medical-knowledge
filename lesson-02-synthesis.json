@@ -1,0 +1,144 @@
+{
+  "lesson": 2,
+  "status": "editorial synthesis; independent verification pending",
+  "units": [
+    {
+      "title": "Nhiệt động và động học",
+      "content": "Ở cân bằng động tốc độ thuận bằng nghịch. ΔG âm cho phép phản ứng tự phát về nhiệt động; ΔG°′ quy ước pH 7 và liên hệ hằng số cân bằng qua −RT ln K′.",
+      "source_ids": [
+        "HS-0071",
+        "HS-0072",
+        "HS-0073",
+        "HS-0122"
+      ]
+    },
+    {
+      "title": "Vitamin tan trong dầu",
+      "content": "A, D, E, K tan trong dầu. A liên hệ thị giác; D liên hệ khoáng hóa xương; E chống oxy hóa; K cần cho hoạt hóa các yếu tố đông máu II, VII, IX, X.",
+      "source_ids": [
+        "HS-0074",
+        "HS-0075",
+        "HS-0076",
+        "HS-0077",
+        "HS-0078",
+        "HS-0124",
+        "HS-0126"
+      ]
+    },
+    {
+      "title": "Vitamin tan trong nước",
+      "content": "B1 là tiền chất TPP; B2 tạo FMN/FAD; B3 tạo NAD/NADP; B5 tham gia CoA; B6 tạo PLP; folat và B12 liên hệ tạo máu; C tham gia tổng hợp collagen và phản ứng oxy hóa khử.",
+      "source_ids": [
+        "HS-0079",
+        "HS-0080",
+        "HS-0081",
+        "HS-0082",
+        "HS-0083",
+        "HS-0084",
+        "HS-0123",
+        "HS-0125"
+      ]
+    },
+    {
+      "title": "Cấu tạo và danh pháp enzyme",
+      "content": "Apoenzyme kết hợp cofactor tạo holoenzyme. Cofactor có thể là ion kim loại hoặc coenzyme hữu cơ. Danh pháp EC phân loại theo phản ứng; lyase phân ly không thủy phân, isomerase xúc tác đồng phân hóa.",
+      "source_ids": [
+        "HS-0085",
+        "HS-0086",
+        "HS-0087",
+        "HS-0088",
+        "HS-0089",
+        "HS-0090",
+        "HS-0091",
+        "HS-0127",
+        "HS-0128",
+        "HS-0129",
+        "HS-0130"
+      ]
+    },
+    {
+      "title": "Trung tâm hoạt động và đặc hiệu",
+      "content": "Mô hình cảm ứng mô tả thay đổi cấu dạng khi gắn cơ chất. Zymogen được hoạt hóa bằng cắt peptide; enteropeptidase hoạt hóa trypsinogen. Enzyme có đặc hiệu cơ chất, phản ứng và lập thể.",
+      "source_ids": [
+        "HS-0092",
+        "HS-0093",
+        "HS-0094",
+        "HS-0095",
+        "HS-0099",
+        "HS-0100",
+        "HS-0131",
+        "HS-0133",
+        "HS-0134"
+      ]
+    },
+    {
+      "title": "Điều hòa và động học enzyme",
+      "content": "Dị lập thể điều chỉnh hoạt tính; sản phẩm cuối có thể ức chế enzyme đầu đường. Michaelis–Menten: v=Vmax[S]/(Km+[S]); tại [S]=Km, v=Vmax/2. Nhiệt độ, pH và chất ức chế ảnh hưởng hoạt tính; ức chế cạnh tranh có thể giảm bằng tăng cơ chất.",
+      "source_ids": [
+        "HS-0096",
+        "HS-0097",
+        "HS-0098",
+        "HS-0101",
+        "HS-0102",
+        "HS-0103",
+        "HS-0104",
+        "HS-0105",
+        "HS-0106",
+        "HS-0132",
+        "HS-0135",
+        "HS-0136",
+        "HS-0137"
+      ]
+    },
+    {
+      "title": "Hormon và truyền tín hiệu",
+      "content": "Hormon steroid và giáp thường tác động qua receptor nội bào; nhiều hormon peptide và catecholamine qua receptor màng. Insulin giảm đường huyết, glucagon tăng đường huyết. Tín hiệu có thể qua cAMP, Ca²⁺ hoặc phosphoinositide.",
+      "source_ids": [
+        "HS-0107",
+        "HS-0108",
+        "HS-0109",
+        "HS-0110",
+        "HS-0111",
+        "HS-0112",
+        "HS-0113",
+        "HS-0114",
+        "HS-0138",
+        "HS-0139",
+        "HS-0140"
+      ]
+    },
+    {
+      "title": "Enzyme chuyển nhóm và oxy hóa khử",
+      "content": "NAD thường tham gia dị hóa, NADPH thường cung cấp lực khử cho tổng hợp. Flavoprotein chứa FMN/FAD; lipoamide tham gia PDH; cytochrom chuyển electron. Catalase và peroxidase xử lý H₂O₂. Kinase chuyển phosphoryl từ chất cho hữu cơ; phosphorylase sử dụng phosphate vô cơ.",
+      "source_ids": [
+        "HS-0115",
+        "HS-0116",
+        "HS-0117",
+        "HS-0118",
+        "HS-0119",
+        "HS-0120",
+        "HS-0121"
+      ]
+    }
+  ],
+  "flags": [
+    75,
+    77,
+    82,
+    89,
+    90,
+    100,
+    104,
+    106,
+    110,
+    121,
+    123,
+    139
+  ],
+  "gaps": [
+    "EC hiện đại có nhóm 7 translocase",
+    "Phân biệt thiếu B12 và thiếu máu ác tính",
+    "Động học ức chế không cạnh tranh và hỗn hợp",
+    "Receptor insulin và truyền tín hiệu"
+  ]
+}
