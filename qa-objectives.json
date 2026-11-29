@@ -483,8 +483,14 @@
         "Hem và globin"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+          "scope": "Hem thoái hóa qua biliverdin thành bilirubin; đây không phải phản ứng trực tiếp."
+        }
+      ]
     },
     {
       "lesson": 8,
@@ -494,10 +500,16 @@
         "Hem và globin"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
+      "depth": "partial source review",
       "source_review": [
         "heme synthesis",
         "https://www.ncbi.nlm.nih.gov/books/NBK537329/"
+      ],
+      "audit_evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+          "scope": "Hem thoái hóa qua biliverdin thành bilirubin; đây không phải phản ứng trực tiếp."
+        }
       ]
     },
     {
@@ -638,8 +650,14 @@
         "Sườn carbon và tổng hợp"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK513323/",
+          "scope": "Hai nitơ urê đến từ ammonia và aspartat; CPS1 cần N-acetylglutamat. Glutamine vận chuyển nitơ từ mô ngoại vi về gan."
+        }
+      ]
     },
     {
       "lesson": 11,
@@ -730,8 +748,14 @@
         "Từ Hb đến bilirubin"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+          "scope": "Heme oxygenase giải phóng sắt và CO, tạo biliverdin. Biliverdin reductase tạo bilirubin; UGT1A1 liên hợp glucuronat, MRP2 hỗ trợ bài tiết vào mật."
+        }
+      ]
     },
     {
       "lesson": 13,
@@ -742,8 +766,14 @@
         "Gan và ruột"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+          "scope": "Heme oxygenase giải phóng sắt và CO, tạo biliverdin. Biliverdin reductase tạo bilirubin; UGT1A1 liên hợp glucuronat, MRP2 hỗ trợ bài tiết vào mật."
+        }
+      ]
     },
     {
       "lesson": 13,
@@ -789,8 +819,14 @@
         "Nút giao chuyển hóa"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "scope": "Mỗi acetyl-CoA đi qua Krebs tạo 3 NADH, một FAD khử tại succinate dehydrogenase, một GTP hoặc ATP và hai CO₂; oxaloacetat được tái sinh."
+        }
+      ]
     },
     {
       "lesson": 14,
@@ -802,8 +838,14 @@
         "Mô và trạng thái dinh dưỡng"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "scope": "Mỗi acetyl-CoA đi qua Krebs tạo 3 NADH, một FAD khử tại succinate dehydrogenase, một GTP hoặc ATP và hai CO₂; oxaloacetat được tái sinh."
+        }
+      ]
     },
     {
       "lesson": 14,
@@ -815,8 +857,14 @@
         "Mô và trạng thái dinh dưỡng"
       ],
       "mapping": "editorial topic mapping",
-      "depth": "pending full review",
-      "source_review": null
+      "depth": "partial source review",
+      "source_review": null,
+      "audit_evidence": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "scope": "Mỗi acetyl-CoA đi qua Krebs tạo 3 NADH, một FAD khử tại succinate dehydrogenase, một GTP hoặc ATP và hai CO₂; oxaloacetat được tái sinh."
+        }
+      ]
     },
     {
       "lesson": 14,
