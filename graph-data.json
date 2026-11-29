@@ -4,7 +4,7 @@
       "id": 0,
       "title": "Glucose",
       "kind": "concept",
-      "content": "Một glucose tạo 2 pyruvat, 2 ATP ròng và 2 NADH qua đường phân. PDH chuyển 2 pyruvat thành 2 acetyl-CoA, 2 CO₂ và 2 NADH. E1 dùng TPP, E2 lipoamide, E3 FAD; CoA và NAD⁺ cũng tham gia.\nThiếu PDH làm tăng lactate và alanine; PDHA1 là nguyên nhân thường gặp.\nCitrate synthase, isocitrate DH và α-ketoglutarate DH là các điểm điều hòa. Citrat cung cấp carbon tổng hợp acid béo; α-cetoglutarat liên hệ glutamat; succinyl-CoA tham gia tổng hợp hem; oxaloacetat liên hệ aspartat và tân tạo glucose.\nKrebs vừa dị hóa vừa đồng hóa; phản ứng bổ sung trung gian như pyruvate carboxylase duy trì oxaloacetat. Các liên hệ bệnh lý không đồng nghĩa quan hệ nhân quả đơn nhất.\nĐối chiếu OpenStax: Glucose là aldohexose C₆H₁₂O₆; tồn tại dạng mạch hở và dạng vòng, với hai anomer α và β.",
+      "content": "Một glucose tạo 2 pyruvat, 2 ATP ròng và 2 NADH qua đường phân. PDH chuyển 2 pyruvat thành 2 acetyl-CoA, 2 CO₂ và 2 NADH. E1 dùng TPP, E2 lipoamide, E3 FAD; CoA và NAD⁺ cũng tham gia.\nThiếu PDH làm tăng lactate và alanine; PDHA1 là nguyên nhân thường gặp.\nCitrate synthase, isocitrate DH và α-ketoglutarate DH là các điểm điều hòa. Citrat cung cấp carbon tổng hợp acid béo; α-cetoglutarat liên hệ glutamat; succinyl-CoA tham gia tổng hợp hem; oxaloacetat liên hệ aspartat và tân tạo glucose.\nKrebs vừa dị hóa vừa đồng hóa; phản ứng bổ sung trung gian như pyruvate carboxylase duy trì oxaloacetat. Các liên hệ bệnh lý không đồng nghĩa quan hệ nhân quả đơn nhất.\nĐối chiếu OpenStax: Glucose là aldohexose C₆H₁₂O₆; tồn tại dạng mạch hở và dạng vòng, với hai anomer α và β.\nKiểm định cấu trúc: D-glucose là aldohexose; hai anomer khác cấu hình tại C1.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -20,6 +20,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -196,7 +201,7 @@
       "id": 9,
       "title": "Acid béo",
       "kind": "concept",
-      "content": "β-oxy hóa ty thể gồm dehydrogen hóa, hydrat hóa, dehydrogen hóa và thiol phân; mỗi vòng rút ngắn mạch hai carbon.\nĐối chiếu OpenStax: Acid béo bão hòa không có nối đôi carbon-carbon; nối đôi cis thường làm giảm khả năng xếp sít.",
+      "content": "β-oxy hóa ty thể gồm dehydrogen hóa, hydrat hóa, dehydrogen hóa và thiol phân; mỗi vòng rút ngắn mạch hai carbon.\nĐối chiếu OpenStax: Acid béo bão hòa không có nối đôi carbon-carbon; nối đôi cis thường làm giảm khả năng xếp sít.\nKiểm định cấu trúc: Acid béo bão hòa không có nối đôi C=C; acid béo không bão hòa có ít nhất một nối đôi.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -217,6 +222,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -224,7 +234,7 @@
       "id": 10,
       "title": "Triglycerid",
       "kind": "concept",
-      "content": "Nucleotid tạo acid nucleic; acid amin tạo protein; monosacarid tạo polysacarid; glycerol và acid béo tạo triglycerid. Các phân tử nhỏ, đại phân tử và phức hợp trên phân tử tạo các cấp tổ chức.\nMuối mật nhũ tương hóa lipid, lipase tụy thủy phân triglycerid. Lipid chuỗi dài được tái ester hóa và vận chuyển chủ yếu qua bạch huyết dưới dạng chylomicron.\nĐối chiếu OpenStax: Triglycerid gồm glycerol ester hóa với ba acid béo.",
+      "content": "Nucleotid tạo acid nucleic; acid amin tạo protein; monosacarid tạo polysacarid; glycerol và acid béo tạo triglycerid. Các phân tử nhỏ, đại phân tử và phức hợp trên phân tử tạo các cấp tổ chức.\nMuối mật nhũ tương hóa lipid, lipase tụy thủy phân triglycerid. Lipid chuỗi dài được tái ester hóa và vận chuyển chủ yếu qua bạch huyết dưới dạng chylomicron.\nĐối chiếu OpenStax: Triglycerid gồm glycerol ester hóa với ba acid béo.\nKiểm định cấu trúc: Triglycerid gồm glycerol và ba gốc acid béo nối bằng liên kết ester.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -240,6 +250,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -521,7 +536,7 @@
       "id": 24,
       "title": "ADN",
       "kind": "concept",
-      "content": "ADN hai mạch đối song song, A–T và G–C bắt cặp; ARN thường một mạch, dùng U thay T. mARN mang mã, tARN mang acid amin, rARN tham gia xúc tác và cấu trúc ribosome.\nBiến tính ADN làm tách mạch; nhiệt độ nóng chảy phụ thuộc thành phần và môi trường. Base hấp thụ UV khoảng 260 nm. Nuclease cắt acid nucleic; PCR khuếch đại ADN; nucleotid còn tham gia ATP, cAMP và coenzyme.\nĐối chiếu OpenStax: ADN thường gồm hai mạch đối song song; A bắt cặp T, G bắt cặp C.",
+      "content": "ADN hai mạch đối song song, A–T và G–C bắt cặp; ARN thường một mạch, dùng U thay T. mARN mang mã, tARN mang acid amin, rARN tham gia xúc tác và cấu trúc ribosome.\nBiến tính ADN làm tách mạch; nhiệt độ nóng chảy phụ thuộc thành phần và môi trường. Base hấp thụ UV khoảng 260 nm. Nuclease cắt acid nucleic; PCR khuếch đại ADN; nucleotid còn tham gia ATP, cAMP và coenzyme.\nĐối chiếu OpenStax: ADN thường gồm hai mạch đối song song; A bắt cặp T, G bắt cặp C.\nKiểm định cấu trúc: ADN thường gồm hai mạch đối song song, bắt cặp bổ sung A–T, G–C.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -537,6 +552,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -544,7 +564,7 @@
       "id": 25,
       "title": "ARN",
       "kind": "concept",
-      "content": "ADN hai mạch đối song song, A–T và G–C bắt cặp; ARN thường một mạch, dùng U thay T. mARN mang mã, tARN mang acid amin, rARN tham gia xúc tác và cấu trúc ribosome.\nAcid béo hoạt hóa thành acyl-CoA; chuỗi dài qua shuttle carnitine. β-oxy hóa lặp bốn bước: oxy hóa FAD, hydrat hóa, oxy hóa NAD, thiolysis. Acetyl-CoA vào Krebs hoặc tạo thể ceton ở gan; gan không sử dụng ceton do thiếu SCOT.\nĐối chiếu OpenStax: ARN chứa ribose, dùng U thay T; mARN, tARN và rARN tham gia biểu hiện thông tin di truyền.",
+      "content": "ADN hai mạch đối song song, A–T và G–C bắt cặp; ARN thường một mạch, dùng U thay T. mARN mang mã, tARN mang acid amin, rARN tham gia xúc tác và cấu trúc ribosome.\nAcid béo hoạt hóa thành acyl-CoA; chuỗi dài qua shuttle carnitine. β-oxy hóa lặp bốn bước: oxy hóa FAD, hydrat hóa, oxy hóa NAD, thiolysis. Acetyl-CoA vào Krebs hoặc tạo thể ceton ở gan; gan không sử dụng ceton do thiếu SCOT.\nĐối chiếu OpenStax: ARN chứa ribose, dùng U thay T; mARN, tARN và rARN tham gia biểu hiện thông tin di truyền.\nKiểm định cấu trúc: ARN chứa ribose và uracil; nhiều loại ARN có vai trò biểu hiện và điều hòa gene.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -560,6 +580,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -567,7 +592,7 @@
       "id": 26,
       "title": "Protein",
       "kind": "concept",
-      "content": "Giới sống và không sống có chung nguyên tố nhưng khác tỷ lệ. O, C, H, N chiếm phần lớn cơ thể; Ca, Na, K, Mg, S, P, Cl là nguyên tố đa lượng. I tham gia hormon giáp, Fe tham gia hemoprotein, Cu và Zn tham gia chức năng enzyme và chuyển hóa.\nNucleotid tạo acid nucleic; acid amin tạo protein; monosacarid tạo polysacarid; glycerol và acid béo tạo triglycerid. Các phân tử nhỏ, đại phân tử và phức hợp trên phân tử tạo các cấp tổ chức.\nĐối chiếu OpenStax: Protein là polymer acid amin; trình tự và cấu dạng quyết định chức năng. Nhiệt độ và pH có thể gây biến tính.",
+      "content": "Giới sống và không sống có chung nguyên tố nhưng khác tỷ lệ. O, C, H, N chiếm phần lớn cơ thể; Ca, Na, K, Mg, S, P, Cl là nguyên tố đa lượng. I tham gia hormon giáp, Fe tham gia hemoprotein, Cu và Zn tham gia chức năng enzyme và chuyển hóa.\nNucleotid tạo acid nucleic; acid amin tạo protein; monosacarid tạo polysacarid; glycerol và acid béo tạo triglycerid. Các phân tử nhỏ, đại phân tử và phức hợp trên phân tử tạo các cấp tổ chức.\nĐối chiếu OpenStax: Protein là polymer acid amin; trình tự và cấu dạng quyết định chức năng. Nhiệt độ và pH có thể gây biến tính.\nKiểm định cấu trúc: Protein là polymer acid amin; cấu dạng ảnh hưởng chức năng.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -583,6 +608,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -3171,7 +3201,7 @@
     {
       "id": 134,
       "title": "Liên kết glycosid",
-      "content": "Nối monosacarid; kiểu α hay β và vị trí nối quyết định cấu trúc polysacarid.\nĐối chiếu OpenStax: Liên kết glycosid nối các gốc đường; cấu hình α/β ảnh hưởng cấu trúc polymer.",
+      "content": "Nối monosacarid; kiểu α hay β và vị trí nối quyết định cấu trúc polysacarid.\nĐối chiếu OpenStax: Liên kết glycosid nối các gốc đường; cấu hình α/β ảnh hưởng cấu trúc polymer.\nKiểm định cấu trúc: Liên kết glycosid nối các gốc đường; cấu hình và vị trí nối quyết định cấu trúc polymer.",
       "lesson": 4,
       "kind": "concept",
       "editorial": true,
@@ -3190,6 +3220,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -3216,7 +3251,7 @@
     {
       "id": 136,
       "title": "Liên kết peptide",
-      "content": "Liên kết amide giữa nhóm carboxyl và amino, tạo mạch polypeptide.\nĐối chiếu OpenStax: Liên kết peptide nối nhóm carboxyl và amino của các acid amin.",
+      "content": "Liên kết amide giữa nhóm carboxyl và amino, tạo mạch polypeptide.\nĐối chiếu OpenStax: Liên kết peptide nối nhóm carboxyl và amino của các acid amin.\nKiểm định cấu trúc: Liên kết peptide là liên kết amide giữa các gốc acid amin.",
       "lesson": 6,
       "kind": "concept",
       "editorial": true,
@@ -3235,13 +3270,18 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
     {
       "id": 137,
       "title": "Liên kết phosphodiester",
-      "content": "Nối các nucleotid qua phosphate 3′–5′ tạo khung đường-phosphate.\nĐối chiếu OpenStax: Liên kết phosphodiester 3′–5′ tạo khung đường-phosphate của acid nucleic.",
+      "content": "Nối các nucleotid qua phosphate 3′–5′ tạo khung đường-phosphate.\nĐối chiếu OpenStax: Liên kết phosphodiester 3′–5′ tạo khung đường-phosphate của acid nucleic.\nKiểm định cấu trúc: Liên kết phosphodiester nối 3′-OH với phosphate 5′ của nucleotide kế tiếp.",
       "lesson": 7,
       "kind": "concept",
       "editorial": true,
@@ -3260,6 +3300,11 @@
           "title": "OpenStax Biology 2e",
           "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
           "status": "Đã đọc đoạn nguồn tương ứng; chỉ xác minh phần bổ sung"
+        },
+        {
+          "title": "OpenStax Biology 2e",
+          "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+          "status": "Đã đọc nguồn 2026-11-29; chỉ xác minh đoạn bổ sung"
         }
       ]
     },
@@ -3493,9 +3538,9 @@
     {
       "a": 9,
       "b": 10,
-      "label": "ester hóa",
+      "label": "ba gốc acid béo ester hóa với glycerol",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-3-lipids"
     },
     {
@@ -3605,17 +3650,17 @@
     {
       "a": 23,
       "b": 24,
-      "label": "đơn vị cấu tạo",
+      "label": "deoxynucleotide là đơn vị cấu tạo ADN",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
     },
     {
       "a": 23,
       "b": 25,
-      "label": "đơn vị cấu tạo",
+      "label": "nucleotide là đơn vị cấu tạo ARN",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
     },
     {
@@ -5045,9 +5090,9 @@
     {
       "a": 10,
       "b": 124,
-      "label": "chứa khung glycerol ester hóa",
+      "label": "glycerol là khung cấu tạo triglycerid",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-3-lipids"
     },
     {
@@ -5693,9 +5738,9 @@
     {
       "a": 134,
       "b": 2,
-      "label": "thành phần cấu trúc",
+      "label": "glycogen có liên kết α(1→4) và α(1→6)",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates"
     },
     {
@@ -5722,9 +5767,9 @@
     {
       "a": 136,
       "b": 26,
-      "label": "thành phần cấu trúc",
+      "label": "liên kết nối các acid amin trong protein",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
     },
     {
@@ -5737,9 +5782,9 @@
     {
       "a": 137,
       "b": 24,
-      "label": "thành phần cấu trúc",
+      "label": "tạo khung đường-phosphate ADN",
       "type": "mechanism",
-      "review": "partial source verification; structural relation",
+      "review": "source checked 2026-11-29; structural relation",
       "source": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
     },
     {
@@ -5973,7 +6018,7 @@
       "id": "M11",
       "node": 9,
       "prompt": "Quan hệ giữa Acid béo và Triglycerid là gì?",
-      "answer": "ester hóa"
+      "answer": "ba gốc acid béo ester hóa với glycerol"
     },
     {
       "id": "M12",
@@ -6063,13 +6108,13 @@
       "id": "M26",
       "node": 23,
       "prompt": "Quan hệ giữa Nucleotid và ADN là gì?",
-      "answer": "đơn vị cấu tạo"
+      "answer": "deoxynucleotide là đơn vị cấu tạo ADN"
     },
     {
       "id": "M27",
       "node": 23,
       "prompt": "Quan hệ giữa Nucleotid và ARN là gì?",
-      "answer": "đơn vị cấu tạo"
+      "answer": "nucleotide là đơn vị cấu tạo ARN"
     },
     {
       "id": "M28",
@@ -6267,7 +6312,7 @@
       "id": "M60",
       "node": 10,
       "prompt": "Quan hệ giữa Triglycerid và Glycerol là gì?",
-      "answer": "chứa khung glycerol ester hóa"
+      "answer": "glycerol là khung cấu tạo triglycerid"
     },
     {
       "id": "M61",
@@ -6357,7 +6402,7 @@
       "id": "M75",
       "node": 134,
       "prompt": "Quan hệ giữa Liên kết glycosid và Glycogen là gì?",
-      "answer": "thành phần cấu trúc"
+      "answer": "glycogen có liên kết α(1→4) và α(1→6)"
     },
     {
       "id": "M76",
@@ -6369,13 +6414,13 @@
       "id": "M77",
       "node": 136,
       "prompt": "Quan hệ giữa Liên kết peptide và Protein là gì?",
-      "answer": "thành phần cấu trúc"
+      "answer": "liên kết nối các acid amin trong protein"
     },
     {
       "id": "M78",
       "node": 137,
       "prompt": "Quan hệ giữa Liên kết phosphodiester và ADN là gì?",
-      "answer": "thành phần cấu trúc"
+      "answer": "tạo khung đường-phosphate ADN"
     },
     {
       "id": "M79",
