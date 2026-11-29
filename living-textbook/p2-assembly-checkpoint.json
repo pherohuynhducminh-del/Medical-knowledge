@@ -1,0 +1,1306 @@
+{
+  "baseline": "4486f5745ca8c67a46f909060cc348095c268a62",
+  "engine": "function assemble(d,id){const entity=d.entities.find(e=>e.id===id);if(!entity)throw Error(\"Unknown entity\");const reactions=d.reactions.filter(r=>r.inputs.some(x=>x.id===id)||r.outputs.some(x=>x.id===id)||r.catalyst===id);const rs=new Set(reactions.map(r=>r.id));return {entity,reactions:reactions.map(r=>({id:r.id,role:r.inputs.some(x=>x.id===id)?\"input\":r.outputs.some(x=>x.id===id)?\"output\":\"catalyst\",inputs:r.inputs,outputs:r.outputs,catalyst:r.catalyst,source:r.source,status:r.status,context:null})),processes:d.processes.filter(p=>p.steps.some(s=>rs.has(s))).map(p=>({id:p.id,name:p.name,steps:p.steps.filter(s=>rs.has(s))})),assertions:d.assertions.filter(a=>a.from===id||a.to===id),interpretation:\"Navigation only; no inferred flux or causality\"};}",
+  "checks": [
+    {
+      "id": "G-1",
+      "name": "Glucose-6-P",
+      "reactions": 9,
+      "processes": [
+        "Đường phân",
+        "HMP / pentose phosphate",
+        "Tổng hợp glycogen",
+        "Thoái hóa glycogen",
+        "Tân tạo glucose"
+      ],
+      "valid": true
+    },
+    {
+      "id": "G-5",
+      "name": "Pyruvat",
+      "reactions": 4,
+      "processes": [
+        "Đường phân",
+        "Oxy hóa pyruvat",
+        "Tân tạo glucose"
+      ],
+      "valid": true
+    },
+    {
+      "id": "G-8",
+      "name": "Acetyl-CoA",
+      "reactions": 6,
+      "processes": [
+        "Oxy hóa pyruvat",
+        "Chu trình Krebs",
+        "Beta oxy hóa",
+        "Tổng hợp acid béo"
+      ],
+      "valid": true
+    }
+  ],
+  "unknownIdRejected": true,
+  "examples": [
+    {
+      "entity": {
+        "id": "G-1",
+        "name": "Glucose-6-P",
+        "type": "metabolite",
+        "graph_id": 1,
+        "aliases": [
+          "G6P",
+          "Glucose-6-phosphat"
+        ]
+      },
+      "reactions": [
+        {
+          "id": "P-GLY-R1",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H12O6",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-114",
+          "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GLY-R2",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-fructose-6-p",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "K-phosphoglucose-isomerase",
+          "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-PPP-R1",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": null
+            },
+            {
+              "id": "K-nadp-",
+              "coefficient": null
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-6-phosphogluconolacton",
+              "coefficient": null
+            },
+            {
+              "id": "G-4",
+              "coefficient": null
+            },
+            {
+              "id": "K-h-",
+              "coefficient": null
+            }
+          ],
+          "catalyst": "G-128",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GS-R1",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H12O6",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-114",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GS-R2",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-glucose-1-p",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "K-phosphoglucomutase",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GB-R3",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "K-glucose-1-p",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "K-phosphoglucomutase",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GB-R4",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H12O6",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-125",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GNG-R6",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "K-fructose-6-p",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "K-phosphoglucose-isomerase",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GNG-R7",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-1",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O9P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-0",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H12O6",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-125",
+          "status": "pending",
+          "context": null
+        }
+      ],
+      "processes": [
+        {
+          "id": "P-GLY",
+          "name": "Đường phân",
+          "steps": [
+            "P-GLY-R1",
+            "P-GLY-R2"
+          ]
+        },
+        {
+          "id": "P-PPP",
+          "name": "HMP / pentose phosphate",
+          "steps": [
+            "P-PPP-R1"
+          ]
+        },
+        {
+          "id": "P-GS",
+          "name": "Tổng hợp glycogen",
+          "steps": [
+            "P-GS-R1",
+            "P-GS-R2"
+          ]
+        },
+        {
+          "id": "P-GB",
+          "name": "Thoái hóa glycogen",
+          "steps": [
+            "P-GB-R3",
+            "P-GB-R4"
+          ]
+        },
+        {
+          "id": "P-GNG",
+          "name": "Tân tạo glucose",
+          "steps": [
+            "P-GNG-R6",
+            "P-GNG-R7"
+          ]
+        }
+      ],
+      "assertions": [
+        {
+          "id": "F-R77",
+          "from": "G-1",
+          "to": "G-3",
+          "type": "pathway_connection",
+          "note": "Qua HMP",
+          "objectives": [
+            [
+              14,
+              1
+            ]
+          ],
+          "source_question_ids": [
+            "HS-0911",
+            "HS-0913",
+            "HS-0914",
+            "HS-0933",
+            "HS-0934",
+            "HS-0935",
+            "HS-0936",
+            "HS-0937",
+            "HS-0938",
+            "HS-0939",
+            "HS-0940",
+            "HS-0941",
+            "HS-0942",
+            "HS-0943",
+            "HS-0944",
+            "HS-0945",
+            "HS-0946",
+            "HS-0947",
+            "HS-0948",
+            "HS-0949",
+            "HS-0957",
+            "HS-0958",
+            "HS-0959",
+            "HS-0960",
+            "HS-0961",
+            "HS-0962",
+            "HS-0963",
+            "HS-0964",
+            "HS-0965",
+            "HS-0966",
+            "HS-0967",
+            "HS-0968",
+            "HS-0969",
+            "HS-0970",
+            "HS-0971",
+            "HS-0972",
+            "HS-0973",
+            "HS-0974",
+            "HS-0975",
+            "HS-0978",
+            "HS-0912",
+            "HS-0979",
+            "HS-0915",
+            "HS-0916",
+            "HS-0917",
+            "HS-0918",
+            "HS-0954",
+            "HS-0919",
+            "HS-0920",
+            "HS-0921",
+            "HS-0950",
+            "HS-0951",
+            "HS-0922",
+            "HS-0923",
+            "HS-0924",
+            "HS-0925",
+            "HS-0952",
+            "HS-0976",
+            "HS-0926",
+            "HS-0927",
+            "HS-0928",
+            "HS-0955",
+            "HS-0980",
+            "HS-0929",
+            "HS-0930",
+            "HS-0931",
+            "HS-0932",
+            "HS-0953",
+            "HS-0956",
+            "HS-0977"
+          ],
+          "evidence_scope": "group-level candidate only",
+          "source": null,
+          "verification": "editorial pending independent verification"
+        }
+      ],
+      "interpretation": "Navigation only; no inferred flux or causality"
+    },
+    {
+      "entity": {
+        "id": "G-5",
+        "name": "Pyruvat",
+        "type": "metabolite",
+        "graph_id": 5,
+        "aliases": [
+          "Pyruvate"
+        ]
+      },
+      "reactions": [
+        {
+          "id": "P-GLY-R10",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "K-pep",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H2O6P",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "K-pyruvate-kinase",
+          "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-PDH-R1",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-8",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1,
+              "species": {
+                "formula": "CO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-116",
+          "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GNG-R1",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "G-6",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-117",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-GNG-R2",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-hco3-",
+              "coefficient": 1,
+              "species": {
+                "formula": "CHO3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-14",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-126",
+          "status": "pending",
+          "context": null
+        }
+      ],
+      "processes": [
+        {
+          "id": "P-GLY",
+          "name": "Đường phân",
+          "steps": [
+            "P-GLY-R10"
+          ]
+        },
+        {
+          "id": "P-PDH",
+          "name": "Oxy hóa pyruvat",
+          "steps": [
+            "P-PDH-R1"
+          ]
+        },
+        {
+          "id": "P-GNG",
+          "name": "Tân tạo glucose",
+          "steps": [
+            "P-GNG-R1",
+            "P-GNG-R2"
+          ]
+        }
+      ],
+      "assertions": [],
+      "interpretation": "Navigation only; no inferred flux or causality"
+    },
+    {
+      "entity": {
+        "id": "G-8",
+        "name": "Acetyl-CoA",
+        "type": "metabolite",
+        "graph_id": 8,
+        "aliases": []
+      },
+      "reactions": [
+        {
+          "id": "P-PDH-R1",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "G-5",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-nad-",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-8",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1,
+              "species": {
+                "formula": "CO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "G-116",
+          "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-TCA-R1",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-14",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-8",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h2o",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-citrat",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H5O7",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-h-",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "catalyst": "K-citrate-synthase",
+          "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-BOX-R8",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "K-3-ketoacyl-coa",
+              "coefficient": null
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": null
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-fatty-acyl-coa",
+              "coefficient": null
+            },
+            {
+              "id": "G-8",
+              "coefficient": null
+            }
+          ],
+          "catalyst": "K-beta-ketothiolase",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-FAS-R1",
+          "role": "output",
+          "inputs": [
+            {
+              "id": "K-citrat",
+              "coefficient": null
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": null
+            },
+            {
+              "id": "G-32",
+              "coefficient": null
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-8",
+              "coefficient": null
+            },
+            {
+              "id": "G-14",
+              "coefficient": null
+            },
+            {
+              "id": "K-adp",
+              "coefficient": null
+            },
+            {
+              "id": "K-pi",
+              "coefficient": null
+            }
+          ],
+          "catalyst": "K-atp-citrate-lyase",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-FAS-R2",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-8",
+              "coefficient": null
+            },
+            {
+              "id": "G-32",
+              "coefficient": null
+            },
+            {
+              "id": "K-hco3-",
+              "coefficient": null
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-119",
+              "coefficient": null
+            },
+            {
+              "id": "K-adp",
+              "coefficient": null
+            },
+            {
+              "id": "K-pi",
+              "coefficient": null
+            }
+          ],
+          "catalyst": "K-acetyl-coa-carboxylase",
+          "status": "pending",
+          "context": null
+        },
+        {
+          "id": "P-FAS-R3",
+          "role": "input",
+          "inputs": [
+            {
+              "id": "G-8",
+              "coefficient": null
+            },
+            {
+              "id": "G-119",
+              "coefficient": null
+            },
+            {
+              "id": "G-4",
+              "coefficient": null
+            }
+          ],
+          "outputs": [
+            {
+              "id": "K-palmitat",
+              "coefficient": null
+            },
+            {
+              "id": "K-coa-sh",
+              "coefficient": null
+            },
+            {
+              "id": "K-nadp-",
+              "coefficient": null
+            },
+            {
+              "id": "K-co2",
+              "coefficient": null
+            }
+          ],
+          "catalyst": "K-fatty-acid-synthase",
+          "status": "pending",
+          "context": null
+        }
+      ],
+      "processes": [
+        {
+          "id": "P-PDH",
+          "name": "Oxy hóa pyruvat",
+          "steps": [
+            "P-PDH-R1"
+          ]
+        },
+        {
+          "id": "P-TCA",
+          "name": "Chu trình Krebs",
+          "steps": [
+            "P-TCA-R1"
+          ]
+        },
+        {
+          "id": "P-BOX",
+          "name": "Beta oxy hóa",
+          "steps": [
+            "P-BOX-R8"
+          ]
+        },
+        {
+          "id": "P-FAS",
+          "name": "Tổng hợp acid béo",
+          "steps": [
+            "P-FAS-R1",
+            "P-FAS-R2",
+            "P-FAS-R3"
+          ]
+        }
+      ],
+      "assertions": [
+        {
+          "id": "F-R78",
+          "from": "G-8",
+          "to": "G-9",
+          "type": "pathway_connection",
+          "note": "Tổng hợp acid béo",
+          "objectives": [
+            [
+              14,
+              2
+            ]
+          ],
+          "source_question_ids": [
+            "HS-0911",
+            "HS-0913",
+            "HS-0914",
+            "HS-0933",
+            "HS-0934",
+            "HS-0935",
+            "HS-0936",
+            "HS-0937",
+            "HS-0938",
+            "HS-0939",
+            "HS-0940",
+            "HS-0941",
+            "HS-0942",
+            "HS-0943",
+            "HS-0944",
+            "HS-0945",
+            "HS-0946",
+            "HS-0947",
+            "HS-0948",
+            "HS-0949",
+            "HS-0957",
+            "HS-0958",
+            "HS-0959",
+            "HS-0960",
+            "HS-0961",
+            "HS-0962",
+            "HS-0963",
+            "HS-0964",
+            "HS-0965",
+            "HS-0966",
+            "HS-0967",
+            "HS-0968",
+            "HS-0969",
+            "HS-0970",
+            "HS-0971",
+            "HS-0972",
+            "HS-0973",
+            "HS-0974",
+            "HS-0975",
+            "HS-0978",
+            "HS-0912",
+            "HS-0979",
+            "HS-0915",
+            "HS-0916",
+            "HS-0917",
+            "HS-0918",
+            "HS-0954",
+            "HS-0919",
+            "HS-0920",
+            "HS-0921",
+            "HS-0950",
+            "HS-0951",
+            "HS-0922",
+            "HS-0923",
+            "HS-0924",
+            "HS-0925",
+            "HS-0952",
+            "HS-0976",
+            "HS-0926",
+            "HS-0927",
+            "HS-0928",
+            "HS-0955",
+            "HS-0980",
+            "HS-0929",
+            "HS-0930",
+            "HS-0931",
+            "HS-0932",
+            "HS-0953",
+            "HS-0956",
+            "HS-0977"
+          ],
+          "evidence_scope": "group-level candidate only",
+          "source": null,
+          "verification": "editorial pending independent verification"
+        }
+      ],
+      "interpretation": "Navigation only; no inferred flux or causality"
+    }
+  ]
+}
