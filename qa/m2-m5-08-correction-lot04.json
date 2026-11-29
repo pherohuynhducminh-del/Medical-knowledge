@@ -1,0 +1,676 @@
+{
+  "parent": "c4b702deb3aa856b181f3c7ad97be4a8b034fda8",
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "patches": [
+    {
+      "id": "P-PPP-R1",
+      "before": {
+        "id": "P-PPP-R1",
+        "inputs": [
+          "G-1",
+          "K-nadp-"
+        ],
+        "outputs": [
+          "K-6-phosphogluconolacton",
+          "G-4",
+          "K-h-"
+        ],
+        "catalyst": "G-128",
+        "direction": "forward",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "G6P + NADP+ → lactone + NADPH + H+",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R2",
+      "before": {
+        "id": "P-PPP-R2",
+        "inputs": [
+          "K-6-phosphogluconolacton",
+          "K-h2o"
+        ],
+        "outputs": [
+          "K-6-phosphogluconat"
+        ],
+        "catalyst": "K-6-phosphogluconolactonase",
+        "direction": "forward",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "lactone + H2O → 6PG + H+ (ion convention pending)",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R3",
+      "before": {
+        "id": "P-PPP-R3",
+        "inputs": [
+          "K-6-phosphogluconat",
+          "K-nadp-"
+        ],
+        "outputs": [
+          "K-ribulose-5-p",
+          "K-co2",
+          "G-4"
+        ],
+        "catalyst": "K-6-phosphogluconate-dehydrogenase",
+        "direction": "forward",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "6PG + NADP+ → Ru5P + NADPH + CO2",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R4",
+      "before": {
+        "id": "P-PPP-R4",
+        "inputs": [
+          "K-ribulose-5-p"
+        ],
+        "outputs": [
+          "G-3"
+        ],
+        "catalyst": "K-ribose-5-phosphate-isomerase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "Ru5P ⇌ R5P",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R5",
+      "before": {
+        "id": "P-PPP-R5",
+        "inputs": [
+          "K-ribulose-5-p"
+        ],
+        "outputs": [
+          "K-xylulose-5-p"
+        ],
+        "catalyst": "K-ribulose-5-phosphate-epimerase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "Ru5P ⇌ Xu5P",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R6",
+      "before": {
+        "id": "P-PPP-R6",
+        "inputs": [
+          "K-xylulose-5-p",
+          "G-3"
+        ],
+        "outputs": [
+          "K-sedoheptulose-7-p",
+          "K-glyceraldehyde-3-p"
+        ],
+        "catalyst": "K-transketolase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "Xu5P + R5P ⇌ S7P + G3P; TPP/Mg2+",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R7",
+      "before": {
+        "id": "P-PPP-R7",
+        "inputs": [
+          "K-sedoheptulose-7-p",
+          "K-glyceraldehyde-3-p"
+        ],
+        "outputs": [
+          "K-fructose-6-p",
+          "K-erythrose-4-p"
+        ],
+        "catalyst": "K-transaldolase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "S7P + G3P ⇌ F6P + E4P",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-PPP-R8",
+      "before": {
+        "id": "P-PPP-R8",
+        "inputs": [
+          "K-xylulose-5-p",
+          "K-erythrose-4-p"
+        ],
+        "outputs": [
+          "K-fructose-6-p",
+          "K-glyceraldehyde-3-p"
+        ],
+        "catalyst": "K-transketolase",
+        "direction": "reversible",
+        "kind": "reaction",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+        "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+      },
+      "after": {
+        "equation": "Xu5P + E4P ⇌ F6P + G3P; TPP/Mg2+",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://release.reactome.org/content/detail/R-HSA-71336",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-CORI-R1",
+      "before": {
+        "id": "P-CORI-R1",
+        "inputs": [
+          "G-0"
+        ],
+        "outputs": [
+          "G-6"
+        ],
+        "catalyst": null,
+        "kind": "muscle_or_RBC_glycolysis_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "glucose → 2 lactate; net 2 ATP peripheral",
+        "kind": "muscle_or_RBC_glycolysis_summary",
+        "compartment": "peripheral cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": null,
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-CORI-R2",
+      "before": {
+        "id": "P-CORI-R2",
+        "inputs": [
+          "G-6"
+        ],
+        "outputs": [
+          "G-6"
+        ],
+        "catalyst": null,
+        "kind": "blood_transport_to_liver",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "2 lactate peripheral→blood→liver",
+        "kind": "blood_transport_to_liver",
+        "compartment": "blood transport",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": null,
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-CORI-R3",
+      "before": {
+        "id": "P-CORI-R3",
+        "inputs": [
+          "G-6"
+        ],
+        "outputs": [
+          "G-0"
+        ],
+        "catalyst": null,
+        "kind": "hepatic_gluconeogenesis_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "2 lactate → glucose; consumes 4 ATP + 2 GTP",
+        "kind": "hepatic_gluconeogenesis_summary",
+        "compartment": "liver cytosol and mitochondria and ER",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": null,
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-CORI-R4",
+      "before": {
+        "id": "P-CORI-R4",
+        "inputs": [
+          "G-0"
+        ],
+        "outputs": [
+          "G-0"
+        ],
+        "catalyst": null,
+        "kind": "blood_transport_to_periphery",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "glucose liver→blood→periphery",
+        "kind": "blood_transport_to_periphery",
+        "compartment": "blood transport",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": null,
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R1",
+      "before": {
+        "id": "P-BOX-R1",
+        "inputs": [
+          "G-9",
+          "K-coa-sh",
+          "G-32"
+        ],
+        "outputs": [
+          "K-fatty-acyl-coa",
+          "K-amp",
+          "K-ppi"
+        ],
+        "catalyst": "K-acyl-coa-synthetase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "FA + CoA + ATP → acyl-CoA + AMP + PPi; 2 ATP equivalents",
+        "kind": "reaction",
+        "compartment": "outer mitochondrial membrane/cytosolic side",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R2",
+      "before": {
+        "id": "P-BOX-R2",
+        "inputs": [
+          "K-fatty-acyl-coa",
+          "K-carnitine"
+        ],
+        "outputs": [
+          "K-acylcarnitine",
+          "K-coa-sh"
+        ],
+        "catalyst": "G-118",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "acyl-CoA + carnitine → acylcarnitine + CoA; outer membrane CPT1",
+        "kind": "reaction",
+        "compartment": "outer mitochondrial membrane",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R3",
+      "before": {
+        "id": "P-BOX-R3",
+        "inputs": [
+          "K-acylcarnitine"
+        ],
+        "outputs": [
+          "K-acylcarnitine"
+        ],
+        "catalyst": "K-carnitine-acylcarnitine-translocase",
+        "kind": "transport",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "acylcarnitine inward / carnitine outward antiport",
+        "kind": "transport",
+        "compartment": "inner mitochondrial membrane",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R4",
+      "before": {
+        "id": "P-BOX-R4",
+        "inputs": [
+          "K-acylcarnitine",
+          "K-coa-sh"
+        ],
+        "outputs": [
+          "K-fatty-acyl-coa",
+          "K-carnitine"
+        ],
+        "catalyst": "K-cpt2",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "acylcarnitine + CoA → acyl-CoA + carnitine; matrix-facing CPT2",
+        "kind": "reaction",
+        "compartment": "matrix-facing inner membrane",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R5",
+      "before": {
+        "id": "P-BOX-R5",
+        "inputs": [
+          "K-fatty-acyl-coa"
+        ],
+        "outputs": [
+          "K-trans-2-enoyl-coa"
+        ],
+        "catalyst": "K-acyl-coa-dehydrogenase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "acyl-CoA(Cn) → enoyl-CoA(Cn); bound FAD → ETF electron transfer",
+        "kind": "reaction",
+        "compartment": "matrix",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R6",
+      "before": {
+        "id": "P-BOX-R6",
+        "inputs": [
+          "K-trans-2-enoyl-coa",
+          "K-h2o"
+        ],
+        "outputs": [
+          "K-l-3-hydroxyacyl-coa"
+        ],
+        "catalyst": "K-enoyl-coa-hydratase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "enoyl-CoA(Cn) + H2O → L-3-hydroxyacyl-CoA(Cn)",
+        "kind": "reaction",
+        "compartment": "matrix",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R7",
+      "before": {
+        "id": "P-BOX-R7",
+        "inputs": [
+          "K-l-3-hydroxyacyl-coa",
+          "K-nad-"
+        ],
+        "outputs": [
+          "K-3-ketoacyl-coa",
+          "G-27"
+        ],
+        "catalyst": "K-3-hydroxyacyl-coa-dehydrogenase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "L-3-hydroxyacyl-CoA + NAD+ → ketoacyl-CoA + NADH; proton convention pending",
+        "kind": "reaction",
+        "compartment": "matrix",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-BOX-R8",
+      "before": {
+        "id": "P-BOX-R8",
+        "inputs": [
+          "K-3-ketoacyl-coa",
+          "K-coa-sh"
+        ],
+        "outputs": [
+          "K-fatty-acyl-coa",
+          "G-8"
+        ],
+        "catalyst": "K-beta-ketothiolase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": "ketoacyl-CoA(Cn) + CoA → acyl-CoA(Cn-2) + acetyl-CoA; C4 gives 2 acetyl-CoA",
+        "kind": "reaction",
+        "compartment": "matrix",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-FAS-R1",
+      "before": {
+        "id": "P-FAS-R1",
+        "inputs": [
+          "K-citrat",
+          "K-coa-sh",
+          "G-32"
+        ],
+        "outputs": [
+          "G-8",
+          "G-14",
+          "K-adp",
+          "K-pi"
+        ],
+        "catalyst": "K-atp-citrate-lyase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "citrate + CoA + ATP → acetyl-CoA + OAA + ADP + Pi; cytosol",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-FAS-R2",
+      "before": {
+        "id": "P-FAS-R2",
+        "inputs": [
+          "G-8",
+          "G-32",
+          "K-hco3-"
+        ],
+        "outputs": [
+          "G-119",
+          "K-adp",
+          "K-pi"
+        ],
+        "catalyst": "K-acetyl-coa-carboxylase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "acetyl-CoA + HCO3- + ATP → malonyl-CoA + ADP + Pi; biotin",
+        "kind": "reaction",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    },
+    {
+      "id": "P-FAS-R3",
+      "before": {
+        "id": "P-FAS-R3",
+        "inputs": [
+          "G-8",
+          "G-119",
+          "G-4"
+        ],
+        "outputs": [
+          "K-palmitat",
+          "K-coa-sh",
+          "K-nadp-",
+          "K-co2"
+        ],
+        "catalyst": "K-fatty-acid-synthase",
+        "kind": "iterative_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "editorial from MKLS curriculum; external verification pending"
+      },
+      "after": {
+        "equation": "acetyl-CoA + 7 malonyl-CoA + 14 NADPH → palmitate + 8 CoA + 7 CO2 + 14 NADP+; H+/H2O convention pending; seven cycles, ACP-bound intermediates",
+        "kind": "iterative_summary",
+        "compartment": "cytosol",
+        "coefficientsStatus": "text candidate only"
+      },
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "status": "partial; exact ion balance and direct Rhea/ChEBI pending"
+    }
+  ],
+  "tests": {
+    "carbonChecks": [
+      {
+        "input": 6,
+        "output": 6,
+        "pass": true
+      },
+      {
+        "input": 10,
+        "output": 10,
+        "pass": true
+      },
+      {
+        "input": 10,
+        "output": 10,
+        "pass": true
+      },
+      {
+        "input": 9,
+        "output": 9,
+        "pass": true
+      },
+      {
+        "input": 15,
+        "output": 15,
+        "pass": true
+      },
+      {
+        "input": 16,
+        "output": 16,
+        "pass": true
+      },
+      {
+        "input": 23,
+        "output": 23,
+        "pass": true
+      }
+    ],
+    "energy": {
+      "modern": 106,
+      "legacy": 129,
+      "coriNetATP": -4
+    },
+    "uniqueIDs": 23
+  },
+  "regulation": {
+    "candidate": "ACC generates malonyl-CoA; malonyl-CoA inhibits CPT1",
+    "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556002/"
+  },
+  "evidenceAdditional": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+    "https://www.bu.edu/aldolase/biochemistry2/17_LipidCatabolism_V2026.pdf"
+  ],
+  "closedBacklog": [],
+  "limitations": "Carbon and energy arithmetic only, not full atomic/charge balance. Cori and specific cofactor details not directly sourced this lot. Rhea and ChEBI not retrieved. Lot01–03 remain open. No graph or bank edits."
+}
