@@ -1,0 +1,497 @@
+{
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "parent": "75846ac2d0255e664aadb135004191ab62ba48b1",
+  "previousReport": "qa/m2-m5-07-semantic-lot02.json",
+  "reviews": [
+    {
+      "id": "P-PPP-R1",
+      "note": "G6PD/NADPH supported",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R2",
+      "note": "lactonase sequence supported",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R3",
+      "note": "second NADPH supported; proton convention pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R4",
+      "note": "isomerase supported",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R5",
+      "note": "epimerase supported",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R6",
+      "note": "transketolase family supported; exact substrates pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R7",
+      "note": "transaldolase supported; exact substrates pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-PPP-R8",
+      "note": "transketolase family supported; exact substrates pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": false
+    },
+    {
+      "id": "P-CORI-R1",
+      "note": "peripheral lactate formation supported",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CORI-R2",
+      "note": "blood transport supported",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CORI-R3",
+      "note": "hepatic glucose formation supported",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CORI-R4",
+      "note": "return to muscle/RBC supported",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK541119/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R1",
+      "note": "activation ATP to AMP needs direct evidence",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R2",
+      "note": "CPT1 role supported in overview; equation pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R3",
+      "note": "exchange direction and carnitine countertransport pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R4",
+      "note": "CPT2 exact equation pending",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R5",
+      "note": "FAD/electron transfer missing",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R6",
+      "note": "hydration supported",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R7",
+      "note": "NADH supported; proton omitted",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-BOX-R8",
+      "note": "product must specify chain shortened by two carbons",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-FAS-R1",
+      "note": "citrate-derived acetyl-CoA supported; equation pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-FAS-R2",
+      "note": "ACC regulation supported; equation pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-FAS-R3",
+      "note": "palmitate synthesis supported; multiplicity missing",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R1",
+      "note": "two acetyl-CoA required; CoA output missing",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R2",
+      "note": "HMG-CoA synthase sequence supported",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R3",
+      "note": "lyase sequence supported",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R4",
+      "note": "reduction supported; proton convention pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R5",
+      "note": "decarboxylation supported",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R6",
+      "note": "SCOT equation pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-KET-R7",
+      "note": "two acetyl-CoA outputs required; direct ketolysis evidence pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493179/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CHOL-R1",
+      "note": "two acetyl-CoA required; CoA output missing",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513326/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CHOL-R2",
+      "note": "cytosolic isoform supported; water and CoA missing",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513326/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CHOL-R3",
+      "note": "reductase supported; full NADPH stoichiometry pending",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513326/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CHOL-R4",
+      "note": "summary omits activated isoprene intermediates",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513326/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-CHOL-R5",
+      "note": "summary omits lanosterol",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513326/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TG-R1",
+      "note": "summary requires two acyl transfers",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TG-R2",
+      "note": "phosphate and water missing; source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TG-R3",
+      "note": "CoA output missing; source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TG-R4",
+      "note": "water missing; exact enzyme source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TG-R5",
+      "note": "water missing; exact enzyme source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    },
+    {
+      "id": "P-TG-R6",
+      "note": "water missing; exact enzyme source pending",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+      "scope": "partial evidence or editorial gap; not fully verified",
+      "previouslyMissing": true
+    }
+  ],
+  "questionCandidates": [
+    {
+      "process": "P-PPP",
+      "candidates": [
+        "HS-0218",
+        "HS-0250",
+        "HS-0422",
+        "HS-0424",
+        "HS-0444",
+        "HS-0461",
+        "HS-0473",
+        "HS-0474",
+        "HS-0485",
+        "HS-0541",
+        "HS-0562",
+        "HS-0570",
+        "HS-0571",
+        "HS-0572",
+        "HS-0592",
+        "HS-0593",
+        "HS-0619",
+        "HS-0623",
+        "HS-0654",
+        "HS-0772",
+        "HS-0774",
+        "HS-0783",
+        "HS-0813",
+        "HS-0915",
+        "HS-0920",
+        "HS-0938",
+        "HS-0971"
+      ]
+    },
+    {
+      "process": "P-CORI",
+      "candidates": [
+        "HS-0580",
+        "HS-0967"
+      ]
+    },
+    {
+      "process": "P-BOX",
+      "candidates": [
+        "HS-0638",
+        "HS-0639",
+        "HS-0640",
+        "HS-0642",
+        "HS-0644",
+        "HS-0668",
+        "HS-0680",
+        "HS-0686",
+        "HS-0687",
+        "HS-0916",
+        "HS-0919",
+        "HS-0939",
+        "HS-0978"
+      ]
+    },
+    {
+      "process": "P-FAS",
+      "candidates": [
+        "HS-0098",
+        "HS-0202",
+        "HS-0571",
+        "HS-0643",
+        "HS-0652",
+        "HS-0653",
+        "HS-0654",
+        "HS-0655",
+        "HS-0656",
+        "HS-0686",
+        "HS-0782",
+        "HS-0915",
+        "HS-0920",
+        "HS-0938",
+        "HS-0951",
+        "HS-0971"
+      ]
+    },
+    {
+      "process": "P-KET",
+      "candidates": [
+        "HS-0043",
+        "HS-0604",
+        "HS-0605",
+        "HS-0645",
+        "HS-0646",
+        "HS-0647",
+        "HS-0673",
+        "HS-0676",
+        "HS-0680",
+        "HS-0684",
+        "HS-0697",
+        "HS-0916",
+        "HS-0919",
+        "HS-0922",
+        "HS-0924",
+        "HS-0925",
+        "HS-0939",
+        "HS-0942",
+        "HS-0970"
+      ]
+    },
+    {
+      "process": "P-CHOL",
+      "candidates": [
+        "HS-0657",
+        "HS-0658",
+        "HS-0669",
+        "HS-0682",
+        "HS-0689",
+        "HS-0696",
+        "HS-0971"
+      ]
+    },
+    {
+      "process": "P-TG",
+      "candidates": [
+        "HS-0014",
+        "HS-0030",
+        "HS-0031",
+        "HS-0061",
+        "HS-0065",
+        "HS-0182",
+        "HS-0286",
+        "HS-0316",
+        "HS-0333",
+        "HS-0334",
+        "HS-0632",
+        "HS-0633",
+        "HS-0636",
+        "HS-0661",
+        "HS-0662",
+        "HS-0663",
+        "HS-0690",
+        "HS-0692",
+        "HS-0693",
+        "HS-0958",
+        "HS-0961"
+      ]
+    }
+  ],
+  "questionReview": {
+    "bankCount": 980,
+    "uniqueCandidates": 93,
+    "method": "regex on original question and keyed answer; not semantic validation",
+    "manualExamples": [
+      {
+        "id": "HS-0580",
+        "process": "P-CORI",
+        "status": "direct"
+      },
+      {
+        "id": "HS-0967",
+        "process": "P-CORI",
+        "status": "direct"
+      },
+      {
+        "id": "HS-0639",
+        "process": "P-BOX",
+        "status": "direct"
+      },
+      {
+        "id": "HS-0640",
+        "process": "P-BOX",
+        "status": "direct; legacy ATP convention 5 vs modern 4; key unchanged"
+      },
+      {
+        "id": "HS-0642",
+        "process": "P-BOX",
+        "status": "direct; odd chain extension missing"
+      },
+      {
+        "id": "HS-0657",
+        "process": "P-CHOL",
+        "status": "direct"
+      },
+      {
+        "id": "HS-0658",
+        "process": "P-CHOL",
+        "status": "direct"
+      },
+      {
+        "id": "HS-0218",
+        "process": "P-PPP",
+        "status": "reject direct pathway link; sugar classification only"
+      },
+      {
+        "id": "HS-0643",
+        "process": "P-FAS",
+        "status": "reject; methylmalonate metabolism"
+      }
+    ]
+  },
+  "duplicates": [
+    [
+      "P-KET-R1",
+      "P-CHOL-R1",
+      "same net reaction; compartment/isoenzyme qualification required"
+    ]
+  ],
+  "lot02Open": true,
+  "limitations": "No full atom/charge balancing; original PDF objective validation pending; source excerpts only; no graph changes."
+}
