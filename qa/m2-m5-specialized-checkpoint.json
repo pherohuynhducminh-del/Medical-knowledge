@@ -1,0 +1,4986 @@
+{
+  "status": "partial checkpoint; not release ready",
+  "baseline_graph_sha": "f2d8b6e71a51ff82dbab7d384739a7cb225ed5c1",
+  "source_policy": "Only new steps explicitly marked supported were checked against visible source excerpts this turn; all previous source claims require separate audit.",
+  "entities": [
+    {
+      "id": "G-0",
+      "name": "Glucose",
+      "type": "metabolite",
+      "graph_id": 0
+    },
+    {
+      "id": "G-1",
+      "name": "Glucose-6-P",
+      "type": "metabolite",
+      "graph_id": 1
+    },
+    {
+      "id": "K-fructose-6-p",
+      "name": "Fructose-6-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-fructose-1-6-bisp",
+      "name": "Fructose-1,6-bisP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-dhap",
+      "name": "DHAP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-glyceraldehyde-3-p",
+      "name": "Glyceraldehyde-3-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-1-3-bisphosphoglycerat",
+      "name": "1,3-bisphosphoglycerat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-3-phosphoglycerat",
+      "name": "3-phosphoglycerat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-2-phosphoglycerat",
+      "name": "2-phosphoglycerat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-pep",
+      "name": "PEP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-5",
+      "name": "Pyruvat",
+      "type": "metabolite",
+      "graph_id": 5
+    },
+    {
+      "id": "G-8",
+      "name": "Acetyl-CoA",
+      "type": "metabolite",
+      "graph_id": 8
+    },
+    {
+      "id": "G-32",
+      "name": "ATP",
+      "type": "metabolite",
+      "graph_id": 32
+    },
+    {
+      "id": "K-adp",
+      "name": "ADP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-pi",
+      "name": "Pi",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-nad-",
+      "name": "NAD+",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-27",
+      "name": "NADH",
+      "type": "metabolite",
+      "graph_id": 27
+    },
+    {
+      "id": "K-nadp-",
+      "name": "NADP+",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-4",
+      "name": "NADPH",
+      "type": "metabolite",
+      "graph_id": 4
+    },
+    {
+      "id": "K-coa-sh",
+      "name": "CoA-SH",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-co2",
+      "name": "CO2",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-h2o",
+      "name": "H2O",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-h-",
+      "name": "H+",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-114",
+      "name": "Hexokinase",
+      "type": "enzyme",
+      "graph_id": 114
+    },
+    {
+      "id": "K-phosphoglucose-isomerase",
+      "name": "Phosphoglucose isomerase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-115",
+      "name": "PFK-1",
+      "type": "enzyme",
+      "graph_id": 115
+    },
+    {
+      "id": "K-aldolase",
+      "name": "Aldolase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-triose-phosphate-isomerase",
+      "name": "Triose phosphate isomerase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-gapdh",
+      "name": "GAPDH",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-phosphoglycerate-kinase",
+      "name": "Phosphoglycerate kinase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-phosphoglycerate-mutase",
+      "name": "Phosphoglycerate mutase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-enolase",
+      "name": "Enolase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-pyruvate-kinase",
+      "name": "Pyruvate kinase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-116",
+      "name": "PDH",
+      "type": "enzyme",
+      "graph_id": 116
+    },
+    {
+      "id": "K-6-phosphogluconolacton",
+      "name": "6-phosphogluconolacton",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-6-phosphogluconat",
+      "name": "6-phosphogluconat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-ribulose-5-p",
+      "name": "Ribulose-5-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-3",
+      "name": "Ribose-5-P",
+      "type": "metabolite",
+      "graph_id": 3
+    },
+    {
+      "id": "K-xylulose-5-p",
+      "name": "Xylulose-5-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-sedoheptulose-7-p",
+      "name": "Sedoheptulose-7-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-erythrose-4-p",
+      "name": "Erythrose-4-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-transketolase",
+      "name": "Transketolase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-128",
+      "name": "G6PD",
+      "type": "enzyme",
+      "graph_id": 128
+    },
+    {
+      "id": "K-6-phosphogluconolactonase",
+      "name": "6-phosphogluconolactonase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-6-phosphogluconate-dehydrogenase",
+      "name": "6-phosphogluconate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-ribose-5-phosphate-isomerase",
+      "name": "Ribose-5-phosphate isomerase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-ribulose-5-phosphate-epimerase",
+      "name": "Ribulose-5-phosphate epimerase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-transaldolase",
+      "name": "Transaldolase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-14",
+      "name": "Oxaloacetat",
+      "type": "metabolite",
+      "graph_id": 14
+    },
+    {
+      "id": "K-citrat",
+      "name": "Citrat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-isocitrat",
+      "name": "Isocitrat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-15",
+      "name": "α-cetoglutarat",
+      "type": "metabolite",
+      "graph_id": 15
+    },
+    {
+      "id": "G-16",
+      "name": "Succinyl-CoA",
+      "type": "metabolite",
+      "graph_id": 16
+    },
+    {
+      "id": "K-succinat",
+      "name": "Succinat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-fumarat",
+      "name": "Fumarat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-malat",
+      "name": "Malat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-citrate-synthase",
+      "name": "Citrate synthase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-aconitase",
+      "name": "Aconitase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-isocitrate-dehydrogenase",
+      "name": "Isocitrate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K--ketoglutarate-dehydrogenase",
+      "name": "α-ketoglutarate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-succinyl-coa-synthetase",
+      "name": "Succinyl-CoA synthetase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-succinate-dehydrogenase",
+      "name": "Succinate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-fumarase",
+      "name": "Fumarase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-malate-dehydrogenase",
+      "name": "Malate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-complex-i",
+      "name": "Complex I",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-complex-iii",
+      "name": "Complex III",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-complex-iv",
+      "name": "Complex IV",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-coenzyme-q",
+      "name": "Coenzyme Q",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-qh2",
+      "name": "QH2",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-cytochrome-c",
+      "name": "Cytochrome c",
+      "type": "electron_carrier",
+      "graph_id": null
+    },
+    {
+      "id": "K-o2",
+      "name": "O2",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-30",
+      "name": "Gradient H+",
+      "type": "mechanism",
+      "graph_id": 30
+    },
+    {
+      "id": "G-31",
+      "name": "ATP synthase",
+      "type": "enzyme",
+      "graph_id": 31
+    },
+    {
+      "id": "G-2",
+      "name": "Glycogen",
+      "type": "metabolite",
+      "graph_id": 2
+    },
+    {
+      "id": "K-glucose-1-p",
+      "name": "Glucose-1-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-udp-glucose",
+      "name": "UDP-glucose",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-utp",
+      "name": "UTP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-6",
+      "name": "Lactate",
+      "type": "metabolite",
+      "graph_id": 6
+    },
+    {
+      "id": "G-17",
+      "name": "Glutamat",
+      "type": "metabolite",
+      "graph_id": 17
+    },
+    {
+      "id": "G-18",
+      "name": "Aspartat",
+      "type": "metabolite",
+      "graph_id": 18
+    },
+    {
+      "id": "K-ppi",
+      "name": "PPi",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-phosphoglucomutase",
+      "name": "Phosphoglucomutase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-udp-glucose-pyrophosphorylase",
+      "name": "UDP-glucose pyrophosphorylase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-udp",
+      "name": "UDP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-127",
+      "name": "Glycogen synthase",
+      "type": "enzyme",
+      "graph_id": 127
+    },
+    {
+      "id": "K-branching-enzyme",
+      "name": "Branching enzyme",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-glycogen-phosphorylase",
+      "name": "Glycogen phosphorylase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-debranching-enzyme",
+      "name": "Debranching enzyme",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-125",
+      "name": "Glucose-6-phosphatase",
+      "type": "enzyme",
+      "graph_id": 125
+    },
+    {
+      "id": "G-117",
+      "name": "LDH",
+      "type": "enzyme",
+      "graph_id": 117
+    },
+    {
+      "id": "K-hco3-",
+      "name": "HCO3-",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-126",
+      "name": "Pyruvate carboxylase",
+      "type": "enzyme",
+      "graph_id": 126
+    },
+    {
+      "id": "K-gtp",
+      "name": "GTP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-gdp",
+      "name": "GDP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-139",
+      "name": "PEPCK",
+      "type": "enzyme",
+      "graph_id": 139
+    },
+    {
+      "id": "K-fructose-1-6-bisphosphatase",
+      "name": "Fructose-1,6-bisphosphatase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-124",
+      "name": "Glycerol",
+      "type": "metabolite",
+      "graph_id": 124
+    },
+    {
+      "id": "G-9",
+      "name": "Acid béo",
+      "type": "metabolite",
+      "graph_id": 9
+    },
+    {
+      "id": "K-fatty-acyl-coa",
+      "name": "Fatty acyl-CoA",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-carnitine",
+      "name": "Carnitine",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-acylcarnitine",
+      "name": "Acylcarnitine",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-trans-2-enoyl-coa",
+      "name": "trans-2-Enoyl-CoA",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-l-3-hydroxyacyl-coa",
+      "name": "L-3-hydroxyacyl-CoA",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-3-ketoacyl-coa",
+      "name": "3-ketoacyl-CoA",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-amp",
+      "name": "AMP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-acyl-coa-synthetase",
+      "name": "Acyl-CoA synthetase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-118",
+      "name": "CPT1",
+      "type": "enzyme",
+      "graph_id": 118
+    },
+    {
+      "id": "K-carnitine-acylcarnitine-translocase",
+      "name": "Carnitine-acylcarnitine translocase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-cpt2",
+      "name": "CPT2",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-acyl-coa-dehydrogenase",
+      "name": "Acyl-CoA dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-enoyl-coa-hydratase",
+      "name": "Enoyl-CoA hydratase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-3-hydroxyacyl-coa-dehydrogenase",
+      "name": "3-hydroxyacyl-CoA dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-beta-ketothiolase",
+      "name": "Beta-ketothiolase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-119",
+      "name": "Malonyl-CoA",
+      "type": "metabolite",
+      "graph_id": 119
+    },
+    {
+      "id": "K-palmitat",
+      "name": "Palmitat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-atp-citrate-lyase",
+      "name": "ATP citrate lyase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-acetyl-coa-carboxylase",
+      "name": "Acetyl-CoA carboxylase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-fatty-acid-synthase",
+      "name": "Fatty acid synthase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-acetoacetyl-coa",
+      "name": "Acetoacetyl-CoA",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-hmg-coa",
+      "name": "HMG-CoA",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-acetoacetat",
+      "name": "Acetoacetat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-beta-hydroxybutyrat",
+      "name": "Beta-hydroxybutyrat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-thiolase",
+      "name": "Thiolase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-hmg-coa-synthase-2",
+      "name": "HMG-CoA synthase 2",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-hmg-coa-lyase",
+      "name": "HMG-CoA lyase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-beta-hydroxybutyrate-dehydrogenase",
+      "name": "Beta-hydroxybutyrate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-aceton",
+      "name": "Aceton",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-scot",
+      "name": "SCOT",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-12",
+      "name": "Thể ceton",
+      "type": "group",
+      "graph_id": 12
+    },
+    {
+      "id": "G-7",
+      "name": "Alanine",
+      "type": "metabolite",
+      "graph_id": 7
+    },
+    {
+      "id": "K-alt",
+      "name": "ALT",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-ast",
+      "name": "AST",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-plp",
+      "name": "PLP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-141",
+      "name": "Carbamoyl phosphate",
+      "type": "metabolite",
+      "graph_id": 141
+    },
+    {
+      "id": "K-ornithin",
+      "name": "Ornithin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-citrullin",
+      "name": "Citrullin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-argininosuccinat",
+      "name": "Argininosuccinat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-arginin",
+      "name": "Arginin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-nh4-",
+      "name": "NH4+",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-cps1",
+      "name": "CPS1",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-otc",
+      "name": "OTC",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-argininosuccinate-synthetase",
+      "name": "Argininosuccinate synthetase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-argininosuccinate-lyase",
+      "name": "Argininosuccinate lyase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-19",
+      "name": "Urê",
+      "type": "metabolite",
+      "graph_id": 19
+    },
+    {
+      "id": "K-arginase",
+      "name": "Arginase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-n-acetylglutamat",
+      "name": "N-acetylglutamat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-120",
+      "name": "PRPP",
+      "type": "metabolite",
+      "graph_id": 120
+    },
+    {
+      "id": "G-142",
+      "name": "IMP",
+      "type": "metabolite",
+      "graph_id": 142
+    },
+    {
+      "id": "K-gmp",
+      "name": "GMP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-ump",
+      "name": "UMP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-123",
+      "name": "Glutamine",
+      "type": "metabolite",
+      "graph_id": 123
+    },
+    {
+      "id": "K-glycin",
+      "name": "Glycin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-21",
+      "name": "Hemoglobin",
+      "type": "metabolite",
+      "graph_id": 21
+    },
+    {
+      "id": "G-20",
+      "name": "Hem",
+      "type": "metabolite",
+      "graph_id": 20
+    },
+    {
+      "id": "G-22",
+      "name": "Bilirubin",
+      "type": "metabolite",
+      "graph_id": 22
+    },
+    {
+      "id": "G-122",
+      "name": "Biliverdin",
+      "type": "metabolite",
+      "graph_id": 122
+    },
+    {
+      "id": "G-130",
+      "name": "Bilirubin liên hợp",
+      "type": "metabolite",
+      "graph_id": 130
+    },
+    {
+      "id": "G-121",
+      "name": "ALA",
+      "type": "metabolite",
+      "graph_id": 121
+    },
+    {
+      "id": "K-porphobilinogen",
+      "name": "Porphobilinogen",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-hydroxymethylbilane",
+      "name": "Hydroxymethylbilane",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-uroporphyrinogen-iii",
+      "name": "Uroporphyrinogen III",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-coproporphyrinogen-iii",
+      "name": "Coproporphyrinogen III",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-protoporphyrinogen-ix",
+      "name": "Protoporphyrinogen IX",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-protoporphyrin-ix",
+      "name": "Protoporphyrin IX",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-fe2-",
+      "name": "Fe2+",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-udp-glucuronat",
+      "name": "UDP-glucuronat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-urobilinogen",
+      "name": "Urobilinogen",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-ala-synthase",
+      "name": "ALA synthase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-ala-dehydratase",
+      "name": "ALA dehydratase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-hydroxymethylbilane-synthase",
+      "name": "Hydroxymethylbilane synthase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-uroporphyrinogen-iii-synthase",
+      "name": "Uroporphyrinogen III synthase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-uroporphyrinogen-decarboxylase",
+      "name": "Uroporphyrinogen decarboxylase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-coproporphyrinogen-oxidase",
+      "name": "Coproporphyrinogen oxidase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-protoporphyrinogen-oxidase",
+      "name": "Protoporphyrinogen oxidase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-ferrochelatase",
+      "name": "Ferrochelatase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-globin",
+      "name": "Globin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-co",
+      "name": "CO",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-143",
+      "name": "Heme oxygenase",
+      "type": "enzyme",
+      "graph_id": 143
+    },
+    {
+      "id": "K-biliverdin-reductase",
+      "name": "Biliverdin reductase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-albumin",
+      "name": "Albumin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-129",
+      "name": "UGT1A1",
+      "type": "enzyme",
+      "graph_id": 129
+    },
+    {
+      "id": "K-mrp2",
+      "name": "MRP2",
+      "type": "transporter",
+      "graph_id": null
+    },
+    {
+      "id": "K-stercobilin",
+      "name": "Stercobilin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-urobilin",
+      "name": "Urobilin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-prpp-synthetase",
+      "name": "PRPP synthetase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-carbamoyl-phosphat",
+      "name": "Carbamoyl phosphat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-cpsii",
+      "name": "CPSII",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-orotat",
+      "name": "Orotat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-omp",
+      "name": "OMP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-orotate-phosphoribosyltransferase",
+      "name": "Orotate phosphoribosyltransferase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-omp-decarboxylase",
+      "name": "OMP decarboxylase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-hypoxanthin",
+      "name": "Hypoxanthin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-xanthin",
+      "name": "Xanthin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-xanthine-oxidoreductase",
+      "name": "Xanthine oxidoreductase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-acid-uric",
+      "name": "Acid uric",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-uracil",
+      "name": "Uracil",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-beta-alanin",
+      "name": "Beta-alanin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-thymin",
+      "name": "Thymin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-beta-aminoisobutyrat",
+      "name": "Beta-aminoisobutyrat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-24",
+      "name": "ADN",
+      "type": "metabolite",
+      "graph_id": 24
+    },
+    {
+      "id": "G-25",
+      "name": "ARN",
+      "type": "metabolite",
+      "graph_id": 25
+    },
+    {
+      "id": "K-marn",
+      "name": "mARN",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-acid-amin",
+      "name": "Acid amin",
+      "type": "group",
+      "graph_id": null
+    },
+    {
+      "id": "K-tarn",
+      "name": "tARN",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-aminoacyl-tarn",
+      "name": "Aminoacyl-tARN",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-ribosome",
+      "name": "Ribosome",
+      "type": "complex",
+      "graph_id": null
+    },
+    {
+      "id": "G-26",
+      "name": "Protein",
+      "type": "metabolite",
+      "graph_id": 26
+    },
+    {
+      "id": "K-helicase",
+      "name": "Helicase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-arn-moi",
+      "name": "ARN mồi",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-primase",
+      "name": "Primase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-dntp",
+      "name": "dNTP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-dna-polymerase",
+      "name": "DNA polymerase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-dna-ligase",
+      "name": "DNA ligase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-ntp",
+      "name": "NTP",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-rna-polymerase",
+      "name": "RNA polymerase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-aminoacyl-trna-synthetase",
+      "name": "Aminoacyl-tRNA synthetase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-phuc-hop-khoi-au-dich-ma",
+      "name": "Phức hợp khởi đầu dịch mã",
+      "type": "complex",
+      "graph_id": null
+    },
+    {
+      "id": "K-chuoi-polypeptide",
+      "name": "Chuỗi polypeptide",
+      "type": "polymer",
+      "graph_id": null
+    },
+    {
+      "id": "G-11",
+      "name": "Cholesterol",
+      "type": "metabolite",
+      "graph_id": 11
+    },
+    {
+      "id": "K-mevalonat",
+      "name": "Mevalonat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-hmg-coa-synthase-1",
+      "name": "HMG-CoA synthase 1",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "G-140",
+      "name": "HMG-CoA reductase",
+      "type": "enzyme",
+      "graph_id": 140
+    },
+    {
+      "id": "K-squalen",
+      "name": "Squalen",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "G-10",
+      "name": "Triglycerid",
+      "type": "metabolite",
+      "graph_id": 10
+    },
+    {
+      "id": "K-glycerol-3-p",
+      "name": "Glycerol-3-P",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-phosphatidat",
+      "name": "Phosphatidat",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-diacylglycerol",
+      "name": "Diacylglycerol",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-phosphatidate-phosphatase",
+      "name": "Phosphatidate phosphatase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-dgat",
+      "name": "DGAT",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-atgl",
+      "name": "ATGL",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-monoacylglycerol",
+      "name": "Monoacylglycerol",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-hsl",
+      "name": "HSL",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-monoacylglycerol-lipase",
+      "name": "Monoacylglycerol lipase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-phenylalanin",
+      "name": "Phenylalanin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-tyrosin",
+      "name": "Tyrosin",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-phenylalanine-hydroxylase",
+      "name": "Phenylalanine hydroxylase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-glutamate-dehydrogenase",
+      "name": "Glutamate dehydrogenase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-glutamine-synthetase",
+      "name": "Glutamine synthetase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-glutaminase",
+      "name": "Glutaminase",
+      "type": "enzyme",
+      "graph_id": null
+    },
+    {
+      "id": "K-tryptophan",
+      "name": "Tryptophan",
+      "type": "metabolite",
+      "graph_id": null
+    },
+    {
+      "id": "K-serotonin",
+      "name": "Serotonin",
+      "type": "metabolite",
+      "graph_id": null
+    }
+  ],
+  "steps": [
+    {
+      "id": "P-GLY-R1",
+      "inputs": [
+        "G-0",
+        "G-32"
+      ],
+      "outputs": [
+        "G-1",
+        "K-adp"
+      ],
+      "catalyst": "G-114",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R2",
+      "inputs": [
+        "G-1"
+      ],
+      "outputs": [
+        "K-fructose-6-p"
+      ],
+      "catalyst": "K-phosphoglucose-isomerase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R3",
+      "inputs": [
+        "K-fructose-6-p",
+        "G-32"
+      ],
+      "outputs": [
+        "K-fructose-1-6-bisp",
+        "K-adp"
+      ],
+      "catalyst": "G-115",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R4",
+      "inputs": [
+        "K-fructose-1-6-bisp"
+      ],
+      "outputs": [
+        "K-dhap",
+        "K-glyceraldehyde-3-p"
+      ],
+      "catalyst": "K-aldolase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R5",
+      "inputs": [
+        "K-dhap"
+      ],
+      "outputs": [
+        "K-glyceraldehyde-3-p"
+      ],
+      "catalyst": "K-triose-phosphate-isomerase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R6",
+      "inputs": [
+        "K-glyceraldehyde-3-p",
+        "K-nad-",
+        "K-pi"
+      ],
+      "outputs": [
+        "K-1-3-bisphosphoglycerat",
+        "G-27",
+        "K-h-"
+      ],
+      "catalyst": "K-gapdh",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R7",
+      "inputs": [
+        "K-1-3-bisphosphoglycerat",
+        "K-adp"
+      ],
+      "outputs": [
+        "K-3-phosphoglycerat",
+        "G-32"
+      ],
+      "catalyst": "K-phosphoglycerate-kinase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R8",
+      "inputs": [
+        "K-3-phosphoglycerat"
+      ],
+      "outputs": [
+        "K-2-phosphoglycerat"
+      ],
+      "catalyst": "K-phosphoglycerate-mutase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R9",
+      "inputs": [
+        "K-2-phosphoglycerat"
+      ],
+      "outputs": [
+        "K-pep",
+        "K-h2o"
+      ],
+      "catalyst": "K-enolase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GLY-R10",
+      "inputs": [
+        "K-pep",
+        "K-adp"
+      ],
+      "outputs": [
+        "G-5",
+        "G-32"
+      ],
+      "catalyst": "K-pyruvate-kinase",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PDH-R1",
+      "inputs": [
+        "G-5",
+        "K-coa-sh",
+        "K-nad-"
+      ],
+      "outputs": [
+        "G-8",
+        "K-co2",
+        "G-27",
+        "K-h-"
+      ],
+      "catalyst": "G-116",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R1",
+      "inputs": [
+        "G-1",
+        "K-nadp-"
+      ],
+      "outputs": [
+        "K-6-phosphogluconolacton",
+        "G-4",
+        "K-h-"
+      ],
+      "catalyst": "G-128",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R2",
+      "inputs": [
+        "K-6-phosphogluconolacton",
+        "K-h2o"
+      ],
+      "outputs": [
+        "K-6-phosphogluconat"
+      ],
+      "catalyst": "K-6-phosphogluconolactonase",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R3",
+      "inputs": [
+        "K-6-phosphogluconat",
+        "K-nadp-"
+      ],
+      "outputs": [
+        "K-ribulose-5-p",
+        "K-co2",
+        "G-4"
+      ],
+      "catalyst": "K-6-phosphogluconate-dehydrogenase",
+      "direction": "forward",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R4",
+      "inputs": [
+        "K-ribulose-5-p"
+      ],
+      "outputs": [
+        "G-3"
+      ],
+      "catalyst": "K-ribose-5-phosphate-isomerase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R5",
+      "inputs": [
+        "K-ribulose-5-p"
+      ],
+      "outputs": [
+        "K-xylulose-5-p"
+      ],
+      "catalyst": "K-ribulose-5-phosphate-epimerase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R6",
+      "inputs": [
+        "K-xylulose-5-p",
+        "G-3"
+      ],
+      "outputs": [
+        "K-sedoheptulose-7-p",
+        "K-glyceraldehyde-3-p"
+      ],
+      "catalyst": "K-transketolase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R7",
+      "inputs": [
+        "K-sedoheptulose-7-p",
+        "K-glyceraldehyde-3-p"
+      ],
+      "outputs": [
+        "K-fructose-6-p",
+        "K-erythrose-4-p"
+      ],
+      "catalyst": "K-transaldolase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-PPP-R8",
+      "inputs": [
+        "K-xylulose-5-p",
+        "K-erythrose-4-p"
+      ],
+      "outputs": [
+        "K-fructose-6-p",
+        "K-glyceraldehyde-3-p"
+      ],
+      "catalyst": "K-transketolase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R1",
+      "inputs": [
+        "G-14",
+        "G-8"
+      ],
+      "outputs": [
+        "K-citrat"
+      ],
+      "catalyst": "K-citrate-synthase",
+      "direction": "physiologically_forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R2",
+      "inputs": [
+        "K-citrat"
+      ],
+      "outputs": [
+        "K-isocitrat"
+      ],
+      "catalyst": "K-aconitase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R3",
+      "inputs": [
+        "K-isocitrat"
+      ],
+      "outputs": [
+        "G-15"
+      ],
+      "catalyst": "K-isocitrate-dehydrogenase",
+      "direction": "physiologically_forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R4",
+      "inputs": [
+        "G-15"
+      ],
+      "outputs": [
+        "G-16"
+      ],
+      "catalyst": "K--ketoglutarate-dehydrogenase",
+      "direction": "physiologically_forward",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R5",
+      "inputs": [
+        "G-16"
+      ],
+      "outputs": [
+        "K-succinat"
+      ],
+      "catalyst": "K-succinyl-coa-synthetase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R6",
+      "inputs": [
+        "K-succinat"
+      ],
+      "outputs": [
+        "K-fumarat"
+      ],
+      "catalyst": "K-succinate-dehydrogenase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R7",
+      "inputs": [
+        "K-fumarat"
+      ],
+      "outputs": [
+        "K-malat"
+      ],
+      "catalyst": "K-fumarase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-TCA-R8",
+      "inputs": [
+        "K-malat"
+      ],
+      "outputs": [
+        "G-14"
+      ],
+      "catalyst": "K-malate-dehydrogenase",
+      "direction": "reversible",
+      "kind": "reaction",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-ETC-R1",
+      "inputs": [
+        "G-27",
+        "K-coenzyme-q"
+      ],
+      "outputs": [
+        "K-nad-",
+        "K-qh2"
+      ],
+      "catalyst": "K-complex-i",
+      "direction": "forward",
+      "kind": "electron_transfer",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-ETC-R2",
+      "inputs": [
+        "K-succinat",
+        "K-coenzyme-q"
+      ],
+      "outputs": [
+        "K-fumarat",
+        "K-qh2"
+      ],
+      "catalyst": "K-succinate-dehydrogenase",
+      "direction": "forward",
+      "kind": "electron_transfer",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-ETC-R3",
+      "inputs": [
+        "K-qh2"
+      ],
+      "outputs": [
+        "K-coenzyme-q",
+        "K-cytochrome-c"
+      ],
+      "catalyst": "K-complex-iii",
+      "direction": "forward",
+      "kind": "electron_transfer_summary",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-ETC-R4",
+      "inputs": [
+        "K-cytochrome-c",
+        "K-o2"
+      ],
+      "outputs": [
+        "K-h2o"
+      ],
+      "catalyst": "K-complex-iv",
+      "direction": "forward",
+      "kind": "electron_transfer_summary",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-ETC-R5",
+      "inputs": [
+        "K-complex-i",
+        "K-complex-iii",
+        "K-complex-iv"
+      ],
+      "outputs": [
+        "G-30"
+      ],
+      "catalyst": null,
+      "direction": "forward",
+      "kind": "energy_coupling",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-OXPHOS-R1",
+      "inputs": [
+        "K-adp",
+        "K-pi",
+        "G-30"
+      ],
+      "outputs": [
+        "G-32"
+      ],
+      "catalyst": "G-31",
+      "direction": "forward",
+      "kind": "energy_coupling",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "verification": "pathway structure checked; exact stoichiometry/direction editorial where not explicit"
+    },
+    {
+      "id": "P-GS-R1",
+      "inputs": [
+        "G-0",
+        "G-32"
+      ],
+      "outputs": [
+        "G-1",
+        "K-adp"
+      ],
+      "catalyst": "G-114",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GS-R2",
+      "inputs": [
+        "G-1"
+      ],
+      "outputs": [
+        "K-glucose-1-p"
+      ],
+      "catalyst": "K-phosphoglucomutase",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GS-R3",
+      "inputs": [
+        "K-glucose-1-p",
+        "K-utp"
+      ],
+      "outputs": [
+        "K-udp-glucose",
+        "K-ppi"
+      ],
+      "catalyst": "K-udp-glucose-pyrophosphorylase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GS-R4",
+      "inputs": [
+        "K-udp-glucose",
+        "G-2"
+      ],
+      "outputs": [
+        "G-2",
+        "K-udp"
+      ],
+      "catalyst": "G-127",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GS-R5",
+      "inputs": [
+        "G-2"
+      ],
+      "outputs": [
+        "G-2"
+      ],
+      "catalyst": "K-branching-enzyme",
+      "kind": "branch_formation",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GB-R1",
+      "inputs": [
+        "G-2",
+        "K-pi"
+      ],
+      "outputs": [
+        "K-glucose-1-p",
+        "G-2"
+      ],
+      "catalyst": "K-glycogen-phosphorylase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GB-R2",
+      "inputs": [
+        "G-2",
+        "K-h2o"
+      ],
+      "outputs": [
+        "G-0",
+        "G-2"
+      ],
+      "catalyst": "K-debranching-enzyme",
+      "kind": "branch_removal",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GB-R3",
+      "inputs": [
+        "K-glucose-1-p"
+      ],
+      "outputs": [
+        "G-1"
+      ],
+      "catalyst": "K-phosphoglucomutase",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GB-R4",
+      "inputs": [
+        "G-1",
+        "K-h2o"
+      ],
+      "outputs": [
+        "G-0",
+        "K-pi"
+      ],
+      "catalyst": "G-125",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-GNG-R1",
+      "inputs": [
+        "G-6",
+        "K-nad-"
+      ],
+      "outputs": [
+        "G-5",
+        "G-27"
+      ],
+      "catalyst": "G-117",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-GNG-R2",
+      "inputs": [
+        "G-5",
+        "G-32",
+        "K-hco3-"
+      ],
+      "outputs": [
+        "G-14",
+        "K-adp",
+        "K-pi"
+      ],
+      "catalyst": "G-126",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-GNG-R3",
+      "inputs": [
+        "G-14",
+        "K-gtp"
+      ],
+      "outputs": [
+        "K-pep",
+        "K-gdp",
+        "K-co2"
+      ],
+      "catalyst": "G-139",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-GNG-R4",
+      "inputs": [
+        "K-pep"
+      ],
+      "outputs": [
+        "K-fructose-1-6-bisp"
+      ],
+      "catalyst": null,
+      "kind": "shared_reversible_glycolysis_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-GNG-R5",
+      "inputs": [
+        "K-fructose-1-6-bisp",
+        "K-h2o"
+      ],
+      "outputs": [
+        "K-fructose-6-p",
+        "K-pi"
+      ],
+      "catalyst": "K-fructose-1-6-bisphosphatase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-GNG-R6",
+      "inputs": [
+        "K-fructose-6-p"
+      ],
+      "outputs": [
+        "G-1"
+      ],
+      "catalyst": "K-phosphoglucose-isomerase",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-GNG-R7",
+      "inputs": [
+        "G-1",
+        "K-h2o"
+      ],
+      "outputs": [
+        "G-0",
+        "K-pi"
+      ],
+      "catalyst": "G-125",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-CORI-R1",
+      "inputs": [
+        "G-0"
+      ],
+      "outputs": [
+        "G-6"
+      ],
+      "catalyst": null,
+      "kind": "muscle_or_RBC_glycolysis_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-CORI-R2",
+      "inputs": [
+        "G-6"
+      ],
+      "outputs": [
+        "G-6"
+      ],
+      "catalyst": null,
+      "kind": "blood_transport_to_liver",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-CORI-R3",
+      "inputs": [
+        "G-6"
+      ],
+      "outputs": [
+        "G-0"
+      ],
+      "catalyst": null,
+      "kind": "hepatic_gluconeogenesis_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-CORI-R4",
+      "inputs": [
+        "G-0"
+      ],
+      "outputs": [
+        "G-0"
+      ],
+      "catalyst": null,
+      "kind": "blood_transport_to_periphery",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-BOX-R1",
+      "inputs": [
+        "G-9",
+        "K-coa-sh",
+        "G-32"
+      ],
+      "outputs": [
+        "K-fatty-acyl-coa",
+        "K-amp",
+        "K-ppi"
+      ],
+      "catalyst": "K-acyl-coa-synthetase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R2",
+      "inputs": [
+        "K-fatty-acyl-coa",
+        "K-carnitine"
+      ],
+      "outputs": [
+        "K-acylcarnitine",
+        "K-coa-sh"
+      ],
+      "catalyst": "G-118",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R3",
+      "inputs": [
+        "K-acylcarnitine"
+      ],
+      "outputs": [
+        "K-acylcarnitine"
+      ],
+      "catalyst": "K-carnitine-acylcarnitine-translocase",
+      "kind": "transport",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R4",
+      "inputs": [
+        "K-acylcarnitine",
+        "K-coa-sh"
+      ],
+      "outputs": [
+        "K-fatty-acyl-coa",
+        "K-carnitine"
+      ],
+      "catalyst": "K-cpt2",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R5",
+      "inputs": [
+        "K-fatty-acyl-coa"
+      ],
+      "outputs": [
+        "K-trans-2-enoyl-coa"
+      ],
+      "catalyst": "K-acyl-coa-dehydrogenase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R6",
+      "inputs": [
+        "K-trans-2-enoyl-coa",
+        "K-h2o"
+      ],
+      "outputs": [
+        "K-l-3-hydroxyacyl-coa"
+      ],
+      "catalyst": "K-enoyl-coa-hydratase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R7",
+      "inputs": [
+        "K-l-3-hydroxyacyl-coa",
+        "K-nad-"
+      ],
+      "outputs": [
+        "K-3-ketoacyl-coa",
+        "G-27"
+      ],
+      "catalyst": "K-3-hydroxyacyl-coa-dehydrogenase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-BOX-R8",
+      "inputs": [
+        "K-3-ketoacyl-coa",
+        "K-coa-sh"
+      ],
+      "outputs": [
+        "K-fatty-acyl-coa",
+        "G-8"
+      ],
+      "catalyst": "K-beta-ketothiolase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-FAS-R1",
+      "inputs": [
+        "K-citrat",
+        "K-coa-sh",
+        "G-32"
+      ],
+      "outputs": [
+        "G-8",
+        "G-14",
+        "K-adp",
+        "K-pi"
+      ],
+      "catalyst": "K-atp-citrate-lyase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-FAS-R2",
+      "inputs": [
+        "G-8",
+        "G-32",
+        "K-hco3-"
+      ],
+      "outputs": [
+        "G-119",
+        "K-adp",
+        "K-pi"
+      ],
+      "catalyst": "K-acetyl-coa-carboxylase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-FAS-R3",
+      "inputs": [
+        "G-8",
+        "G-119",
+        "G-4"
+      ],
+      "outputs": [
+        "K-palmitat",
+        "K-coa-sh",
+        "K-nadp-",
+        "K-co2"
+      ],
+      "catalyst": "K-fatty-acid-synthase",
+      "kind": "iterative_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R1",
+      "inputs": [
+        "G-8"
+      ],
+      "outputs": [
+        "K-acetoacetyl-coa"
+      ],
+      "catalyst": "K-thiolase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R2",
+      "inputs": [
+        "K-acetoacetyl-coa",
+        "G-8",
+        "K-h2o"
+      ],
+      "outputs": [
+        "K-hmg-coa",
+        "K-coa-sh"
+      ],
+      "catalyst": "K-hmg-coa-synthase-2",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R3",
+      "inputs": [
+        "K-hmg-coa"
+      ],
+      "outputs": [
+        "K-acetoacetat",
+        "G-8"
+      ],
+      "catalyst": "K-hmg-coa-lyase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R4",
+      "inputs": [
+        "K-acetoacetat",
+        "G-27"
+      ],
+      "outputs": [
+        "K-beta-hydroxybutyrat",
+        "K-nad-"
+      ],
+      "catalyst": "K-beta-hydroxybutyrate-dehydrogenase",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R5",
+      "inputs": [
+        "K-acetoacetat"
+      ],
+      "outputs": [
+        "K-aceton",
+        "K-co2"
+      ],
+      "catalyst": null,
+      "kind": "spontaneous_decarboxylation",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R6",
+      "inputs": [
+        "K-acetoacetat",
+        "G-16"
+      ],
+      "outputs": [
+        "K-acetoacetyl-coa",
+        "K-succinat"
+      ],
+      "catalyst": "K-scot",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-KET-R7",
+      "inputs": [
+        "K-acetoacetyl-coa",
+        "K-coa-sh"
+      ],
+      "outputs": [
+        "G-8"
+      ],
+      "catalyst": "K-thiolase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "editorial from MKLS curriculum; external verification pending"
+    },
+    {
+      "id": "P-TRANS-R1",
+      "inputs": [
+        "G-7",
+        "G-15"
+      ],
+      "outputs": [
+        "G-5",
+        "G-17"
+      ],
+      "catalyst": "K-alt",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "AST source inspected; ALT editorial pending"
+    },
+    {
+      "id": "P-TRANS-R2",
+      "inputs": [
+        "G-18",
+        "G-15"
+      ],
+      "outputs": [
+        "G-14",
+        "G-17"
+      ],
+      "catalyst": "K-ast",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "AST source inspected; ALT editorial pending"
+    },
+    {
+      "id": "P-UREA-R1",
+      "inputs": [
+        "K-nh4-",
+        "K-hco3-",
+        "G-32"
+      ],
+      "outputs": [
+        "G-141",
+        "K-adp",
+        "K-pi"
+      ],
+      "catalyst": "K-cps1",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-UREA-R2",
+      "inputs": [
+        "G-141",
+        "K-ornithin"
+      ],
+      "outputs": [
+        "K-citrullin",
+        "K-pi"
+      ],
+      "catalyst": "K-otc",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-UREA-R3",
+      "inputs": [
+        "K-citrullin",
+        "G-18",
+        "G-32"
+      ],
+      "outputs": [
+        "K-argininosuccinat",
+        "K-amp",
+        "K-ppi"
+      ],
+      "catalyst": "K-argininosuccinate-synthetase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-UREA-R4",
+      "inputs": [
+        "K-argininosuccinat"
+      ],
+      "outputs": [
+        "K-arginin",
+        "K-fumarat"
+      ],
+      "catalyst": "K-argininosuccinate-lyase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-UREA-R5",
+      "inputs": [
+        "K-arginin",
+        "K-h2o"
+      ],
+      "outputs": [
+        "G-19",
+        "K-ornithin"
+      ],
+      "catalyst": "K-arginase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced equation",
+      "source_status": "source inspected; qualitative pathway only"
+    },
+    {
+      "id": "P-HEME-R1",
+      "inputs": [
+        "K-glycin",
+        "G-16"
+      ],
+      "outputs": [
+        "G-121"
+      ],
+      "catalyst": "K-ala-synthase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEME-R2",
+      "inputs": [
+        "G-121"
+      ],
+      "outputs": [
+        "K-porphobilinogen"
+      ],
+      "catalyst": "K-ala-dehydratase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEME-R3",
+      "inputs": [
+        "K-porphobilinogen"
+      ],
+      "outputs": [
+        "K-hydroxymethylbilane"
+      ],
+      "catalyst": "K-hydroxymethylbilane-synthase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEME-R4",
+      "inputs": [
+        "K-hydroxymethylbilane"
+      ],
+      "outputs": [
+        "K-uroporphyrinogen-iii"
+      ],
+      "catalyst": "K-uroporphyrinogen-iii-synthase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEME-R5",
+      "inputs": [
+        "K-uroporphyrinogen-iii"
+      ],
+      "outputs": [
+        "K-coproporphyrinogen-iii"
+      ],
+      "catalyst": "K-uroporphyrinogen-decarboxylase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-HEME-R6",
+      "inputs": [
+        "K-coproporphyrinogen-iii"
+      ],
+      "outputs": [
+        "K-protoporphyrinogen-ix"
+      ],
+      "catalyst": "K-coproporphyrinogen-oxidase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEME-R7",
+      "inputs": [
+        "K-protoporphyrinogen-ix"
+      ],
+      "outputs": [
+        "K-protoporphyrin-ix"
+      ],
+      "catalyst": "K-protoporphyrinogen-oxidase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEME-R8",
+      "inputs": [
+        "K-protoporphyrin-ix",
+        "K-fe2-"
+      ],
+      "outputs": [
+        "G-20"
+      ],
+      "catalyst": "K-ferrochelatase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEMDEG-R1",
+      "inputs": [
+        "G-21"
+      ],
+      "outputs": [
+        "G-20",
+        "K-globin"
+      ],
+      "catalyst": null,
+      "kind": "degradation_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEMDEG-R2",
+      "inputs": [
+        "G-20"
+      ],
+      "outputs": [
+        "G-122",
+        "K-co",
+        "K-fe2-"
+      ],
+      "catalyst": "G-143",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-HEMDEG-R3",
+      "inputs": [
+        "G-122",
+        "G-4"
+      ],
+      "outputs": [
+        "G-22",
+        "K-nadp-"
+      ],
+      "catalyst": "K-biliverdin-reductase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-BIL-R1",
+      "inputs": [
+        "G-22",
+        "K-albumin"
+      ],
+      "outputs": [
+        "G-22"
+      ],
+      "catalyst": null,
+      "kind": "albumin_transport",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-BIL-R2",
+      "inputs": [
+        "G-22",
+        "K-udp-glucuronat"
+      ],
+      "outputs": [
+        "G-130"
+      ],
+      "catalyst": "G-129",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-BIL-R3",
+      "inputs": [
+        "G-130"
+      ],
+      "outputs": [
+        "G-130"
+      ],
+      "catalyst": "K-mrp2",
+      "kind": "biliary_transport",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-ENTERO-R1",
+      "inputs": [
+        "G-130"
+      ],
+      "outputs": [
+        "K-urobilinogen"
+      ],
+      "catalyst": null,
+      "kind": "microbial_deconjugation_reduction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-ENTERO-R2",
+      "inputs": [
+        "K-urobilinogen"
+      ],
+      "outputs": [
+        "K-stercobilin"
+      ],
+      "catalyst": null,
+      "kind": "fecal_product_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-ENTERO-R3",
+      "inputs": [
+        "K-urobilinogen"
+      ],
+      "outputs": [
+        "K-urobilinogen"
+      ],
+      "catalyst": null,
+      "kind": "portal_reabsorption",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-ENTERO-R4",
+      "inputs": [
+        "K-urobilinogen"
+      ],
+      "outputs": [
+        "K-urobilin"
+      ],
+      "catalyst": null,
+      "kind": "urinary_product_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PUR-R1",
+      "inputs": [
+        "G-3",
+        "G-32"
+      ],
+      "outputs": [
+        "G-120",
+        "K-amp"
+      ],
+      "catalyst": "K-prpp-synthetase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PUR-R2",
+      "inputs": [
+        "G-120",
+        "G-123",
+        "K-glycin",
+        "G-18"
+      ],
+      "outputs": [
+        "G-142"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PUR-R3",
+      "inputs": [
+        "G-142",
+        "G-18"
+      ],
+      "outputs": [
+        "K-amp"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PUR-R4",
+      "inputs": [
+        "G-142",
+        "G-123"
+      ],
+      "outputs": [
+        "K-gmp"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PYR-R1",
+      "inputs": [
+        "G-123",
+        "K-hco3-",
+        "G-32"
+      ],
+      "outputs": [
+        "K-carbamoyl-phosphat"
+      ],
+      "catalyst": "K-cpsii",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PYR-R2",
+      "inputs": [
+        "K-carbamoyl-phosphat",
+        "G-18"
+      ],
+      "outputs": [
+        "K-orotat"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PYR-R3",
+      "inputs": [
+        "K-orotat",
+        "G-120"
+      ],
+      "outputs": [
+        "K-omp",
+        "K-ppi"
+      ],
+      "catalyst": "K-orotate-phosphoribosyltransferase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PYR-R4",
+      "inputs": [
+        "K-omp"
+      ],
+      "outputs": [
+        "K-ump",
+        "K-co2"
+      ],
+      "catalyst": "K-omp-decarboxylase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PURDEG-R1",
+      "inputs": [
+        "K-amp"
+      ],
+      "outputs": [
+        "K-hypoxanthin"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PURDEG-R2",
+      "inputs": [
+        "K-gmp"
+      ],
+      "outputs": [
+        "K-xanthin"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PURDEG-R3",
+      "inputs": [
+        "K-hypoxanthin"
+      ],
+      "outputs": [
+        "K-xanthin"
+      ],
+      "catalyst": "K-xanthine-oxidoreductase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PURDEG-R4",
+      "inputs": [
+        "K-xanthin"
+      ],
+      "outputs": [
+        "K-acid-uric"
+      ],
+      "catalyst": "K-xanthine-oxidoreductase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PYRDEG-R1",
+      "inputs": [
+        "K-uracil"
+      ],
+      "outputs": [
+        "K-beta-alanin"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-PYRDEG-R2",
+      "inputs": [
+        "K-thymin"
+      ],
+      "outputs": [
+        "K-beta-aminoisobutyrat"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-DNA-R1",
+      "inputs": [
+        "G-24"
+      ],
+      "outputs": [
+        "G-24"
+      ],
+      "catalyst": "K-helicase",
+      "kind": "strand_separation",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-DNA-R2",
+      "inputs": [
+        "G-24"
+      ],
+      "outputs": [
+        "K-arn-moi"
+      ],
+      "catalyst": "K-primase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-DNA-R3",
+      "inputs": [
+        "G-24",
+        "K-arn-moi",
+        "K-dntp"
+      ],
+      "outputs": [
+        "G-24"
+      ],
+      "catalyst": "K-dna-polymerase",
+      "kind": "template_directed_synthesis",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-DNA-R4",
+      "inputs": [
+        "G-24"
+      ],
+      "outputs": [
+        "G-24"
+      ],
+      "catalyst": "K-dna-ligase",
+      "kind": "nick_sealing",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-RNA-R1",
+      "inputs": [
+        "G-24",
+        "K-ntp"
+      ],
+      "outputs": [
+        "G-25"
+      ],
+      "catalyst": "K-rna-polymerase",
+      "kind": "template_directed_synthesis",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-RNA-R2",
+      "inputs": [
+        "G-25"
+      ],
+      "outputs": [
+        "K-marn"
+      ],
+      "catalyst": null,
+      "kind": "eukaryotic_mRNA_processing",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TRANSL-R1",
+      "inputs": [
+        "K-acid-amin",
+        "K-tarn",
+        "G-32"
+      ],
+      "outputs": [
+        "K-aminoacyl-tarn",
+        "K-amp",
+        "K-ppi"
+      ],
+      "catalyst": "K-aminoacyl-trna-synthetase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-TRANSL-R2",
+      "inputs": [
+        "K-marn",
+        "K-ribosome",
+        "K-aminoacyl-tarn"
+      ],
+      "outputs": [
+        "K-phuc-hop-khoi-au-dich-ma"
+      ],
+      "catalyst": null,
+      "kind": "initiation",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-TRANSL-R3",
+      "inputs": [
+        "K-aminoacyl-tarn",
+        "K-gtp"
+      ],
+      "outputs": [
+        "K-chuoi-polypeptide",
+        "K-tarn"
+      ],
+      "catalyst": "K-ribosome",
+      "kind": "elongation",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "source_status": "specific mechanism supported by inspected text"
+    },
+    {
+      "id": "P-TRANSL-R4",
+      "inputs": [
+        "K-chuoi-polypeptide"
+      ],
+      "outputs": [
+        "G-26"
+      ],
+      "catalyst": null,
+      "kind": "termination_and_maturation_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-CHOL-R1",
+      "inputs": [
+        "G-8"
+      ],
+      "outputs": [
+        "K-acetoacetyl-coa"
+      ],
+      "catalyst": "K-thiolase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-CHOL-R2",
+      "inputs": [
+        "K-acetoacetyl-coa",
+        "G-8"
+      ],
+      "outputs": [
+        "K-hmg-coa"
+      ],
+      "catalyst": "K-hmg-coa-synthase-1",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-CHOL-R3",
+      "inputs": [
+        "K-hmg-coa",
+        "G-4"
+      ],
+      "outputs": [
+        "K-mevalonat"
+      ],
+      "catalyst": "G-140",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-CHOL-R4",
+      "inputs": [
+        "K-mevalonat"
+      ],
+      "outputs": [
+        "K-squalen"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-CHOL-R5",
+      "inputs": [
+        "K-squalen"
+      ],
+      "outputs": [
+        "G-11"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TG-R1",
+      "inputs": [
+        "K-glycerol-3-p",
+        "K-fatty-acyl-coa"
+      ],
+      "outputs": [
+        "K-phosphatidat"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TG-R2",
+      "inputs": [
+        "K-phosphatidat"
+      ],
+      "outputs": [
+        "K-diacylglycerol"
+      ],
+      "catalyst": "K-phosphatidate-phosphatase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TG-R3",
+      "inputs": [
+        "K-diacylglycerol",
+        "K-fatty-acyl-coa"
+      ],
+      "outputs": [
+        "G-10"
+      ],
+      "catalyst": "K-dgat",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TG-R4",
+      "inputs": [
+        "G-10"
+      ],
+      "outputs": [
+        "K-diacylglycerol",
+        "G-9"
+      ],
+      "catalyst": "K-atgl",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TG-R5",
+      "inputs": [
+        "K-diacylglycerol"
+      ],
+      "outputs": [
+        "K-monoacylglycerol",
+        "G-9"
+      ],
+      "catalyst": "K-hsl",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-TG-R6",
+      "inputs": [
+        "K-monoacylglycerol"
+      ],
+      "outputs": [
+        "G-124",
+        "G-9"
+      ],
+      "catalyst": "K-monoacylglycerol-lipase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-AA-R1",
+      "inputs": [
+        "K-phenylalanin"
+      ],
+      "outputs": [
+        "K-tyrosin"
+      ],
+      "catalyst": "K-phenylalanine-hydroxylase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-AA-R2",
+      "inputs": [
+        "G-17"
+      ],
+      "outputs": [
+        "G-15",
+        "K-nh4-"
+      ],
+      "catalyst": "K-glutamate-dehydrogenase",
+      "kind": "reaction",
+      "direction": "reversible",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-AA-R3",
+      "inputs": [
+        "G-17",
+        "K-nh4-",
+        "G-32"
+      ],
+      "outputs": [
+        "G-123"
+      ],
+      "catalyst": "K-glutamine-synthetase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-AA-R4",
+      "inputs": [
+        "G-123"
+      ],
+      "outputs": [
+        "G-17",
+        "K-nh4-"
+      ],
+      "catalyst": "K-glutaminase",
+      "kind": "reaction",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    },
+    {
+      "id": "P-AA-R5",
+      "inputs": [
+        "K-tryptophan"
+      ],
+      "outputs": [
+        "K-serotonin"
+      ],
+      "catalyst": null,
+      "kind": "multistep_summary",
+      "direction": "forward",
+      "representation": "qualitative; not balanced",
+      "source": null,
+      "source_status": "editorial; independent verification pending"
+    }
+  ],
+  "processes": [
+    {
+      "id": "P-GLY",
+      "name": "Đường phân",
+      "source": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+      "source_question_ids": [
+        "HS-0153",
+        "HS-0165",
+        "HS-0166",
+        "HS-0183",
+        "HS-0191",
+        "HS-0197",
+        "HS-0207",
+        "HS-0562",
+        "HS-0565",
+        "HS-0623",
+        "HS-0566",
+        "HS-0567",
+        "HS-0591",
+        "HS-0571",
+        "HS-0572",
+        "HS-0597",
+        "HS-0584",
+        "HS-0610",
+        "HS-0627",
+        "HS-0611",
+        "HS-0625",
+        "HS-0613"
+      ],
+      "evidence_scope": "unit-level or text-match candidates; not individual semantic validation",
+      "objectives": [
+        [
+          3,
+          3
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "steps": [
+        "P-GLY-R1",
+        "P-GLY-R2",
+        "P-GLY-R3",
+        "P-GLY-R4",
+        "P-GLY-R5",
+        "P-GLY-R6",
+        "P-GLY-R7",
+        "P-GLY-R8",
+        "P-GLY-R9",
+        "P-GLY-R10"
+      ],
+      "members": [
+        "G-0",
+        "G-32",
+        "G-1",
+        "K-adp",
+        "G-114",
+        "K-fructose-6-p",
+        "K-phosphoglucose-isomerase",
+        "K-fructose-1-6-bisp",
+        "G-115",
+        "K-dhap",
+        "K-glyceraldehyde-3-p",
+        "K-aldolase",
+        "K-triose-phosphate-isomerase",
+        "K-nad-",
+        "K-pi",
+        "K-1-3-bisphosphoglycerat",
+        "G-27",
+        "K-h-",
+        "K-gapdh",
+        "K-3-phosphoglycerat",
+        "K-phosphoglycerate-kinase",
+        "K-2-phosphoglycerat",
+        "K-phosphoglycerate-mutase",
+        "K-pep",
+        "K-h2o",
+        "K-enolase",
+        "G-5",
+        "K-pyruvate-kinase"
+      ],
+      "net": "glucose + 2 ADP + 2 Pi + 2 NAD+ → 2 pyruvate + 2 ATP + 2 NADH + 2 H+ + 2 H2O",
+      "multiplicity": "steps 6–10 twice per glucose"
+    },
+    {
+      "id": "P-PDH",
+      "name": "Oxy hóa pyruvat",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "source_question_ids": [
+        "HS-0153",
+        "HS-0165",
+        "HS-0166",
+        "HS-0183",
+        "HS-0191",
+        "HS-0197",
+        "HS-0207"
+      ],
+      "evidence_scope": "unit-level or text-match candidates; not individual semantic validation",
+      "objectives": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "steps": [
+        "P-PDH-R1"
+      ],
+      "members": [
+        "G-5",
+        "K-coa-sh",
+        "K-nad-",
+        "G-8",
+        "K-co2",
+        "G-27",
+        "K-h-",
+        "G-116"
+      ]
+    },
+    {
+      "id": "P-PPP",
+      "name": "HMP / pentose phosphate",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251397/",
+      "source_question_ids": [
+        "HS-0562",
+        "HS-0565",
+        "HS-0623",
+        "HS-0566",
+        "HS-0567",
+        "HS-0591",
+        "HS-0571",
+        "HS-0572",
+        "HS-0597",
+        "HS-0584",
+        "HS-0610",
+        "HS-0627",
+        "HS-0611",
+        "HS-0625",
+        "HS-0613"
+      ],
+      "evidence_scope": "unit-level or text-match candidates; not individual semantic validation",
+      "objectives": [
+        [
+          9,
+          2
+        ]
+      ],
+      "steps": [
+        "P-PPP-R1",
+        "P-PPP-R2",
+        "P-PPP-R3",
+        "P-PPP-R4",
+        "P-PPP-R5",
+        "P-PPP-R6",
+        "P-PPP-R7",
+        "P-PPP-R8"
+      ],
+      "members": [
+        "G-1",
+        "K-nadp-",
+        "K-6-phosphogluconolacton",
+        "G-4",
+        "K-h-",
+        "G-128",
+        "K-h2o",
+        "K-6-phosphogluconat",
+        "K-6-phosphogluconolactonase",
+        "K-ribulose-5-p",
+        "K-co2",
+        "K-6-phosphogluconate-dehydrogenase",
+        "G-3",
+        "K-ribose-5-phosphate-isomerase",
+        "K-xylulose-5-p",
+        "K-ribulose-5-phosphate-epimerase",
+        "K-sedoheptulose-7-p",
+        "K-glyceraldehyde-3-p",
+        "K-transketolase",
+        "K-fructose-6-p",
+        "K-erythrose-4-p",
+        "K-transaldolase"
+      ],
+      "branches": {
+        "oxidative": [
+          1,
+          2,
+          3
+        ],
+        "nonoxidative": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "crosscheck": "https://pmc.ncbi.nlm.nih.gov/articles/4329227/"
+    },
+    {
+      "id": "P-TCA",
+      "name": "Chu trình Krebs",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+      "source_question_ids": [
+        "HS-0167",
+        "HS-0168",
+        "HS-0169",
+        "HS-0170",
+        "HS-0171",
+        "HS-0172",
+        "HS-0173",
+        "HS-0188",
+        "HS-0189",
+        "HS-0190",
+        "HS-0198",
+        "HS-0199",
+        "HS-0203",
+        "HS-0210"
+      ],
+      "evidence_scope": "unit-level or text-match candidates; not individual semantic validation",
+      "objectives": [
+        [
+          3,
+          4
+        ]
+      ],
+      "steps": [
+        "P-TCA-R1",
+        "P-TCA-R2",
+        "P-TCA-R3",
+        "P-TCA-R4",
+        "P-TCA-R5",
+        "P-TCA-R6",
+        "P-TCA-R7",
+        "P-TCA-R8"
+      ],
+      "members": [
+        "G-14",
+        "G-8",
+        "K-citrat",
+        "K-citrate-synthase",
+        "K-isocitrat",
+        "K-aconitase",
+        "G-15",
+        "K-isocitrate-dehydrogenase",
+        "G-16",
+        "K--ketoglutarate-dehydrogenase",
+        "K-succinat",
+        "K-succinyl-coa-synthetase",
+        "K-fumarat",
+        "K-succinate-dehydrogenase",
+        "K-malat",
+        "K-fumarase",
+        "K-malate-dehydrogenase"
+      ],
+      "legacy_ids": {
+        "TCA-M1": "G-14",
+        "TCA-M2": "K-citrat",
+        "TCA-M3": "K-isocitrat",
+        "TCA-M4": "G-15",
+        "TCA-M5": "G-16",
+        "TCA-M6": "K-succinat",
+        "TCA-M7": "K-fumarat",
+        "TCA-M8": "K-malat",
+        "TCA-E1": "K-citrate-synthase",
+        "TCA-E2": "K-aconitase",
+        "TCA-E3": "K-isocitrate-dehydrogenase",
+        "TCA-E4": "K--ketoglutarate-dehydrogenase",
+        "TCA-E5": "K-succinyl-coa-synthetase",
+        "TCA-E6": "K-succinate-dehydrogenase",
+        "TCA-E7": "K-fumarase",
+        "TCA-E8": "K-malate-dehydrogenase"
+      },
+      "representation": "carbon backbone; coproducts captured in net summary; not full equations",
+      "net": "per acetyl-CoA: 3 NADH, 1 enzyme-bound FAD reduction, 1 GTP or ATP, 2 CO2"
+    },
+    {
+      "id": "P-ETC",
+      "name": "Chuỗi hô hấp",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "source_question_ids": [
+        "HS-0154",
+        "HS-0155",
+        "HS-0156",
+        "HS-0157",
+        "HS-0185",
+        "HS-0196",
+        "HS-0204",
+        "HS-0206"
+      ],
+      "evidence_scope": "unit-level or text-match candidates; not individual semantic validation",
+      "objectives": [
+        [
+          3,
+          5
+        ]
+      ],
+      "steps": [
+        "P-ETC-R1",
+        "P-ETC-R2",
+        "P-ETC-R3",
+        "P-ETC-R4",
+        "P-ETC-R5"
+      ],
+      "members": [
+        "G-27",
+        "K-coenzyme-q",
+        "K-nad-",
+        "K-qh2",
+        "K-complex-i",
+        "K-succinat",
+        "K-fumarat",
+        "K-succinate-dehydrogenase",
+        "K-cytochrome-c",
+        "K-complex-iii",
+        "K-o2",
+        "K-h2o",
+        "K-complex-iv",
+        "G-30"
+      ],
+      "graph_id": 29,
+      "notes": "Complex II does not pump protons; cytochrome c redox states compressed; not balanced equations; complex II = succinate dehydrogenase."
+    },
+    {
+      "id": "P-OXPHOS",
+      "name": "Phosphoryl hóa oxy hóa",
+      "source": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "source_question_ids": [
+        "HS-0158",
+        "HS-0159",
+        "HS-0161",
+        "HS-0162",
+        "HS-0163",
+        "HS-0164",
+        "HS-0186",
+        "HS-0192",
+        "HS-0193",
+        "HS-0201",
+        "HS-0208"
+      ],
+      "evidence_scope": "unit-level or text-match candidates; not individual semantic validation",
+      "objectives": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "steps": [
+        "P-OXPHOS-R1"
+      ],
+      "members": [
+        "K-adp",
+        "K-pi",
+        "G-30",
+        "G-32",
+        "G-31"
+      ],
+      "includes": [
+        "P-ETC"
+      ],
+      "notes": "Gradient is driving force, not chemical substrate; H+ flow into matrix."
+    },
+    {
+      "id": "P-GS",
+      "name": "Tổng hợp glycogen",
+      "objectives": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0563",
+        "HS-0573",
+        "HS-0574",
+        "HS-0594",
+        "HS-0595"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK539802/",
+      "source_status": "source inspected; qualitative pathway only",
+      "steps": [
+        "P-GS-R1",
+        "P-GS-R2",
+        "P-GS-R3",
+        "P-GS-R4",
+        "P-GS-R5"
+      ],
+      "members": [
+        "G-0",
+        "G-32",
+        "G-1",
+        "K-adp",
+        "G-114",
+        "K-glucose-1-p",
+        "K-phosphoglucomutase",
+        "K-utp",
+        "K-udp-glucose",
+        "K-ppi",
+        "K-udp-glucose-pyrophosphorylase",
+        "G-2",
+        "K-udp",
+        "G-127",
+        "K-branching-enzyme"
+      ],
+      "notes": "Glycogen chain length changes; same polymer class ID."
+    },
+    {
+      "id": "P-GB",
+      "name": "Thoái hóa glycogen",
+      "objectives": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0563",
+        "HS-0573",
+        "HS-0574",
+        "HS-0594",
+        "HS-0595"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK539802/",
+      "source_status": "source inspected; qualitative pathway only",
+      "steps": [
+        "P-GB-R1",
+        "P-GB-R2",
+        "P-GB-R3",
+        "P-GB-R4"
+      ],
+      "members": [
+        "G-2",
+        "K-pi",
+        "K-glucose-1-p",
+        "K-glycogen-phosphorylase",
+        "K-h2o",
+        "G-0",
+        "K-debranching-enzyme",
+        "G-1",
+        "K-phosphoglucomutase",
+        "G-125"
+      ],
+      "notes": "Last step liver/kidney, not skeletal muscle."
+    },
+    {
+      "id": "P-GNG",
+      "name": "Tân tạo glucose",
+      "objectives": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0613"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": null,
+      "source_status": "editorial from MKLS curriculum; external verification pending",
+      "steps": [
+        "P-GNG-R1",
+        "P-GNG-R2",
+        "P-GNG-R3",
+        "P-GNG-R4",
+        "P-GNG-R5",
+        "P-GNG-R6",
+        "P-GNG-R7"
+      ],
+      "members": [
+        "G-124",
+        "K-dhap",
+        "G-6",
+        "K-nad-",
+        "G-5",
+        "G-27",
+        "G-117",
+        "G-32",
+        "K-hco3-",
+        "G-14",
+        "K-adp",
+        "K-pi",
+        "G-126",
+        "K-gtp",
+        "K-pep",
+        "K-gdp",
+        "K-co2",
+        "G-139",
+        "K-fructose-1-6-bisp",
+        "K-h2o",
+        "K-fructose-6-p",
+        "K-fructose-1-6-bisphosphatase",
+        "G-1",
+        "K-phosphoglucose-isomerase",
+        "G-0",
+        "G-125"
+      ],
+      "notes": "PEP to F1,6BP is a multi-step summary; glycerol entry not expanded."
+    },
+    {
+      "id": "P-CORI",
+      "name": "Chu trình Cori",
+      "objectives": [
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0566",
+        "HS-0567",
+        "HS-0568",
+        "HS-0569",
+        "HS-0588",
+        "HS-0589",
+        "HS-0590",
+        "HS-0591",
+        "HS-0609",
+        "HS-0610",
+        "HS-0627",
+        "HS-0611",
+        "HS-0612",
+        "HS-0625",
+        "HS-0613"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": null,
+      "source_status": "editorial from MKLS curriculum; external verification pending",
+      "steps": [
+        "P-CORI-R1",
+        "P-CORI-R2",
+        "P-CORI-R3",
+        "P-CORI-R4"
+      ],
+      "members": [
+        "G-0",
+        "G-6"
+      ],
+      "notes": "Tissue-specific flux; not four chemical reactions."
+    },
+    {
+      "id": "P-BOX",
+      "name": "Beta oxy hóa",
+      "objectives": [
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0637",
+        "HS-0638",
+        "HS-0639",
+        "HS-0640",
+        "HS-0641",
+        "HS-0642",
+        "HS-0643",
+        "HS-0644",
+        "HS-0687"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK556002/",
+      "source_status": "source inspected; qualitative pathway only",
+      "steps": [
+        "P-BOX-R1",
+        "P-BOX-R2",
+        "P-BOX-R3",
+        "P-BOX-R4",
+        "P-BOX-R5",
+        "P-BOX-R6",
+        "P-BOX-R7",
+        "P-BOX-R8"
+      ],
+      "members": [
+        "G-119",
+        "G-9",
+        "K-coa-sh",
+        "G-32",
+        "K-fatty-acyl-coa",
+        "K-amp",
+        "K-ppi",
+        "K-acyl-coa-synthetase",
+        "K-carnitine",
+        "K-acylcarnitine",
+        "G-118",
+        "K-carnitine-acylcarnitine-translocase",
+        "K-cpt2",
+        "K-trans-2-enoyl-coa",
+        "K-acyl-coa-dehydrogenase",
+        "K-h2o",
+        "K-l-3-hydroxyacyl-coa",
+        "K-enoyl-coa-hydratase",
+        "K-nad-",
+        "K-3-ketoacyl-coa",
+        "G-27",
+        "K-3-hydroxyacyl-coa-dehydrogenase",
+        "G-8",
+        "K-beta-ketothiolase"
+      ],
+      "notes": "Saturated even-chain mitochondrial model; shortened acyl-CoA class reused; FAD electrons via ETF, not free FADH2."
+    },
+    {
+      "id": "P-FAS",
+      "name": "Tổng hợp acid béo",
+      "objectives": [
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0652",
+        "HS-0653",
+        "HS-0654",
+        "HS-0655",
+        "HS-0686",
+        "HS-0656"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": null,
+      "source_status": "editorial from MKLS curriculum; external verification pending",
+      "steps": [
+        "P-FAS-R1",
+        "P-FAS-R2",
+        "P-FAS-R3"
+      ],
+      "members": [
+        "K-citrat",
+        "K-coa-sh",
+        "G-32",
+        "G-8",
+        "G-14",
+        "K-adp",
+        "K-pi",
+        "K-atp-citrate-lyase",
+        "K-hco3-",
+        "G-119",
+        "K-acetyl-coa-carboxylase",
+        "G-4",
+        "K-palmitat",
+        "K-nadp-",
+        "K-co2",
+        "K-fatty-acid-synthase"
+      ],
+      "notes": "FAS summary, not cycle-level stoichiometry; palmitate requires 7 malonyl units and 14 NADPH."
+    },
+    {
+      "id": "P-KET",
+      "name": "Tổng hợp và sử dụng thể ceton",
+      "objectives": [
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0645",
+        "HS-0646",
+        "HS-0647",
+        "HS-0684"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": null,
+      "source_status": "editorial from MKLS curriculum; external verification pending",
+      "steps": [
+        "P-KET-R1",
+        "P-KET-R2",
+        "P-KET-R3",
+        "P-KET-R4",
+        "P-KET-R5",
+        "P-KET-R6",
+        "P-KET-R7"
+      ],
+      "members": [
+        "G-12",
+        "G-8",
+        "K-acetoacetyl-coa",
+        "K-thiolase",
+        "K-h2o",
+        "K-hmg-coa",
+        "K-coa-sh",
+        "K-hmg-coa-synthase-2",
+        "K-acetoacetat",
+        "K-hmg-coa-lyase",
+        "G-27",
+        "K-beta-hydroxybutyrat",
+        "K-nad-",
+        "K-beta-hydroxybutyrate-dehydrogenase",
+        "K-aceton",
+        "K-co2",
+        "G-16",
+        "K-succinat",
+        "K-scot"
+      ],
+      "notes": "Ketogenesis liver; ketolysis extrahepatic; SCOT absent in hepatocytes."
+    },
+    {
+      "id": "P-TRANS",
+      "name": "Chuyển amin",
+      "objectives": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0705",
+        "HS-0706",
+        "HS-0707",
+        "HS-0708",
+        "HS-0728"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK513323/",
+      "source_status": "AST source inspected; ALT editorial pending",
+      "steps": [
+        "P-TRANS-R1",
+        "P-TRANS-R2"
+      ],
+      "members": [
+        "K-plp",
+        "G-7",
+        "G-15",
+        "G-5",
+        "G-17",
+        "K-alt",
+        "G-18",
+        "G-14",
+        "K-ast"
+      ],
+      "notes": "PLP-dependent; no free ammonia released."
+    },
+    {
+      "id": "P-UREA",
+      "name": "Chu trình urê",
+      "objectives": [
+        [
+          11,
+          2
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0709",
+        "HS-0710",
+        "HS-0711",
+        "HS-0712",
+        "HS-0713",
+        "HS-0730",
+        "HS-0731"
+      ],
+      "evidence_scope": "group-level candidates",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK513323/",
+      "source_status": "source inspected; qualitative pathway only",
+      "steps": [
+        "P-UREA-R1",
+        "P-UREA-R2",
+        "P-UREA-R3",
+        "P-UREA-R4",
+        "P-UREA-R5"
+      ],
+      "members": [
+        "K-n-acetylglutamat",
+        "K-nh4-",
+        "K-hco3-",
+        "G-32",
+        "G-141",
+        "K-adp",
+        "K-pi",
+        "K-cps1",
+        "K-ornithin",
+        "K-citrullin",
+        "K-otc",
+        "G-18",
+        "K-argininosuccinat",
+        "K-amp",
+        "K-ppi",
+        "K-argininosuccinate-synthetase",
+        "K-arginin",
+        "K-fumarat",
+        "K-argininosuccinate-lyase",
+        "K-h2o",
+        "G-19",
+        "K-arginase"
+      ],
+      "notes": "First two steps mitochondrial; remaining cytosolic; 3 ATP, 4 high-energy phosphate bonds; N-acetylglutamate activates CPS1."
+    },
+    {
+      "id": "P-HEME",
+      "name": "Tổng hợp hem",
+      "objectives": [
+        [
+          13,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0852",
+        "HS-0853",
+        "HS-0854",
+        "HS-0855",
+        "HS-0856",
+        "HS-0878",
+        "HS-0880",
+        "HS-0883",
+        "HS-0904"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-HEME-R1",
+        "P-HEME-R2",
+        "P-HEME-R3",
+        "P-HEME-R4",
+        "P-HEME-R5",
+        "P-HEME-R6",
+        "P-HEME-R7",
+        "P-HEME-R8"
+      ],
+      "members": [
+        "K-plp",
+        "K-glycin",
+        "G-16",
+        "G-121",
+        "K-ala-synthase",
+        "K-porphobilinogen",
+        "K-ala-dehydratase",
+        "K-hydroxymethylbilane",
+        "K-hydroxymethylbilane-synthase",
+        "K-uroporphyrinogen-iii",
+        "K-uroporphyrinogen-iii-synthase",
+        "K-coproporphyrinogen-iii",
+        "K-uroporphyrinogen-decarboxylase",
+        "K-protoporphyrinogen-ix",
+        "K-coproporphyrinogen-oxidase",
+        "K-protoporphyrin-ix",
+        "K-protoporphyrinogen-oxidase",
+        "K-fe2-",
+        "G-20",
+        "K-ferrochelatase"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "notes": "Step 5 omitted in inspected source narrative; explicitly pending."
+    },
+    {
+      "id": "P-HEMDEG",
+      "name": "Thoái hóa hemoglobin và hem",
+      "objectives": [
+        [
+          13,
+          2
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0843",
+        "HS-0844",
+        "HS-0845",
+        "HS-0877"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-HEMDEG-R1",
+        "P-HEMDEG-R2",
+        "P-HEMDEG-R3"
+      ],
+      "members": [
+        "G-21",
+        "G-20",
+        "K-globin",
+        "G-122",
+        "K-co",
+        "K-fe2-",
+        "G-143",
+        "G-4",
+        "G-22",
+        "K-nadp-",
+        "K-biliverdin-reductase"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "notes": ""
+    },
+    {
+      "id": "P-BIL",
+      "name": "Vận chuyển và liên hợp bilirubin",
+      "objectives": [
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0846",
+        "HS-0847",
+        "HS-0848",
+        "HS-0849",
+        "HS-0881",
+        "HS-0905"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-BIL-R1",
+        "P-BIL-R2",
+        "P-BIL-R3"
+      ],
+      "members": [
+        "G-22",
+        "K-albumin",
+        "K-udp-glucuronat",
+        "G-130",
+        "G-129",
+        "K-mrp2"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "notes": ""
+    },
+    {
+      "id": "P-ENTERO",
+      "name": "Chu trình ruột-gan bilirubin",
+      "objectives": [
+        [
+          13,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0850",
+        "HS-0851"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-ENTERO-R1",
+        "P-ENTERO-R2",
+        "P-ENTERO-R3",
+        "P-ENTERO-R4"
+      ],
+      "members": [
+        "G-130",
+        "K-urobilinogen",
+        "K-stercobilin",
+        "K-urobilin"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "notes": "Only first step confirmed in visible source excerpt; other steps pending separate inspection."
+    },
+    {
+      "id": "P-PUR",
+      "name": "Tổng hợp purin",
+      "objectives": [
+        [
+          12,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0784",
+        "HS-0785",
+        "HS-0786",
+        "HS-0825"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-PUR-R1",
+        "P-PUR-R2",
+        "P-PUR-R3",
+        "P-PUR-R4"
+      ],
+      "members": [
+        "G-3",
+        "G-32",
+        "G-120",
+        "K-amp",
+        "K-prpp-synthetase",
+        "G-123",
+        "K-glycin",
+        "G-18",
+        "G-142",
+        "K-gmp"
+      ],
+      "source": null,
+      "notes": "Ring synthesis summarized; not all intermediates/energy substrates."
+    },
+    {
+      "id": "P-PYR",
+      "name": "Tổng hợp pyrimidin",
+      "objectives": [
+        [
+          12,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0785",
+        "HS-0786",
+        "HS-0825"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-PYR-R1",
+        "P-PYR-R2",
+        "P-PYR-R3",
+        "P-PYR-R4"
+      ],
+      "members": [
+        "G-123",
+        "K-hco3-",
+        "G-32",
+        "K-carbamoyl-phosphat",
+        "K-cpsii",
+        "G-18",
+        "K-orotat",
+        "G-120",
+        "K-omp",
+        "K-ppi",
+        "K-orotate-phosphoribosyltransferase",
+        "K-ump",
+        "K-co2",
+        "K-omp-decarboxylase"
+      ],
+      "source": null,
+      "notes": "Cytosolic CPSII distinct from CPS1; compartment annotation pending."
+    },
+    {
+      "id": "P-PURDEG",
+      "name": "Thoái hóa purin",
+      "objectives": [
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0775",
+        "HS-0776",
+        "HS-0777",
+        "HS-0778",
+        "HS-0779",
+        "HS-0824",
+        "HS-0828"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-PURDEG-R1",
+        "P-PURDEG-R2",
+        "P-PURDEG-R3",
+        "P-PURDEG-R4"
+      ],
+      "members": [
+        "K-amp",
+        "K-hypoxanthin",
+        "K-gmp",
+        "K-xanthin",
+        "K-xanthine-oxidoreductase",
+        "K-acid-uric"
+      ],
+      "source": null,
+      "notes": ""
+    },
+    {
+      "id": "P-PYRDEG",
+      "name": "Thoái hóa pyrimidin",
+      "objectives": [
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0781",
+        "HS-0782",
+        "HS-0826"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-PYRDEG-R1",
+        "P-PYRDEG-R2"
+      ],
+      "members": [
+        "K-uracil",
+        "K-beta-alanin",
+        "K-thymin",
+        "K-beta-aminoisobutyrat"
+      ],
+      "source": null,
+      "notes": ""
+    },
+    {
+      "id": "P-DNA",
+      "name": "Nhân đôi ADN",
+      "objectives": [
+        [
+          12,
+          2
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0791",
+        "HS-0792",
+        "HS-0793",
+        "HS-0794",
+        "HS-0795",
+        "HS-0823",
+        "HS-0830"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-DNA-R1",
+        "P-DNA-R2",
+        "P-DNA-R3",
+        "P-DNA-R4"
+      ],
+      "members": [
+        "G-24",
+        "K-helicase",
+        "K-arn-moi",
+        "K-primase",
+        "K-dntp",
+        "K-dna-polymerase",
+        "K-dna-ligase"
+      ],
+      "source": null,
+      "notes": "Template is not consumed."
+    },
+    {
+      "id": "P-RNA",
+      "name": "Phiên mã",
+      "objectives": [
+        [
+          12,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0800",
+        "HS-0801",
+        "HS-0829"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-RNA-R1",
+        "P-RNA-R2"
+      ],
+      "members": [
+        "G-24",
+        "K-ntp",
+        "G-25",
+        "K-rna-polymerase",
+        "K-marn"
+      ],
+      "source": null,
+      "notes": "Processing applies to pre-mRNA, not all RNA."
+    },
+    {
+      "id": "P-TRANSL",
+      "name": "Sinh tổng hợp protein",
+      "objectives": [
+        [
+          11,
+          5
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0720",
+        "HS-0721",
+        "HS-0722",
+        "HS-0723",
+        "HS-0737",
+        "HS-0738",
+        "HS-0739",
+        "HS-0740",
+        "HS-0741"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-TRANSL-R1",
+        "P-TRANSL-R2",
+        "P-TRANSL-R3",
+        "P-TRANSL-R4"
+      ],
+      "members": [
+        "K-acid-amin",
+        "K-tarn",
+        "G-32",
+        "K-aminoacyl-tarn",
+        "K-amp",
+        "K-ppi",
+        "K-aminoacyl-trna-synthetase",
+        "K-marn",
+        "K-ribosome",
+        "K-phuc-hop-khoi-au-dich-ma",
+        "K-gtp",
+        "K-chuoi-polypeptide",
+        "G-26"
+      ],
+      "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "notes": "General translation stages supported; human-specific factors and maturation not verified."
+    },
+    {
+      "id": "P-CHOL",
+      "name": "Tổng hợp cholesterol",
+      "objectives": [
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0657",
+        "HS-0658",
+        "HS-0659",
+        "HS-0660",
+        "HS-0689"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-CHOL-R1",
+        "P-CHOL-R2",
+        "P-CHOL-R3",
+        "P-CHOL-R4",
+        "P-CHOL-R5"
+      ],
+      "members": [
+        "G-8",
+        "K-acetoacetyl-coa",
+        "K-thiolase",
+        "K-hmg-coa",
+        "K-hmg-coa-synthase-1",
+        "G-4",
+        "K-mevalonat",
+        "G-140",
+        "K-squalen",
+        "G-11"
+      ],
+      "source": null,
+      "notes": "Cytosolic/ER pool distinct from mitochondrial ketogenesis."
+    },
+    {
+      "id": "P-TG",
+      "name": "Tổng hợp và thoái hóa triglycerid",
+      "objectives": [
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0656",
+        "HS-0661",
+        "HS-0662"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-TG-R1",
+        "P-TG-R2",
+        "P-TG-R3",
+        "P-TG-R4",
+        "P-TG-R5",
+        "P-TG-R6"
+      ],
+      "members": [
+        "K-glycerol-3-p",
+        "K-fatty-acyl-coa",
+        "K-phosphatidat",
+        "K-diacylglycerol",
+        "K-phosphatidate-phosphatase",
+        "G-10",
+        "K-dgat",
+        "G-9",
+        "K-atgl",
+        "K-monoacylglycerol",
+        "K-hsl",
+        "G-124",
+        "K-monoacylglycerol-lipase"
+      ],
+      "source": null,
+      "notes": ""
+    },
+    {
+      "id": "P-AA",
+      "name": "Chuyển hóa chuyên biệt acid amin",
+      "objectives": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "source_question_ids": [
+        "HS-0717",
+        "HS-0718",
+        "HS-0719",
+        "HS-0734",
+        "HS-0735",
+        "HS-0736",
+        "HS-0732"
+      ],
+      "evidence_scope": "group-level candidates",
+      "steps": [
+        "P-AA-R1",
+        "P-AA-R2",
+        "P-AA-R3",
+        "P-AA-R4",
+        "P-AA-R5"
+      ],
+      "members": [
+        "K-phenylalanin",
+        "K-tyrosin",
+        "K-phenylalanine-hydroxylase",
+        "G-17",
+        "G-15",
+        "K-nh4-",
+        "K-glutamate-dehydrogenase",
+        "G-32",
+        "G-123",
+        "K-glutamine-synthetase",
+        "K-glutaminase",
+        "K-tryptophan",
+        "K-serotonin"
+      ],
+      "source": null,
+      "notes": "Representative routes only; not all 20 amino acids."
+    }
+  ],
+  "validation": {
+    "uniqueEntities": true,
+    "uniqueSteps": true,
+    "refs": true,
+    "members": true,
+    "objectives": true,
+    "questions": true,
+    "graphUnchanged": true
+  }
+}
