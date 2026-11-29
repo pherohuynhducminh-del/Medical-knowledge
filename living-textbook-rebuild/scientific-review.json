@@ -1,0 +1,267 @@
+{
+  "audit": [
+    {
+      "id": "P-GLY-R1",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R2",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R3",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R4",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R5",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R6",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R7",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R8",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R9",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GLY-R10",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-PDH-R1",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-PPP-R1",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R2",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R3",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R4",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R5",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R6",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R7",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-PPP-R8",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-TCA-R1",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R2",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R3",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R4",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R5",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R6",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R7",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-TCA-R8",
+      "balance": "pass",
+      "scope": "pathway substrate/product sequence reviewed against OpenStax; exact species not certified"
+    },
+    {
+      "id": "P-GS-R1",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GS-R2",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GS-R3",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GS-R4",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GS-R5",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GB-R1",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GB-R2",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GB-R3",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GB-R4",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R1",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R2",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R3",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R4",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R5",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R6",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-GNG-R7",
+      "balance": "pass",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-CORI-R1",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-CORI-R2",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-CORI-R3",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    },
+    {
+      "id": "P-CORI-R4",
+      "balance": "not tested",
+      "scope": "pending independent review"
+    }
+  ],
+  "regulation": [
+    [
+      "P-GLY-R1",
+      "Glucose-6-P ức chế hexokinase (không áp dụng chung cho glucokinase)."
+    ],
+    [
+      "P-GLY-R3",
+      "ATP và citrat cao ức chế PFK-1."
+    ],
+    [
+      "P-GLY-R10",
+      "Fructose-1,6-bisphosphat hoạt hóa; ATP và alanin ức chế pyruvat kinase."
+    ],
+    [
+      "P-PDH-R1",
+      "NADH và acetyl-CoA cao làm giảm hoạt tính PDH; phosphoryl hóa PDH làm bất hoạt enzyme."
+    ],
+    [
+      "P-TCA-R3",
+      "ATP, NADH ức chế; ADP hoạt hóa isocitrat dehydrogenase."
+    ],
+    [
+      "P-TCA-R4",
+      "ATP, NADH và succinyl-CoA ức chế alpha-ketoglutarat dehydrogenase."
+    ]
+  ],
+  "source": "https://openstax.org/books/biology-2e/pages/7-7-regulation-of-cellular-respiration",
+  "limitations": "Not exact stoichiometry verification or atom mapping; original data unchanged"
+}
