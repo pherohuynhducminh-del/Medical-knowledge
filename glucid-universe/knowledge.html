@@ -2683,7 +2683,7 @@ function createBankStudy() {
     const result = {};
     const stored = JSON.parse(localStorage.getItem(storageKey) || '{}');
     for (const { id } of bank) {
-      if (['clear', 'review'].includes(stored?.[id])) result[id] = stored[id];
+      if (['clear', 'wrong', 'guess', 'review'].includes(stored?.[id])) result[id] = stored[id];
     }
     return result;
   }
@@ -2703,8 +2703,11 @@ function createBankStudy() {
   const selector = add(add(controls, 'label', 'Phạm vi '), 'select', '');
   option(selector, '', 'Cả 14 bài');
   for (const l of D.objectives) option(selector, String(l.lesson), 'B' + l.lesson + ' · ' + l.title);
-  const practice = add(controls, 'button', 'Làm câu chưa làm');
-  const review = add(controls, 'button', 'Ôn câu sai hoặc đoán');
+  const practice = add(controls, 'button', 'Học câu mới');
+  const review = add(controls, 'button', 'Luyện câu sai');
+  const uncertain = add(controls, 'button', 'Ôn câu chưa chắc');
+  const reviewNote = add(pane, 'p', '');
+  reviewNote.className = 'muted';
   const routePanel = add(pane, 'div', '');
   routePanel.className = 'bank-route-panel';
   const breakdown = add(pane, 'details', '');
@@ -2712,9 +2715,9 @@ function createBankStudy() {
   const tableWrap = add(breakdown, 'div', '');
   tableWrap.className = 'bank-table-wrap';
   const table = add(tableWrap, 'table', '');
-  add(table, 'caption', 'Số đã làm / tổng số câu. Mỗi câu thuộc một cách học.');
+  add(table, 'caption', 'Số đã làm / tổng số câu. % hoàn thành tính theo số câu đã trả lời.');
   const columnHead = add(add(table, 'thead', ''), 'tr', '');
-  for (const text of ['Bài', 'Sơ đồ', 'So sánh', 'Tự nhớ', 'Tổng']) {
+  for (const text of ['Bài', 'Sơ đồ', 'So sánh', 'Tự nhớ', 'Tổng', '% đã làm']) {
     add(columnHead, 'th', text).scope = 'col';
   }
   const lessonRows = add(table, 'tbody', '');
@@ -2723,16 +2726,34 @@ function createBankStudy() {
   card.tabIndex = -1;
   let queue = [];
   let index = 0;
+  let activeMode = 'new';
+  const modeName = { new: 'Học câu mới', wrong: 'Luyện câu sai', uncertain: 'Ôn câu chưa chắc' };
+  const percentage = (count, total) => new Intl.NumberFormat('vi-VN', {
+    style: 'percent', maximumFractionDigits: 1
+  }).format(total ? count / total : 0);
 
   function updateProgress() {
-    const done = Object.keys(progress).length;
-    const flagged = Object.values(progress).filter(value => value === 'review').length;
-    status.textContent = done + '/' + bank.length + ' đã làm · ' + (bank.length - done) +
-      ' chưa làm · ' + flagged + ' cần ôn' + (canSave ? '' : ' · Tiến độ chỉ lưu trong lần mở này');
-    meter.value = done;
-    routePanel.replaceChildren();
     const lesson = Number(selector.value);
     const scoped = bank.filter(row => !lesson || questionLesson.get(row.id) === lesson);
+    const done = scoped.filter(row => progress[row.id]).length;
+    const correct = scoped.filter(row => progress[row.id] === 'clear').length;
+    const wrong = scoped.filter(row => progress[row.id] === 'wrong').length;
+    const guess = scoped.filter(row => progress[row.id] === 'guess').length;
+    const legacy = scoped.filter(row => progress[row.id] === 'review').length;
+    status.textContent = percentage(done, scoped.length) + ' đã làm (' + done + '/' + scoped.length +
+      ') · ' + percentage(correct, scoped.length) + ' đúng không đoán (' + correct + '/' + scoped.length + ')' +
+      (canSave ? '' : ' · Tiến độ chỉ lưu trong lần mở này');
+    meter.max = scoped.length;
+    meter.value = done;
+    practice.textContent = 'Học câu mới (' + (scoped.length - done) + ')';
+    review.textContent = 'Luyện câu sai (' + wrong + ')';
+    uncertain.textContent = 'Ôn câu chưa chắc (' + (guess + legacy) + ')';
+    practice.disabled = done === scoped.length;
+    review.disabled = !wrong;
+    uncertain.disabled = !(guess + legacy);
+    reviewNote.textContent = legacy ? legacy + ' câu ôn từ bản cũ chưa tách sai và đoán, hiện nằm trong Ôn câu chưa chắc.' : '';
+    reviewNote.hidden = !legacy;
+    routePanel.replaceChildren();
     for (const route of routes) {
       const rows = scoped.filter(row => routeFor(row) === route);
       const pending = rows.filter(row => !progress[row.id]).length;
@@ -2752,6 +2773,7 @@ function createBankStudy() {
       for (const subset of [...routes.map(route => rows.filter(row => routeFor(row) === route)), rows]) {
         add(tr, 'td', subset.filter(row => progress[row.id]).length + '/' + subset.length);
       }
+      add(tr, 'td', percentage(rows.filter(row => progress[row.id]).length, rows.length));
     }
   }
 
@@ -2775,6 +2797,7 @@ function createBankStudy() {
       return;
     }
 
+    add(card, 'p', modeName[activeMode]).className = 'muted';
     add(card, 'p', 'B' + questionLesson.get(row.id) + ' · ' + row.id + ' · ' + (index + 1) + '/' + queue.length);
     add(card, 'h3', row.stem);
     const route = routeFor(row);
@@ -2808,7 +2831,7 @@ function createBankStudy() {
     buttons.forEach((button, n) => {
       button.onclick = () => {
         const correct = Boolean(row.options[n].sourceCorrect);
-        saveAnswer(row.id, correct && !guess.checked ? 'clear' : 'review');
+        saveAnswer(row.id, correct ? (guess.checked ? 'guess' : 'clear') : 'wrong');
         buttons.forEach((candidate, k) => {
           candidate.disabled = true;
           if (row.options[k].sourceCorrect) candidate.classList.add('bank-correct');
@@ -2832,22 +2855,26 @@ function createBankStudy() {
   }
 
   function start(mode, priority, allLessons = false, routeId = '') {
+    if (allLessons) selector.value = '';
+    activeMode = mode;
     if (canSave) {
       try {
         progress = { ...progress, ...readProgress() };
-        updateProgress();
       } catch {
         canSave = false;
       }
     }
-    if (allLessons) selector.value = '';
+    updateProgress();
     const lesson = Number(selector.value);
     const used = new Set();
     queue = [];
     for (const row of [...priority, ...bank]) {
       if (used.has(row.id) || (lesson && questionLesson.get(row.id) !== lesson) ||
           (routeId && routeFor(row).id !== routeId)) continue;
-      if (mode === 'review' ? progress[row.id] !== 'review' : Boolean(progress[row.id])) continue;
+      const state = progress[row.id];
+      if (mode === 'new' && state) continue;
+      if (mode === 'wrong' && state !== 'wrong') continue;
+      if (mode === 'uncertain' && !['guess', 'review'].includes(state)) continue;
       used.add(row.id);
       queue.push(row);
     }
@@ -2856,9 +2883,15 @@ function createBankStudy() {
     $('hoc-het-ngan-hang').scrollIntoView({block: 'start'});
   }
 
-  selector.onchange = updateProgress;
+  selector.onchange = () => {
+    queue = [];
+    index = 0;
+    card.replaceChildren();
+    updateProgress();
+  };
   practice.onclick = () => start('new', diagramPriority);
-  review.onclick = () => start('review', []);
+  review.onclick = () => start('wrong', []);
+  uncertain.onclick = () => start('uncertain', []);
   updateProgress();
   return {
     lessonRoutes(lesson) {
@@ -2870,6 +2903,10 @@ function createBankStudy() {
     fromLesson(lesson, route) {
       selector.value = String(lesson);
       start('new', diagramPriority, false, route);
+    },
+    reviewLesson(lesson) {
+      selector.value = String(lesson);
+      start('wrong', []);
     },
     fromProcess(groups) {
       start('new', [...bank.filter(row => groups.some(group => rowMatchesGroup(row, group))), ...diagramPriority], true);
@@ -4242,6 +4279,8 @@ function createLessonStudy() {
       const button = add(practice, 'button', route.title + ' · ' + route.total + ' câu');
       button.onclick = () => bankStudy.fromLesson(lesson.lesson, route.id);
     }
+    const mistakes = add(practice, 'button', 'Luyện câu sai trong bài');
+    mistakes.onclick = () => bankStudy.reviewLesson(lesson.lesson);
   }
 
   const requested = Number(params.get('lesson'));
