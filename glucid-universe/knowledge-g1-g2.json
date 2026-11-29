@@ -4,7 +4,8 @@
     "living-textbook-rebuild/bank.js",
     "learning-objectives.json",
     "living-textbook-rebuild/glucid.html",
-    "PDF trích lục mục tiêu và lượng giá, trang 7–8; B9 kế thừa module"
+    "PDF trích lục mục tiêu và lượng giá, trang 7–8; B9 kế thừa module",
+    "living-textbook-rebuild/index.html DATA canonical entity registry"
   ],
   "objectives": [
     {
@@ -10059,7 +10060,8 @@
     {
       "id": "GU-C001",
       "label": "monosacarid",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-monosacarid"
     },
     {
       "id": "GU-C002",
@@ -10069,12 +10071,14 @@
     {
       "id": "GU-C003",
       "label": "polysacarid",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-polysacarid"
     },
     {
       "id": "GU-C004",
       "label": "aldose",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-aldose"
     },
     {
       "id": "GU-C005",
@@ -10084,7 +10088,8 @@
     {
       "id": "GU-C006",
       "label": "pentose",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-pentose"
     },
     {
       "id": "GU-C007",
@@ -10094,17 +10099,20 @@
     {
       "id": "GU-C008",
       "label": "glucose",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-0"
     },
     {
       "id": "GU-C009",
       "label": "galactose",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-galactose"
     },
     {
       "id": "GU-C010",
       "label": "fructose",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-fructose"
     },
     {
       "id": "GU-C011",
@@ -10129,7 +10137,8 @@
     {
       "id": "GU-C015",
       "label": "anomer",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-anomer"
     },
     {
       "id": "GU-C016",
@@ -10214,7 +10223,8 @@
     {
       "id": "GU-C032",
       "label": "G6P",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-1"
     },
     {
       "id": "GU-C033",
@@ -10259,7 +10269,8 @@
     {
       "id": "GU-C041",
       "label": "liên kết glycosid",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-134"
     },
     {
       "id": "GU-C042",
@@ -10274,7 +10285,8 @@
     {
       "id": "GU-C044",
       "label": "glycogen",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-2"
     },
     {
       "id": "GU-C045",
@@ -10414,32 +10426,38 @@
     {
       "id": "GU-C072",
       "label": "DHAP",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-dhap"
     },
     {
       "id": "GU-C073",
       "label": "ATP",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-32"
     },
     {
       "id": "GU-C074",
       "label": "NADH",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-27"
     },
     {
       "id": "GU-C075",
       "label": "pyruvat",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-5"
     },
     {
       "id": "GU-C076",
       "label": "hexokinase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-114"
     },
     {
       "id": "GU-C077",
       "label": "PFK-1",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-115"
     },
     {
       "id": "GU-C078",
@@ -10449,22 +10467,26 @@
     {
       "id": "GU-C079",
       "label": "enolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-enolase"
     },
     {
       "id": "GU-C080",
       "label": "acetyl-CoA",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-8"
     },
     {
       "id": "GU-C081",
       "label": "PDH",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-116"
     },
     {
       "id": "GU-C082",
       "label": "TPP",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-133"
     },
     {
       "id": "GU-C083",
@@ -10474,12 +10496,14 @@
     {
       "id": "GU-C084",
       "label": "FAD",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-fad"
     },
     {
       "id": "GU-C085",
       "label": "NAD+",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-nad-"
     },
     {
       "id": "GU-C086",
@@ -10489,22 +10513,26 @@
     {
       "id": "GU-C087",
       "label": "Krebs",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-13"
     },
     {
       "id": "GU-C088",
       "label": "lactat",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-6"
     },
     {
       "id": "GU-C089",
       "label": "LDH",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-117"
     },
     {
       "id": "GU-C090",
       "label": "G6PD",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-128"
     },
     {
       "id": "GU-C091",
@@ -10514,37 +10542,44 @@
     {
       "id": "GU-C092",
       "label": "NADPH",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-4"
     },
     {
       "id": "GU-C093",
       "label": "ribose-5-P",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-3"
     },
     {
       "id": "GU-C094",
       "label": "transketolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-transketolase"
     },
     {
       "id": "GU-C095",
       "label": "transaldolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-transaldolase"
     },
     {
       "id": "GU-C096",
       "label": "glutathion",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-glutathion"
     },
     {
       "id": "GU-C097",
       "label": "UDP-glucose",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-udp-glucose"
     },
     {
       "id": "GU-C098",
       "label": "glycogen synthase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-127"
     },
     {
       "id": "GU-C099",
@@ -10564,7 +10599,8 @@
     {
       "id": "GU-C102",
       "label": "glycerol",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-124"
     },
     {
       "id": "GU-C103",
@@ -10579,7 +10615,8 @@
     {
       "id": "GU-C105",
       "label": "PEP",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-pep"
     },
     {
       "id": "GU-C106",
@@ -10589,7 +10626,8 @@
     {
       "id": "GU-C107",
       "label": "PEPCK",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-139"
     },
     {
       "id": "GU-C108",
@@ -10634,12 +10672,14 @@
     {
       "id": "GU-C116",
       "label": "UDP-glucuronat",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-udp-glucuronat"
     },
     {
       "id": "GU-C117",
       "label": "bilirubin",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-22"
     },
     {
       "id": "GU-C118",
@@ -10684,17 +10724,20 @@
     {
       "id": "GU-C126",
       "label": "thể ceton",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-12"
     },
     {
       "id": "GU-C127",
       "label": "insulin",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-33"
     },
     {
       "id": "GU-C128",
       "label": "glucagon",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-34"
     },
     {
       "id": "GU-C129",
@@ -10734,17 +10777,20 @@
     {
       "id": "GU-C136",
       "label": "2,3-BPG",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-2-3-bpg"
     },
     {
       "id": "GU-C137",
       "label": "hemoglobin",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-21"
     },
     {
       "id": "GU-C138",
       "label": "oxy",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-oxy"
     },
     {
       "id": "GU-C139",
@@ -10769,17 +10815,20 @@
     {
       "id": "GU-C143",
       "label": "citrat",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-citrat"
     },
     {
       "id": "GU-C144",
       "label": "QH2",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-qh2"
     },
     {
       "id": "GU-C145",
       "label": "GTP",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-gtp"
     },
     {
       "id": "GU-C146",
@@ -10794,7 +10843,8 @@
     {
       "id": "GU-C148",
       "label": "đường huyết",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K--uong-huyet"
     },
     {
       "id": "GU-C149",
@@ -10814,7 +10864,8 @@
     {
       "id": "GU-C152",
       "label": "Enolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-enolase"
     },
     {
       "id": "GU-C153",
@@ -10854,7 +10905,8 @@
     {
       "id": "GU-C160",
       "label": "NADP+",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-nadp-"
     },
     {
       "id": "GU-C161",
@@ -10874,12 +10926,14 @@
     {
       "id": "GU-C164",
       "label": "Glycogen synthase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-127"
     },
     {
       "id": "GU-C165",
       "label": "branching enzyme",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-branching-enzyme"
     },
     {
       "id": "GU-C166",
@@ -10889,7 +10943,8 @@
     {
       "id": "GU-C167",
       "label": "glycogen phosphorylase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-glycogen-phosphorylase"
     },
     {
       "id": "GU-C168",
@@ -10904,7 +10959,8 @@
     {
       "id": "GU-C170",
       "label": "acid amin",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-acid-amin"
     },
     {
       "id": "GU-C171",
@@ -10959,12 +11015,14 @@
     {
       "id": "GU-C181",
       "label": "Hexokinase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-114"
     },
     {
       "id": "GU-C182",
       "label": "Aldolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-aldolase"
     },
     {
       "id": "GU-C183",
@@ -10974,22 +11032,26 @@
     {
       "id": "GU-C184",
       "label": "Transketolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-transketolase"
     },
     {
       "id": "GU-C185",
       "label": "Transaldolase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-transaldolase"
     },
     {
       "id": "GU-C186",
       "label": "CO2",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-co2"
     },
     {
       "id": "GU-C187",
       "label": "debranching enzyme",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-debranching-enzyme"
     },
     {
       "id": "GU-C188",
@@ -11034,7 +11096,8 @@
     {
       "id": "GU-C196",
       "label": "acid béo",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "G-9"
     },
     {
       "id": "GU-C197",
@@ -11069,7 +11132,8 @@
     {
       "id": "GU-C203",
       "label": "Phosphoglucomutase",
-      "status": "candidate"
+      "status": "candidate",
+      "coreId": "K-phosphoglucomutase"
     },
     {
       "id": "GU-C204",
@@ -12090,6 +12154,407 @@
       "tca": 2
     },
     "academicVerified": false,
-    "completeSemanticCoverage": false
+    "completeSemanticCoverage": false,
+    "coreExactLinks": 63,
+    "coreAmbiguous": 0
+  },
+  "coreReference": {
+    "version": "living-textbook-p1-p2-alpha",
+    "baseline": "1fb18bfab3deeefabe6cbf57fe5aaa2730c83db8",
+    "matchedEntities": [
+      {
+        "id": "G-0",
+        "name": "Glucose",
+        "type": "metabolite",
+        "graph_id": 0,
+        "aliases": []
+      },
+      {
+        "id": "G-1",
+        "name": "Glucose-6-P",
+        "type": "metabolite",
+        "graph_id": 1,
+        "aliases": [
+          "G6P",
+          "Glucose-6-phosphat"
+        ]
+      },
+      {
+        "id": "K-dhap",
+        "name": "DHAP",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "K-pep",
+        "name": "PEP",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "G-5",
+        "name": "Pyruvat",
+        "type": "metabolite",
+        "graph_id": 5,
+        "aliases": [
+          "Pyruvate"
+        ]
+      },
+      {
+        "id": "G-8",
+        "name": "Acetyl-CoA",
+        "type": "metabolite",
+        "graph_id": 8,
+        "aliases": []
+      },
+      {
+        "id": "G-32",
+        "name": "ATP",
+        "type": "metabolite",
+        "graph_id": 32,
+        "aliases": []
+      },
+      {
+        "id": "K-nad-",
+        "name": "NAD+",
+        "type": "metabolite",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "G-27",
+        "name": "NADH",
+        "type": "metabolite",
+        "graph_id": 27
+      },
+      {
+        "id": "K-nadp-",
+        "name": "NADP+",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "G-4",
+        "name": "NADPH",
+        "type": "metabolite",
+        "graph_id": 4
+      },
+      {
+        "id": "K-co2",
+        "name": "CO2",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "G-114",
+        "name": "Hexokinase",
+        "type": "enzyme",
+        "graph_id": 114
+      },
+      {
+        "id": "G-115",
+        "name": "PFK-1",
+        "type": "enzyme",
+        "graph_id": 115,
+        "aliases": [
+          "Phosphofructokinase-1"
+        ]
+      },
+      {
+        "id": "K-aldolase",
+        "name": "Aldolase",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "K-enolase",
+        "name": "Enolase",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "G-116",
+        "name": "PDH",
+        "type": "enzyme",
+        "graph_id": 116,
+        "aliases": [
+          "Pyruvate dehydrogenase"
+        ]
+      },
+      {
+        "id": "G-3",
+        "name": "Ribose-5-P",
+        "type": "metabolite",
+        "graph_id": 3,
+        "aliases": []
+      },
+      {
+        "id": "K-transketolase",
+        "name": "Transketolase",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "G-128",
+        "name": "G6PD",
+        "type": "enzyme",
+        "graph_id": 128
+      },
+      {
+        "id": "K-transaldolase",
+        "name": "Transaldolase",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "K-citrat",
+        "name": "Citrat",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "K-qh2",
+        "name": "QH2",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "G-2",
+        "name": "Glycogen",
+        "type": "metabolite",
+        "graph_id": 2,
+        "aliases": []
+      },
+      {
+        "id": "K-udp-glucose",
+        "name": "UDP-glucose",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "G-6",
+        "name": "Lactate",
+        "type": "metabolite",
+        "graph_id": 6,
+        "aliases": [
+          "Lactat"
+        ]
+      },
+      {
+        "id": "K-phosphoglucomutase",
+        "name": "Phosphoglucomutase",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "G-127",
+        "name": "Glycogen synthase",
+        "type": "enzyme",
+        "graph_id": 127,
+        "aliases": []
+      },
+      {
+        "id": "K-branching-enzyme",
+        "name": "Branching enzyme",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "K-glycogen-phosphorylase",
+        "name": "Glycogen phosphorylase",
+        "type": "enzyme",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-debranching-enzyme",
+        "name": "Debranching enzyme",
+        "type": "enzyme",
+        "graph_id": null
+      },
+      {
+        "id": "G-117",
+        "name": "LDH",
+        "type": "enzyme",
+        "graph_id": 117
+      },
+      {
+        "id": "K-gtp",
+        "name": "GTP",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "G-139",
+        "name": "PEPCK",
+        "type": "enzyme",
+        "graph_id": 139
+      },
+      {
+        "id": "G-124",
+        "name": "Glycerol",
+        "type": "metabolite",
+        "graph_id": 124,
+        "aliases": []
+      },
+      {
+        "id": "G-9",
+        "name": "Acid béo",
+        "type": "metabolite",
+        "graph_id": 9,
+        "aliases": []
+      },
+      {
+        "id": "G-12",
+        "name": "Thể ceton",
+        "type": "group",
+        "graph_id": 12
+      },
+      {
+        "id": "G-21",
+        "name": "Hemoglobin",
+        "type": "metabolite",
+        "graph_id": 21,
+        "aliases": []
+      },
+      {
+        "id": "G-22",
+        "name": "Bilirubin",
+        "type": "metabolite",
+        "graph_id": 22
+      },
+      {
+        "id": "K-udp-glucuronat",
+        "name": "UDP-glucuronat",
+        "type": "metabolite",
+        "graph_id": null
+      },
+      {
+        "id": "K-acid-amin",
+        "name": "Acid amin",
+        "type": "group",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-oxy",
+        "name": "Oxy",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "G-133",
+        "name": "TPP",
+        "type": "concept",
+        "graph_id": 133,
+        "aliases": []
+      },
+      {
+        "id": "K-fad",
+        "name": "FAD",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "G-33",
+        "name": "Insulin",
+        "type": "concept",
+        "graph_id": 33,
+        "aliases": []
+      },
+      {
+        "id": "K--uong-huyet",
+        "name": "Đường huyết",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "G-34",
+        "name": "Glucagon",
+        "type": "concept",
+        "graph_id": 34,
+        "aliases": []
+      },
+      {
+        "id": "K-monosacarid",
+        "name": "Monosacarid",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-polysacarid",
+        "name": "Polysacarid",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-aldose",
+        "name": "Aldose",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-fructose",
+        "name": "Fructose",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-galactose",
+        "name": "Galactose",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "G-134",
+        "name": "Liên kết glycosid",
+        "type": "concept",
+        "graph_id": 134,
+        "aliases": []
+      },
+      {
+        "id": "K-anomer",
+        "name": "Anomer",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-glutathion",
+        "name": "Glutathion",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-pentose",
+        "name": "Pentose",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "K-2-3-bpg",
+        "name": "2,3-BPG",
+        "type": "concept",
+        "graph_id": null,
+        "aliases": []
+      },
+      {
+        "id": "G-13",
+        "name": "Krebs",
+        "type": "concept",
+        "graph_id": 13,
+        "aliases": []
+      }
+    ]
   }
 }
