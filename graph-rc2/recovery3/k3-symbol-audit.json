@@ -1,0 +1,5029 @@
+{
+  "baseline": "1fb18bfab3deeefabe6cbf57fe5aaa2730c83db8",
+  "counts": {
+    "entities": 324,
+    "steps": 136,
+    "processes": 29,
+    "unresolved": 30
+  },
+  "checks": {
+    "uniqueEntities": true,
+    "uniqueSteps": true,
+    "processReferences": true
+  },
+  "audit": [
+    {
+      "symbol": "A",
+      "steps": [
+        {
+          "id": "P-KET-R1",
+          "note": "ACAT1 candidate; mitochondrial",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R2",
+          "note": "HMGCS2 matrix",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R3",
+          "note": "HMGCL matrix",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R7",
+          "note": "thiolase; reverse of condensation",
+          "inputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R1",
+          "note": "cytosolic thiolase; do not merge enzyme context",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R2",
+          "note": "HMGCS1 cytosol",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "B",
+      "steps": [
+        {
+          "id": "P-KET-R1",
+          "note": "ACAT1 candidate; mitochondrial",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R2",
+          "note": "HMGCS2 matrix",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R6",
+          "note": "SCOT extrahepatic mitochondria; hepatocytes lack physiologically significant SCOT",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "SucCoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H35N7O19P3S",
+                "charge": -5,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Suc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H4O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R7",
+          "note": "thiolase; reverse of condensation",
+          "inputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R1",
+          "note": "cytosolic thiolase; do not merge enzyme context",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R2",
+          "note": "HMGCS1 cytosol",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "CoA",
+      "steps": [
+        {
+          "id": "P-KET-R1",
+          "note": "ACAT1 candidate; mitochondrial",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R2",
+          "note": "HMGCS2 matrix",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R7",
+          "note": "thiolase; reverse of condensation",
+          "inputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R1",
+          "note": "cytosolic thiolase; do not merge enzyme context",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 2,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R2",
+          "note": "HMGCS1 cytosol",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R3",
+          "note": "HMGCR ER cytosolic domain; exact source pending",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-4",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H27N7O17P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADPH"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Mev",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NADP",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H26N7O17P3",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "W",
+      "steps": [
+        {
+          "id": "P-KET-R2",
+          "note": "HMGCS2 matrix",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R5",
+          "note": "ARG1 hepatic cytosol",
+          "inputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Urea",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH4N2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R2",
+          "note": "HMGCS1 cytosol",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R2",
+          "note": "GDH matrix; NAD or NADP context",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R4",
+          "note": "glutaminase mitochondrial",
+          "inputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "HMG",
+      "steps": [
+        {
+          "id": "P-KET-R2",
+          "note": "HMGCS2 matrix",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R3",
+          "note": "HMGCL matrix",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R2",
+          "note": "HMGCS1 cytosol",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R3",
+          "note": "HMGCR ER cytosolic domain; exact source pending",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-4",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H27N7O17P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADPH"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Mev",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NADP",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H26N7O17P3",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "H",
+      "steps": [
+        {
+          "id": "P-KET-R2",
+          "note": "HMGCS2 matrix",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R4",
+          "note": "BDH1 reversible; proton convention test",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "BHB",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H7O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R5",
+          "note": "spontaneous decarboxylation",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Acetone",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H6O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1,
+              "species": {
+                "formula": "CO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "CO2"
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R1",
+          "note": "CPS1 matrix; N-acetylglutamate activation",
+          "inputs": [
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "HCO3",
+              "coefficient": 1,
+              "species": {
+                "formula": "CHO3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R2",
+          "note": "OTC matrix",
+          "inputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R3",
+          "note": "ASS1 cytosol",
+          "inputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-amp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O7P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "AMP"
+            },
+            {
+              "id": "K-ppi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HP2O7",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "PPi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-PUR-R1",
+          "note": "R5P + ATP → PRPP + AMP + H+; PRPS",
+          "inputs": [
+            {
+              "id": "R5P",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H9O8P",
+                "charge": -2,
+                "chebi": 78346,
+                "identityStatus": "verified Rhea 15609"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": 30616,
+                "identityStatus": "verified Rhea 15609"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-120",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8O14P3",
+                "charge": -5,
+                "chebi": 58017,
+                "identityStatus": "verified Rhea 15609"
+              },
+              "originalId": "PRPP"
+            },
+            {
+              "id": "K-amp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O7P",
+                "charge": -2,
+                "chebi": 456215,
+                "identityStatus": "verified Rhea 15609"
+              },
+              "originalId": "AMP"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "verified Rhea 15609"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R2",
+          "note": "HMGCS1 cytosol",
+          "inputs": [
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": 15377,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-CHOL-R3",
+          "note": "HMGCR ER cytosolic domain; exact source pending",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-4",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H27N7O17P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADPH"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Mev",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NADP",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H26N7O17P3",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R2",
+          "note": "GDH matrix; NAD or NADP context",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R3",
+          "note": "glutamine synthetase cytosol",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "AcAc",
+      "steps": [
+        {
+          "id": "P-KET-R3",
+          "note": "HMGCL matrix",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "A",
+              "coefficient": 1,
+              "species": {
+                "formula": "C23H34N7O17P3S",
+                "charge": -4,
+                "chebi": 57288,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R4",
+          "note": "BDH1 reversible; proton convention test",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "BHB",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H7O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R5",
+          "note": "spontaneous decarboxylation",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Acetone",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H6O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1,
+              "species": {
+                "formula": "CO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "CO2"
+            }
+          ]
+        },
+        {
+          "id": "P-KET-R6",
+          "note": "SCOT extrahepatic mitochondria; hepatocytes lack physiologically significant SCOT",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "SucCoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H35N7O19P3S",
+                "charge": -5,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Suc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H4O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "BHB",
+      "steps": [
+        {
+          "id": "P-KET-R4",
+          "note": "BDH1 reversible; proton convention test",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "BHB",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H7O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "NAD",
+      "steps": [
+        {
+          "id": "P-KET-R4",
+          "note": "BDH1 reversible; proton convention test",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "BHB",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H7O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R2",
+          "note": "GDH matrix; NAD or NADP context",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Acetone",
+      "steps": [
+        {
+          "id": "P-KET-R5",
+          "note": "spontaneous decarboxylation",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Acetone",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H6O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-co2",
+              "coefficient": 1,
+              "species": {
+                "formula": "CO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "CO2"
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "SucCoA",
+      "steps": [
+        {
+          "id": "P-KET-R6",
+          "note": "SCOT extrahepatic mitochondria; hepatocytes lack physiologically significant SCOT",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "SucCoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H35N7O19P3S",
+                "charge": -5,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Suc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H4O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Suc",
+      "steps": [
+        {
+          "id": "P-KET-R6",
+          "note": "SCOT extrahepatic mitochondria; hepatocytes lack physiologically significant SCOT",
+          "inputs": [
+            {
+              "id": "AcAc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H5O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "SucCoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H35N7O19P3S",
+                "charge": -5,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "B",
+              "coefficient": 1,
+              "species": {
+                "formula": "C25H36N7O18P3S",
+                "charge": -4,
+                "chebi": 57286,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Suc",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H4O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "KG",
+      "steps": [
+        {
+          "id": "P-TRANS-R1",
+          "note": "ALT; PLP; cytosol/mitochondrial isoforms",
+          "inputs": [
+            {
+              "id": "G-121",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H7NO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Ala"
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Pyr",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-TRANS-R2",
+          "note": "AST; PLP; GOT1/GOT2",
+          "inputs": [
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "OAA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R2",
+          "note": "GDH matrix; NAD or NADP context",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Pyr",
+      "steps": [
+        {
+          "id": "P-TRANS-R1",
+          "note": "ALT; PLP; cytosol/mitochondrial isoforms",
+          "inputs": [
+            {
+              "id": "G-121",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H7NO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Ala"
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Pyr",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Glu",
+      "steps": [
+        {
+          "id": "P-TRANS-R1",
+          "note": "ALT; PLP; cytosol/mitochondrial isoforms",
+          "inputs": [
+            {
+              "id": "G-121",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H7NO2",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Ala"
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Pyr",
+              "coefficient": 1,
+              "species": {
+                "formula": "C3H3O3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-TRANS-R2",
+          "note": "AST; PLP; GOT1/GOT2",
+          "inputs": [
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "OAA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R2",
+          "note": "GDH matrix; NAD or NADP context",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R3",
+          "note": "glutamine synthetase cytosol",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R4",
+          "note": "glutaminase mitochondrial",
+          "inputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Asp",
+      "steps": [
+        {
+          "id": "P-TRANS-R2",
+          "note": "AST; PLP; GOT1/GOT2",
+          "inputs": [
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "OAA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R3",
+          "note": "ASS1 cytosol",
+          "inputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-amp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O7P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "AMP"
+            },
+            {
+              "id": "K-ppi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HP2O7",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "PPi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "OAA",
+      "steps": [
+        {
+          "id": "P-TRANS-R2",
+          "note": "AST; PLP; GOT1/GOT2",
+          "inputs": [
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "OAA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "NH4",
+      "steps": [
+        {
+          "id": "P-UREA-R1",
+          "note": "CPS1 matrix; N-acetylglutamate activation",
+          "inputs": [
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "HCO3",
+              "coefficient": 1,
+              "species": {
+                "formula": "CHO3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R2",
+          "note": "GDH matrix; NAD or NADP context",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NAD",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H26N7O14P2",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "KG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H4O5",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-27",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H27N7O14P2",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADH"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R3",
+          "note": "glutamine synthetase cytosol",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R4",
+          "note": "glutaminase mitochondrial",
+          "inputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "HCO3",
+      "steps": [
+        {
+          "id": "P-UREA-R1",
+          "note": "CPS1 matrix; N-acetylglutamate activation",
+          "inputs": [
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "HCO3",
+              "coefficient": 1,
+              "species": {
+                "formula": "CHO3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "CP",
+      "steps": [
+        {
+          "id": "P-UREA-R1",
+          "note": "CPS1 matrix; N-acetylglutamate activation",
+          "inputs": [
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "HCO3",
+              "coefficient": 1,
+              "species": {
+                "formula": "CHO3",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 2,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R2",
+          "note": "OTC matrix",
+          "inputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Orn",
+      "steps": [
+        {
+          "id": "P-UREA-R2",
+          "note": "OTC matrix",
+          "inputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R5",
+          "note": "ARG1 hepatic cytosol",
+          "inputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Urea",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH4N2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Cit",
+      "steps": [
+        {
+          "id": "P-UREA-R2",
+          "note": "OTC matrix",
+          "inputs": [
+            {
+              "id": "CP",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH2NO5P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R3",
+          "note": "ASS1 cytosol",
+          "inputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-amp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O7P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "AMP"
+            },
+            {
+              "id": "K-ppi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HP2O7",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "PPi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "AS",
+      "steps": [
+        {
+          "id": "P-UREA-R3",
+          "note": "ASS1 cytosol",
+          "inputs": [
+            {
+              "id": "Cit",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H13N3O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Asp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H6NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-amp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O7P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "AMP"
+            },
+            {
+              "id": "K-ppi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HP2O7",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "PPi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R4",
+          "note": "ASL cytosol",
+          "inputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Fum",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Arg",
+      "steps": [
+        {
+          "id": "P-UREA-R4",
+          "note": "ASL cytosol",
+          "inputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Fum",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-UREA-R5",
+          "note": "ARG1 hepatic cytosol",
+          "inputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Urea",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH4N2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Fum",
+      "steps": [
+        {
+          "id": "P-UREA-R4",
+          "note": "ASL cytosol",
+          "inputs": [
+            {
+              "id": "AS",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H17N4O6",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Fum",
+              "coefficient": 1,
+              "species": {
+                "formula": "C4H2O4",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Urea",
+      "steps": [
+        {
+          "id": "P-UREA-R5",
+          "note": "ARG1 hepatic cytosol",
+          "inputs": [
+            {
+              "id": "Arg",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H15N4O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Urea",
+              "coefficient": 1,
+              "species": {
+                "formula": "CH4N2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "Orn",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H13N2O2",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "R5P",
+      "steps": [
+        {
+          "id": "P-PUR-R1",
+          "note": "R5P + ATP → PRPP + AMP + H+; PRPS",
+          "inputs": [
+            {
+              "id": "R5P",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H9O8P",
+                "charge": -2,
+                "chebi": 78346,
+                "identityStatus": "verified Rhea 15609"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": 30616,
+                "identityStatus": "verified Rhea 15609"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "G-120",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8O14P3",
+                "charge": -5,
+                "chebi": 58017,
+                "identityStatus": "verified Rhea 15609"
+              },
+              "originalId": "PRPP"
+            },
+            {
+              "id": "K-amp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O7P",
+                "charge": -2,
+                "chebi": 456215,
+                "identityStatus": "verified Rhea 15609"
+              },
+              "originalId": "AMP"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "verified Rhea 15609"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Mev",
+      "steps": [
+        {
+          "id": "P-CHOL-R3",
+          "note": "HMGCR ER cytosolic domain; exact source pending",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-4",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H27N7O17P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADPH"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Mev",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NADP",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H26N7O17P3",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "NADP",
+      "steps": [
+        {
+          "id": "P-CHOL-R3",
+          "note": "HMGCR ER cytosolic domain; exact source pending",
+          "inputs": [
+            {
+              "id": "HMG",
+              "coefficient": 1,
+              "species": {
+                "formula": "C27H39N7O20P3S",
+                "charge": -5,
+                "chebi": 43074,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-4",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H27N7O17P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "NADPH"
+            },
+            {
+              "id": "H",
+              "coefficient": 2,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": 15378,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Mev",
+              "coefficient": 1,
+              "species": {
+                "formula": "C6H11O4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "CoA",
+              "coefficient": 1,
+              "species": {
+                "formula": "C21H32N7O16P3S",
+                "charge": -4,
+                "chebi": 57287,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NADP",
+              "coefficient": 2,
+              "species": {
+                "formula": "C21H26N7O17P3",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "symbol": "Gln",
+      "steps": [
+        {
+          "id": "P-AA-R3",
+          "note": "glutamine synthetase cytosol",
+          "inputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "G-32",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O13P3",
+                "charge": -4,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ATP"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "K-adp",
+              "coefficient": 1,
+              "species": {
+                "formula": "C10H12N5O10P2",
+                "charge": -3,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "ADP"
+            },
+            {
+              "id": "K-pi",
+              "coefficient": 1,
+              "species": {
+                "formula": "HO4P",
+                "charge": -2,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              },
+              "originalId": "Pi"
+            },
+            {
+              "id": "H",
+              "coefficient": 1,
+              "species": {
+                "formula": "H",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "P-AA-R4",
+          "note": "glutaminase mitochondrial",
+          "inputs": [
+            {
+              "id": "Gln",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H10N2O3",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "W",
+              "coefficient": 1,
+              "species": {
+                "formula": "H2O",
+                "charge": 0,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "Glu",
+              "coefficient": 1,
+              "species": {
+                "formula": "C5H8NO4",
+                "charge": -1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            },
+            {
+              "id": "NH4",
+              "coefficient": 1,
+              "species": {
+                "formula": "NH4",
+                "charge": 1,
+                "chebi": null,
+                "identityStatus": "inherited candidate"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "unverified"
+    }
+  ]
+}
