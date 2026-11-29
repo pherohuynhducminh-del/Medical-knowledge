@@ -308,7 +308,7 @@
       "id": 13,
       "title": "Krebs",
       "kind": "concept",
-      "content": "Phản ứng cần năng lượng có thể ghép với phản ứng phát năng. Ví dụ nguồn: tổng hợp G6P ghép thủy phân ATP có ΔG° khoảng −4 kcal/mol. Thoái hóa gồm phân giải đại phân tử, tạo chất trung gian và oxy hóa qua Krebs, chuỗi hô hấp.\nCitrate synthase, isocitrate DH và α-ketoglutarate DH là các điểm điều hòa. Citrat cung cấp carbon tổng hợp acid béo; α-cetoglutarat liên hệ glutamat; succinyl-CoA tham gia tổng hợp hem; oxaloacetat liên hệ aspartat và tân tạo glucose.\nKrebs vừa dị hóa vừa đồng hóa; phản ứng bổ sung trung gian như pyruvate carboxylase duy trì oxaloacetat. Các liên hệ bệnh lý không đồng nghĩa quan hệ nhân quả đơn nhất.",
+      "content": "Phản ứng cần năng lượng có thể ghép với phản ứng phát năng. Ví dụ nguồn: tổng hợp G6P ghép thủy phân ATP có ΔG° khoảng −4 kcal/mol. Thoái hóa gồm phân giải đại phân tử, tạo chất trung gian và oxy hóa qua Krebs, chuỗi hô hấp.\nCitrate synthase, isocitrate DH và α-ketoglutarate DH là các điểm điều hòa. Citrat cung cấp carbon tổng hợp acid béo; α-cetoglutarat liên hệ glutamat; succinyl-CoA tham gia tổng hợp hem; oxaloacetat liên hệ aspartat và tân tạo glucose.\nKrebs vừa dị hóa vừa đồng hóa; phản ứng bổ sung trung gian như pyruvate carboxylase duy trì oxaloacetat. Các liên hệ bệnh lý không đồng nghĩa quan hệ nhân quả đơn nhất.\nMỗi acetyl-CoA đi qua Krebs tạo 3 NADH, một FAD khử tại succinate dehydrogenase, một GTP hoặc ATP và hai CO₂; oxaloacetat được tái sinh.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -319,6 +319,11 @@
           "title": "Biochemistry Free For All",
           "url": "https://open.oregonstate.education/biochemfreeforall/",
           "status": "reference for verification, not verified citation"
+        },
+        {
+          "title": "Source passage inspected",
+          "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+          "status": "partial verification"
         }
       ]
     },
@@ -426,7 +431,7 @@
       "id": 19,
       "title": "Urê",
       "kind": "concept",
-      "content": "Transaminase dùng PLP chuyển amino sang α-cetoglutarat tạo glutamat; glutamate DH giải phóng NH₄⁺. Glutamine và alanine vận chuyển nitơ. Urê: carbamoyl phosphate → citrulline → argininosuccinate → arginine → urê + ornithine. Hai nitơ đến từ NH₄⁺ và aspartate.\nNgười không tạo glucose ròng từ acetyl-CoA của acid béo chuỗi chẵn; glycerol và propionyl-CoA có thể góp carbon tạo glucose. Nitơ acid amin đi vào urê hoặc nucleotid, sườn carbon vào chuyển hóa năng lượng.",
+      "content": "Transaminase dùng PLP chuyển amino sang α-cetoglutarat tạo glutamat; glutamate DH giải phóng NH₄⁺. Glutamine và alanine vận chuyển nitơ. Urê: carbamoyl phosphate → citrulline → argininosuccinate → arginine → urê + ornithine. Hai nitơ đến từ NH₄⁺ và aspartate.\nNgười không tạo glucose ròng từ acetyl-CoA của acid béo chuỗi chẵn; glycerol và propionyl-CoA có thể góp carbon tạo glucose. Nitơ acid amin đi vào urê hoặc nucleotid, sườn carbon vào chuyển hóa năng lượng.\nHai nitơ urê đến từ ammonia và aspartat; CPS1 cần N-acetylglutamat. Glutamine vận chuyển nitơ từ mô ngoại vi về gan.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -437,6 +442,11 @@
           "title": "Biochemistry Free For All",
           "url": "https://open.oregonstate.education/biochemfreeforall/",
           "status": "reference for verification, not verified citation"
+        },
+        {
+          "title": "Source passage inspected",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK513323/",
+          "status": "partial verification"
         }
       ],
       "clinical": {
@@ -495,7 +505,7 @@
       "id": 22,
       "title": "Bilirubin",
       "kind": "concept",
-      "content": "Hb thức ăn bị tiêu hóa thành peptide/acid amin; hem giải phóng sắt. Hb hồng cầu già được đại thực bào phân giải. Heme oxygenase tạo biliverdin, CO và sắt; biliverdin reductase tạo bilirubin không liên hợp.\nBilirubin không liên hợp đi với albumin đến gan; UGT1A1 liên hợp glucuronate. Bilirubin liên hợp bài tiết mật, vi khuẩn ruột tạo urobilinogen; phần lớn thành stercobilin, một phần tái hấp thu và lượng nhỏ thải niệu.",
+      "content": "Hb thức ăn bị tiêu hóa thành peptide/acid amin; hem giải phóng sắt. Hb hồng cầu già được đại thực bào phân giải. Heme oxygenase tạo biliverdin, CO và sắt; biliverdin reductase tạo bilirubin không liên hợp.\nBilirubin không liên hợp đi với albumin đến gan; UGT1A1 liên hợp glucuronate. Bilirubin liên hợp bài tiết mật, vi khuẩn ruột tạo urobilinogen; phần lớn thành stercobilin, một phần tái hấp thu và lượng nhỏ thải niệu.\nHeme oxygenase giải phóng sắt và CO, tạo biliverdin. Biliverdin reductase tạo bilirubin; UGT1A1 liên hợp glucuronat, MRP2 hỗ trợ bài tiết vào mật.",
       "references": [
         {
           "title": "Nội dung biên soạn MKLS",
@@ -506,6 +516,11 @@
           "title": "Biochemistry Free For All",
           "url": "https://open.oregonstate.education/biochemfreeforall/",
           "status": "reference for verification, not verified citation"
+        },
+        {
+          "title": "Source passage inspected",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+          "status": "partial verification"
         }
       ]
     },
@@ -3562,30 +3577,34 @@
     {
       "a": 8,
       "b": 13,
-      "label": "ngưng tụ với oxaloacetat",
+      "label": "acetyl-CoA ngưng tụ với oxaloacetat tạo citrate",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 13,
       "b": 14,
-      "label": "trung gian",
+      "label": "oxaloacetat được tái sinh cuối chu trình",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 13,
       "b": 15,
-      "label": "trung gian",
+      "label": "α-ketoglutarat là trung gian sau isocitrate",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 13,
       "b": 16,
-      "label": "trung gian",
+      "label": "succinyl-CoA hình thành từ α-ketoglutarat",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 15,
@@ -3606,16 +3625,18 @@
     {
       "a": 17,
       "b": 19,
-      "label": "cung cấp nitơ gián tiếp",
+      "label": "cung cấp ammonia gián tiếp qua khử amin",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
     },
     {
       "a": 18,
       "b": 19,
-      "label": "cung cấp nitơ",
+      "label": "cung cấp nitơ thứ hai của urê",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
     },
     {
       "a": 16,
@@ -3636,9 +3657,10 @@
     {
       "a": 20,
       "b": 22,
-      "label": "thoái hóa qua biliverdin",
+      "label": "thoái hóa gián tiếp qua biliverdin",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/"
     },
     {
       "a": 3,
@@ -3688,9 +3710,10 @@
     {
       "a": 13,
       "b": 28,
-      "label": "tạo lực khử",
+      "label": "succinate dehydrogenase khử FAD gắn enzyme",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 27,
@@ -4904,16 +4927,18 @@
     {
       "a": 5,
       "b": 116,
-      "label": "liên quan cơ chế",
+      "label": "pyruvat là cơ chất của phức hợp PDH",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 116,
       "b": 8,
-      "label": "xúc tác khử carboxyl oxy hóa",
+      "label": "PDH tạo acetyl-CoA, CO₂ và NADH",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
     },
     {
       "a": 5,
@@ -5034,16 +5059,18 @@
     {
       "a": 20,
       "b": 122,
-      "label": "liên quan cơ chế",
+      "label": "heme oxygenase tạo biliverdin, CO và sắt",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/"
     },
     {
       "a": 122,
       "b": 22,
-      "label": "trung gian thoái hóa hem",
+      "label": "biliverdin reductase tạo bilirubin",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/"
     },
     {
       "a": 123,
@@ -5055,16 +5082,18 @@
     {
       "a": 17,
       "b": 123,
-      "label": "liên quan cơ chế",
+      "label": "glutamat nhận ammonia tạo glutamine",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
     },
     {
       "a": 123,
       "b": 19,
-      "label": "vận chuyển nitơ gián tiếp",
+      "label": "glutamine vận chuyển nitơ, giải phóng ammonia ở gan",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
     },
     {
       "a": 124,
@@ -5681,16 +5710,18 @@
     {
       "a": 22,
       "b": 130,
-      "label": "liên hợp nhờ UGT1A1",
+      "label": "liên hợp glucuronat bởi UGT1A1",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/"
     },
     {
       "a": 129,
       "b": 130,
-      "label": "xúc tác tạo sản phẩm",
+      "label": "UGT1A1 xúc tác glucuronid hóa bilirubin",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/"
     },
     {
       "a": 131,
@@ -5870,9 +5901,10 @@
     {
       "a": 143,
       "b": 122,
-      "label": "xúc tác thoái hóa hem tạo biliverdin",
+      "label": "heme oxygenase xúc tác mở vòng hem",
       "type": "mechanism",
-      "review": "editorial review pending independent source verification"
+      "review": "source passage inspected 2026-11-29; relation only",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/"
     },
     {
       "a": 104,
@@ -6036,25 +6068,25 @@
       "id": "M14",
       "node": 8,
       "prompt": "Quan hệ giữa Acetyl-CoA và Krebs là gì?",
-      "answer": "ngưng tụ với oxaloacetat"
+      "answer": "acetyl-CoA ngưng tụ với oxaloacetat tạo citrate"
     },
     {
       "id": "M15",
       "node": 13,
       "prompt": "Quan hệ giữa Krebs và Oxaloacetat là gì?",
-      "answer": "trung gian"
+      "answer": "oxaloacetat được tái sinh cuối chu trình"
     },
     {
       "id": "M16",
       "node": 13,
       "prompt": "Quan hệ giữa Krebs và α-cetoglutarat là gì?",
-      "answer": "trung gian"
+      "answer": "α-ketoglutarat là trung gian sau isocitrate"
     },
     {
       "id": "M17",
       "node": 13,
       "prompt": "Quan hệ giữa Krebs và Succinyl-CoA là gì?",
-      "answer": "trung gian"
+      "answer": "succinyl-CoA hình thành từ α-ketoglutarat"
     },
     {
       "id": "M18",
@@ -6072,13 +6104,13 @@
       "id": "M20",
       "node": 17,
       "prompt": "Quan hệ giữa Glutamat và Urê là gì?",
-      "answer": "cung cấp nitơ gián tiếp"
+      "answer": "cung cấp ammonia gián tiếp qua khử amin"
     },
     {
       "id": "M21",
       "node": 18,
       "prompt": "Quan hệ giữa Aspartat và Urê là gì?",
-      "answer": "cung cấp nitơ"
+      "answer": "cung cấp nitơ thứ hai của urê"
     },
     {
       "id": "M22",
@@ -6096,7 +6128,7 @@
       "id": "M24",
       "node": 20,
       "prompt": "Quan hệ giữa Hem và Bilirubin là gì?",
-      "answer": "thoái hóa qua biliverdin"
+      "answer": "thoái hóa gián tiếp qua biliverdin"
     },
     {
       "id": "M25",
@@ -6138,7 +6170,7 @@
       "id": "M31",
       "node": 13,
       "prompt": "Quan hệ giữa Krebs và FADH₂ là gì?",
-      "answer": "tạo lực khử"
+      "answer": "succinate dehydrogenase khử FAD gắn enzyme"
     },
     {
       "id": "M32",
@@ -6216,13 +6248,13 @@
       "id": "M44",
       "node": 5,
       "prompt": "Quan hệ giữa Pyruvat và PDH là gì?",
-      "answer": "liên quan cơ chế"
+      "answer": "pyruvat là cơ chất của phức hợp PDH"
     },
     {
       "id": "M45",
       "node": 116,
       "prompt": "Quan hệ giữa PDH và Acetyl-CoA là gì?",
-      "answer": "xúc tác khử carboxyl oxy hóa"
+      "answer": "PDH tạo acetyl-CoA, CO₂ và NADH"
     },
     {
       "id": "M46",
@@ -6288,25 +6320,25 @@
       "id": "M56",
       "node": 20,
       "prompt": "Quan hệ giữa Hem và Biliverdin là gì?",
-      "answer": "liên quan cơ chế"
+      "answer": "heme oxygenase tạo biliverdin, CO và sắt"
     },
     {
       "id": "M57",
       "node": 122,
       "prompt": "Quan hệ giữa Biliverdin và Bilirubin là gì?",
-      "answer": "trung gian thoái hóa hem"
+      "answer": "biliverdin reductase tạo bilirubin"
     },
     {
       "id": "M58",
       "node": 17,
       "prompt": "Quan hệ giữa Glutamat và Glutamine là gì?",
-      "answer": "liên quan cơ chế"
+      "answer": "glutamat nhận ammonia tạo glutamine"
     },
     {
       "id": "M59",
       "node": 123,
       "prompt": "Quan hệ giữa Glutamine và Urê là gì?",
-      "answer": "vận chuyển nitơ gián tiếp"
+      "answer": "glutamine vận chuyển nitơ, giải phóng ammonia ở gan"
     },
     {
       "id": "M60",
@@ -6372,13 +6404,13 @@
       "id": "M70",
       "node": 22,
       "prompt": "Quan hệ giữa Bilirubin và Bilirubin liên hợp là gì?",
-      "answer": "liên hợp nhờ UGT1A1"
+      "answer": "liên hợp glucuronat bởi UGT1A1"
     },
     {
       "id": "M71",
       "node": 129,
       "prompt": "Quan hệ giữa UGT1A1 và Bilirubin liên hợp là gì?",
-      "answer": "xúc tác tạo sản phẩm"
+      "answer": "UGT1A1 xúc tác glucuronid hóa bilirubin"
     },
     {
       "id": "M72",
@@ -6456,7 +6488,7 @@
       "id": "M84",
       "node": 143,
       "prompt": "Quan hệ giữa Heme oxygenase và Biliverdin là gì?",
-      "answer": "xúc tác thoái hóa hem tạo biliverdin"
+      "answer": "heme oxygenase xúc tác mở vòng hem"
     }
   ]
 }
