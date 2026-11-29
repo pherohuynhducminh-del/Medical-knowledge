@@ -928,7 +928,13 @@
               "node": "ox-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Đúng vị trí oxy hóa C1 và cả hai đầu.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -948,7 +954,13 @@
               "node": "ox-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Glucuronat là oxy hóa C6, gluconat là C1.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -959,7 +971,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Pyruvat và lactat thuộc chuyển hóa đường phân, không phải sản phẩm oxy hóa hóa học nêu trên.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -975,7 +993,13 @@
               "node": "ox-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Sorbitol là sản phẩm khử, không phải oxy hóa.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -1001,7 +1025,13 @@
               "node": "ox-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reduction",
+            "relation": "individual contextual explanation",
+            "note": "Gluconat là sản phẩm oxy hóa.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -1012,7 +1042,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reduction",
+            "relation": "individual contextual explanation",
+            "note": "Glycerol có ba carbon, không phải sản phẩm khử trực tiếp hexose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -1028,7 +1064,13 @@
               "node": "test-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reduction",
+            "relation": "individual contextual explanation",
+            "note": "Ozazon là dẫn xuất phenylhydrazin.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -1048,7 +1090,13 @@
               "node": "pol-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reduction",
+            "relation": "individual contextual explanation",
+            "note": "Sorbitol là sản phẩm phù hợp; fructose còn có thể tạo mannitol.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -1069,7 +1117,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "Glycosid hình thành qua carbon anomer.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -1085,7 +1139,13 @@
               "node": "test-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "Ozazon là sản phẩm được hỏi.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -1101,7 +1161,13 @@
               "node": "ox-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "Enediol là trung gian đồng phân hóa trong kiềm.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -1117,7 +1183,13 @@
               "node": "test-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "Phức furfural thuộc phản ứng mất nước và ngưng tụ.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -1143,7 +1215,13 @@
               "node": "ox-n9"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dehydration",
+            "relation": "individual contextual explanation",
+            "note": "Cu2O thuộc phản ứng đồng trong kiềm.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -1154,7 +1232,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dehydration",
+            "relation": "individual contextual explanation",
+            "note": "Polyalcol là sản phẩm khử carbonyl.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -1170,7 +1254,13 @@
               "node": "test-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dehydration",
+            "relation": "individual contextual explanation",
+            "note": "Phức màu là sản phẩm ngưng tụ phù hợp.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -1181,7 +1271,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dehydration",
+            "relation": "individual contextual explanation",
+            "note": "Este phosphat thuộc phản ứng ester hóa.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -1265,7 +1361,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Không phải mọi disacarid đều không khử.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -1285,7 +1387,13 @@
               "node": "di-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Maltose có đầu khử tự do.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -1305,7 +1413,13 @@
               "node": "di-n5"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Sucrose nối C1 glucose với C2 fructose, mất tính khử.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -1329,7 +1443,13 @@
               "node": "di-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Lactose còn carbon anomer của glucose tự do.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -1363,7 +1483,13 @@
               "node": "di-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Đúng thành phần và liên kết; dạng β ở đầu glucose không cố định.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -1379,7 +1505,13 @@
               "node": "di-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Mô tả maltose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -1395,7 +1527,13 @@
               "node": "di-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Mô tả sucrose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -1415,7 +1553,13 @@
               "node": "di-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Không phải cấu trúc lactose.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -2432,7 +2576,13 @@
               "node": "pol-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Không phải cặp glucose phosphat được nêu.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -2464,7 +2614,13 @@
               "node": "gb-n6"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "G1P và G6P là hai este phosphat quan trọng.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -2480,7 +2636,13 @@
               "node": "ox-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Hai acid là sản phẩm oxy hóa.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -2496,7 +2658,13 @@
               "node": "der-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Hai chất thuộc nhóm đường amin.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -2576,7 +2744,13 @@
               "node": "ox-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-enediol",
+            "relation": "individual contextual explanation",
+            "note": "Enediol phù hợp cơ chế nguồn.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -2587,7 +2761,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-enediol",
+            "relation": "individual contextual explanation",
+            "note": "Polyalcol không phải trung gian được hỏi.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -2603,7 +2783,13 @@
               "node": "test-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-enediol",
+            "relation": "individual contextual explanation",
+            "note": "Ozazon cần phenylhydrazin.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -2614,7 +2800,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-enediol",
+            "relation": "individual contextual explanation",
+            "note": "Este sulfuric không phải trung gian phản ứng đồng.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -3532,7 +3724,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "C5–C6 không phải cặp carbon phản ứng.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -3543,7 +3741,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "C3–C4 không phải cặp carbon phản ứng.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -3554,7 +3758,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "C6 không phải vị trí phản ứng.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -3565,7 +3775,13 @@
             "group": "test"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-osazone",
+            "relation": "individual contextual explanation",
+            "note": "C1–C2 là hai carbon tham gia.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -3591,7 +3807,13 @@
               "node": "di-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-maltose",
+            "relation": "individual contextual explanation",
+            "note": "Đúng liên kết và thành phần, lưu ý đầu khử không cố định α.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -3607,7 +3829,13 @@
               "node": "di-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-maltose",
+            "relation": "individual contextual explanation",
+            "note": "Mô tả sucrose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -3631,7 +3859,13 @@
               "node": "di-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-maltose",
+            "relation": "individual contextual explanation",
+            "note": "Mô tả lactose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -3663,7 +3897,13 @@
               "node": "pol-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-maltose",
+            "relation": "individual contextual explanation",
+            "note": "Không phải maltose.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -3689,7 +3929,13 @@
               "node": "di-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-sucrose",
+            "relation": "individual contextual explanation",
+            "note": "Hai glucose là thành phần maltose nếu nối α1→4.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -3721,7 +3967,13 @@
               "node": "pol-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-sucrose",
+            "relation": "individual contextual explanation",
+            "note": "Hai fructose không phải sucrose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -3737,7 +3989,13 @@
               "node": "di-n1"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-sucrose",
+            "relation": "individual contextual explanation",
+            "note": "Đúng thành phần sucrose.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -3761,7 +4019,13 @@
               "node": "di-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-sucrose",
+            "relation": "individual contextual explanation",
+            "note": "Mô tả lactose.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -4536,7 +4800,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Mệnh đề 1 sai vì cả hai đầu anomer bị khóa.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -4547,7 +4817,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Mệnh đề 2 đúng trong ngữ cảnh disacarid còn đầu anomer tự do.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -4558,7 +4834,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Không thể cả hai đúng vì mệnh đề 1 sai.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -4569,7 +4851,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-reducing-disaccharides",
+            "relation": "individual contextual explanation",
+            "note": "Không thể cả hai sai vì mệnh đề 2 đúng.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -4800,7 +5088,13 @@
               "node": "test-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Ozazon là phản ứng carbonyl với phenylhydrazin.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -4811,7 +5105,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Khử tạo polyalcol là phản ứng carbonyl.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -4822,7 +5122,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Lên men là chuyển hóa sinh học.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -4833,7 +5139,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-esters",
+            "relation": "individual contextual explanation",
+            "note": "Este hóa là phản ứng được hỏi.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -4854,7 +5166,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glucosamine",
+            "relation": "individual contextual explanation",
+            "note": "NH2 thay OH tại C2.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -4865,7 +5183,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glucosamine",
+            "relation": "individual contextual explanation",
+            "note": "COOH không phải nhóm thay thế.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -4876,7 +5200,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glucosamine",
+            "relation": "individual contextual explanation",
+            "note": "Phosphat không phải nhóm thay thế.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -4887,7 +5217,13 @@
             "group": "der"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-glucosamine",
+            "relation": "individual contextual explanation",
+            "note": "SH không phải nhóm thay thế.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -4908,7 +5244,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Khử carbonyl tạo polyalcol.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -4919,7 +5261,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Oxy hóa C6 khi bảo vệ C1 tạo glucuronat.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -4930,7 +5278,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Oxy hóa C1 tạo gluconat.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -4941,7 +5295,13 @@
             "group": "ox"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oxidation",
+            "relation": "individual contextual explanation",
+            "note": "Oxy hóa cả hai đầu tạo glucarat.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -11543,7 +11903,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Vị trí 1→4 phù hợp; ký hiệu β bị thiếu trong nguồn trích.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 1,
@@ -11554,7 +11920,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Sai vị trí liên kết.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 2,
@@ -11565,7 +11937,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Sai vị trí và loại gốc đường.",
+            "status": "model review; independent verification pending"
+          }
         },
         {
           "index": 3,
@@ -11576,7 +11954,13 @@
             "group": "di"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-lactose",
+            "relation": "individual contextual explanation",
+            "note": "Không phải liên kết lactose.",
+            "status": "model review; independent verification pending"
+          }
         }
       ]
     },
@@ -13810,11 +14194,78 @@
         "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
       ],
       "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-oxidation",
+      "statement": "Oxy hóa glucose tại C1 tạo gluconat, tại C6 tạo glucuronat, tại cả hai đầu tạo glucarat (saccarat).",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-reduction",
+      "statement": "Khử glucose tạo sorbitol; khử fructose có thể tạo sorbitol và mannitol.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-osazone",
+      "statement": "Phenylhydrazin dư tạo ozazon tinh thể vàng tại C1–C2 của đường khử.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-dehydration",
+      "statement": "Acid mạnh làm pentose mất nước thành furfural, hexose thành hydroxymethylfurfural; ngưng tụ với phenol tạo màu.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-enediol",
+      "statement": "Trong kiềm, đường khử có thể chuyển hóa qua enediol và khử Cu2+ thành Cu2O.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-reducing-disaccharides",
+      "statement": "Maltose và lactose còn carbon anomer tự do; sucrose nối cả hai carbon anomer nên không khử.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-lactose",
+      "statement": "Lactose là β-D-galactopyranosyl-(1→4)-D-glucose; đầu glucose có thể chuyển dạng α/β.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-maltose",
+      "statement": "Maltose gồm hai gốc glucose nối α(1→4); đầu khử có thể chuyển dạng.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-sucrose",
+      "statement": "Sucrose gồm α-D-glucose và β-D-fructose nối hai carbon anomer.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-glucosamine",
+      "statement": "Glucosamin là 2-amino-2-deoxyglucose; N-acetylglucosamin có nhóm acetamido.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
+    },
+    {
+      "id": "CHEM-esters",
+      "statement": "Nhóm hydroxyl của đường có thể tạo este với acid, ví dụ glucose phosphat.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external verification pending"
     }
   ],
   "semanticProgress": {
-    "contextualized": 76,
-    "previouslyUnmappedContextualized": 57,
-    "exactGraphMappingsAdded": 0
+    "contextualized": 140,
+    "previouslyUnmappedContextualized": 88,
+    "exactGraphMappingsAdded": 0,
+    "individualExplanationsAdded": 64
   }
 }
