@@ -94,7 +94,7 @@
     },
     {
       "title": "Chuỗi vận chuyển electron",
-      "content": "NADH → I → CoQ → III → cytochrom c → IV → O₂. Electron từ succinate đi qua II đến CoQ. I, III, IV chuyển proton qua màng trong; II không bơm proton. O₂ là chất nhận electron cuối cùng. SOD và catalase tham gia bảo vệ chống ROS.",
+      "content": "NADH → I → CoQ → III → cytochrom c → IV → O₂. Electron từ succinate đi qua II đến CoQ. I, III, IV chuyển proton qua màng trong; II không bơm proton. O₂ là chất nhận electron cuối cùng. SOD và catalase tham gia bảo vệ chống ROS.\nBổ sung từ tài liệu ngoài: NADH không đi trực tiếp qua màng trong ty thể. Shuttle malat–aspartat chuyển đương lượng khử thành NADH trong chất nền, đưa electron vào phức hợp I. Shuttle glycerol-3-phosphate chuyển electron qua enzyme flavin đến ubiquinone, bỏ qua phức hợp I.\nNguồn: https://pmc.ncbi.nlm.nih.gov/articles/PMC5737636/",
       "source_ids": [
         "HS-0154",
         "HS-0155",
