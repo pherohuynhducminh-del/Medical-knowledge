@@ -1,0 +1,139 @@
+{
+  "lesson": 1,
+  "status": "editorial synthesis; independent verification pending",
+  "units": [
+    {
+      "title": "Sinh nguyên tố",
+      "content": "Giới sống và không sống có chung nguyên tố nhưng khác tỷ lệ. O, C, H, N chiếm phần lớn cơ thể; Ca, Na, K, Mg, S, P, Cl là nguyên tố đa lượng. I tham gia hormon giáp, Fe tham gia hemoprotein, Cu và Zn tham gia chức năng enzyme và chuyển hóa.",
+      "source_ids": [
+        "HS-0001",
+        "HS-0002",
+        "HS-0003",
+        "HS-0004",
+        "HS-0005",
+        "HS-0006",
+        "HS-0007",
+        "HS-0008",
+        "HS-0009",
+        "HS-0010",
+        "HS-0011",
+        "HS-0047",
+        "HS-0048",
+        "HS-0049",
+        "HS-0070"
+      ]
+    },
+    {
+      "title": "Sinh phân tử và tổ chức",
+      "content": "Nucleotid tạo acid nucleic; acid amin tạo protein; monosacarid tạo polysacarid; glycerol và acid béo tạo triglycerid. Các phân tử nhỏ, đại phân tử và phức hợp trên phân tử tạo các cấp tổ chức.",
+      "source_ids": [
+        "HS-0012",
+        "HS-0013",
+        "HS-0014",
+        "HS-0017",
+        "HS-0018",
+        "HS-0050",
+        "HS-0053",
+        "HS-0054",
+        "HS-0056"
+      ]
+    },
+    {
+      "title": "Xúc tác và y học",
+      "content": "Enzyme xúc tác phản ứng; vitamin có thể là tiền chất coenzyme; hormon điều hòa chuyển hóa. Cơ chất là chất được enzyme tác động. Thiếu B1 gây beri-beri; CK-MB tăng có thể phản ánh tổn thương cơ tim.",
+      "source_ids": [
+        "HS-0015",
+        "HS-0016",
+        "HS-0021",
+        "HS-0022",
+        "HS-0023",
+        "HS-0051",
+        "HS-0052",
+        "HS-0057"
+      ]
+    },
+    {
+      "title": "Hệ mở và chuyển hóa",
+      "content": "Cơ thể trao đổi vật chất và năng lượng. Chuyển hóa chất gồm tiêu hóa, hấp thu và chuyển hóa trung gian trong tế bào. Dị hóa cung cấp năng lượng, đồng hóa tổng hợp chất; ATP cung cấp năng lượng cho công sinh học.",
+      "source_ids": [
+        "HS-0019",
+        "HS-0020",
+        "HS-0024",
+        "HS-0025",
+        "HS-0026",
+        "HS-0027",
+        "HS-0028",
+        "HS-0032",
+        "HS-0055",
+        "HS-0058",
+        "HS-0059",
+        "HS-0060"
+      ]
+    },
+    {
+      "title": "Tiêu hóa và hấp thu",
+      "content": "Muối mật nhũ tương hóa lipid, lipase tụy thủy phân triglycerid. Lipid chuỗi dài được tái ester hóa và vận chuyển chủ yếu qua bạch huyết dưới dạng chylomicron.",
+      "source_ids": [
+        "HS-0029",
+        "HS-0030",
+        "HS-0031",
+        "HS-0061"
+      ]
+    },
+    {
+      "title": "Liên hợp và ba giai đoạn",
+      "content": "Phản ứng cần năng lượng có thể ghép với phản ứng phát năng. Ví dụ nguồn: tổng hợp G6P ghép thủy phân ATP có ΔG° khoảng −4 kcal/mol. Thoái hóa gồm phân giải đại phân tử, tạo chất trung gian và oxy hóa qua Krebs, chuỗi hô hấp.",
+      "source_ids": [
+        "HS-0033",
+        "HS-0034",
+        "HS-0035",
+        "HS-0036",
+        "HS-0037",
+        "HS-0038",
+        "HS-0062",
+        "HS-0063",
+        "HS-0064"
+      ]
+    },
+    {
+      "title": "Ổn định động và bilăng",
+      "content": "Các phân tử liên tục đổi mới; nửa đời sống khác nhau tùy chất và mô. Bilăng dương khi nhập lớn hơn thải, âm khi ngược lại.",
+      "source_ids": [
+        "HS-0039",
+        "HS-0040",
+        "HS-0041",
+        "HS-0065",
+        "HS-0066"
+      ]
+    },
+    {
+      "title": "Phương pháp nghiên cứu",
+      "content": "Nghiên cứu trên cơ thể, cơ quan tách rời, lát cắt mô và dịch chiết vô bào giúp xác định đường chuyển hóa. Nguồn nêu lát cắt Warburg dưới 0,4 mm và sucrose 0,25 M để đồng nhất mô.",
+      "source_ids": [
+        "HS-0042",
+        "HS-0043",
+        "HS-0044",
+        "HS-0045",
+        "HS-0046",
+        "HS-0067",
+        "HS-0068",
+        "HS-0069"
+      ]
+    }
+  ],
+  "flags": [
+    4,
+    22,
+    25,
+    29,
+    38,
+    54,
+    55,
+    68
+  ],
+  "gaps": [
+    "Phân biệt cân bằng nhiệt động và trạng thái ổn định",
+    "Cơ chế vận chuyển ruột hiện đại",
+    "Phương pháp đánh dấu đồng vị và phân tích chuyển hóa"
+  ]
+}
