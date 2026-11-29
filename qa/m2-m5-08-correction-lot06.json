@@ -1,0 +1,1151 @@
+{
+  "parent": "ed8f765301e51f3aff373c6eade7a06fe0339d34",
+  "status": "PARTIAL_BLOCK_RELEASE",
+  "patches": [
+    {
+      "id": "P-TRANS-R1",
+      "before": {
+        "id": "P-TRANS-R1",
+        "inputs": [
+          "G-7",
+          "G-15"
+        ],
+        "outputs": [
+          "G-5",
+          "G-17"
+        ],
+        "catalyst": "K-alt",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "AST source inspected; ALT editorial pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Ala": 1,
+            "KG": 1
+          },
+          "outputs": {
+            "Pyr": 1,
+            "Glu": 1
+          }
+        },
+        "note": "ALT; PLP; cytosol/mitochondrial isoforms"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-TRANS-R2",
+      "before": {
+        "id": "P-TRANS-R2",
+        "inputs": [
+          "G-18",
+          "G-15"
+        ],
+        "outputs": [
+          "G-14",
+          "G-17"
+        ],
+        "catalyst": "K-ast",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "AST source inspected; ALT editorial pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Asp": 1,
+            "KG": 1
+          },
+          "outputs": {
+            "OAA": 1,
+            "Glu": 1
+          }
+        },
+        "note": "AST; PLP; GOT1/GOT2"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-UREA-R1",
+      "before": {
+        "id": "P-UREA-R1",
+        "inputs": [
+          "K-nh4-",
+          "K-hco3-",
+          "G-32"
+        ],
+        "outputs": [
+          "G-141",
+          "K-adp",
+          "K-pi"
+        ],
+        "catalyst": "K-cps1",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "NH4": 1,
+            "HCO3": 1,
+            "ATP": 2
+          },
+          "outputs": {
+            "CP": 1,
+            "ADP": 2,
+            "Pi": 1,
+            "H": 2
+          }
+        },
+        "note": "CPS1 matrix; N-acetylglutamate activation"
+      },
+      "residual": {},
+      "source": "https://www.rhea-db.org/rhea/18029",
+      "evidenceScope": "visible participant roster only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-UREA-R2",
+      "before": {
+        "id": "P-UREA-R2",
+        "inputs": [
+          "G-141",
+          "K-ornithin"
+        ],
+        "outputs": [
+          "K-citrullin",
+          "K-pi"
+        ],
+        "catalyst": "K-otc",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "CP": 1,
+            "Orn": 1
+          },
+          "outputs": {
+            "Cit": 1,
+            "Pi": 1,
+            "H": 1
+          }
+        },
+        "note": "OTC matrix"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-UREA-R3",
+      "before": {
+        "id": "P-UREA-R3",
+        "inputs": [
+          "K-citrullin",
+          "G-18",
+          "G-32"
+        ],
+        "outputs": [
+          "K-argininosuccinat",
+          "K-amp",
+          "K-ppi"
+        ],
+        "catalyst": "K-argininosuccinate-synthetase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Cit": 1,
+            "Asp": 1,
+            "ATP": 1
+          },
+          "outputs": {
+            "AS": 1,
+            "AMP": 1,
+            "PPi": 1,
+            "H": 1
+          }
+        },
+        "note": "ASS1 cytosol"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-UREA-R4",
+      "before": {
+        "id": "P-UREA-R4",
+        "inputs": [
+          "K-argininosuccinat"
+        ],
+        "outputs": [
+          "K-arginin",
+          "K-fumarat"
+        ],
+        "catalyst": "K-argininosuccinate-lyase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "AS": 1
+          },
+          "outputs": {
+            "Arg": 1,
+            "Fum": 1
+          }
+        },
+        "note": "ASL cytosol"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-UREA-R5",
+      "before": {
+        "id": "P-UREA-R5",
+        "inputs": [
+          "K-arginin",
+          "K-h2o"
+        ],
+        "outputs": [
+          "G-19",
+          "K-ornithin"
+        ],
+        "catalyst": "K-arginase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced equation",
+        "source_status": "source inspected; qualitative pathway only"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Arg": 1,
+            "W": 1
+          },
+          "outputs": {
+            "Urea": 1,
+            "Orn": 1
+          }
+        },
+        "note": "ARG1 hepatic cytosol"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R1",
+      "before": {
+        "id": "P-HEME-R1",
+        "inputs": [
+          "K-glycin",
+          "G-16"
+        ],
+        "outputs": [
+          "G-121"
+        ],
+        "catalyst": "K-ala-synthase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "glycine + succinyl-CoA → ALA + CoA + CO2; PLP; ALAS1 heme feedback; ALAS2 iron regulation; matrix; x8"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R2",
+      "before": {
+        "id": "P-HEME-R2",
+        "inputs": [
+          "G-121"
+        ],
+        "outputs": [
+          "K-porphobilinogen"
+        ],
+        "catalyst": "K-ala-dehydratase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "2 ALA → PBG + 2 water; cytosol; x4"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R3",
+      "before": {
+        "id": "P-HEME-R3",
+        "inputs": [
+          "K-porphobilinogen"
+        ],
+        "outputs": [
+          "K-hydroxymethylbilane"
+        ],
+        "catalyst": "K-hydroxymethylbilane-synthase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "4 PBG + water → HMB + 4 ammonia; cytosol"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R4",
+      "before": {
+        "id": "P-HEME-R4",
+        "inputs": [
+          "K-hydroxymethylbilane"
+        ],
+        "outputs": [
+          "K-uroporphyrinogen-iii"
+        ],
+        "catalyst": "K-uroporphyrinogen-iii-synthase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "HMB → uroporphyrinogen III + water; cytosol"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R5",
+      "before": {
+        "id": "P-HEME-R5",
+        "inputs": [
+          "K-uroporphyrinogen-iii"
+        ],
+        "outputs": [
+          "K-coproporphyrinogen-iii"
+        ],
+        "catalyst": "K-uroporphyrinogen-decarboxylase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": null,
+        "note": "uroporphyrinogen III → coproporphyrinogen III + 4 CO2; cytosol"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R6",
+      "before": {
+        "id": "P-HEME-R6",
+        "inputs": [
+          "K-coproporphyrinogen-iii"
+        ],
+        "outputs": [
+          "K-protoporphyrinogen-ix"
+        ],
+        "catalyst": "K-coproporphyrinogen-oxidase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "coproporphyrinogen III + O2 → protoporphyrinogen IX + 2 CO2 + 2 water; mitochondrial intermembrane space"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R7",
+      "before": {
+        "id": "P-HEME-R7",
+        "inputs": [
+          "K-protoporphyrinogen-ix"
+        ],
+        "outputs": [
+          "K-protoporphyrin-ix"
+        ],
+        "catalyst": "K-protoporphyrinogen-oxidase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "protoporphyrinogen IX + 3 O2 → protoporphyrin IX + 3 H2O2; mitochondrial membrane"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEME-R8",
+      "before": {
+        "id": "P-HEME-R8",
+        "inputs": [
+          "K-protoporphyrin-ix",
+          "K-fe2-"
+        ],
+        "outputs": [
+          "G-20"
+        ],
+        "catalyst": "K-ferrochelatase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "protoporphyrin IX + Fe2+ → heme B + 2 H+; ferrochelatase matrix-facing; ion convention pending"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK537329/",
+      "evidenceScope": "sequence, selected cofactors and regulation only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEMDEG-R1",
+      "before": {
+        "id": "P-HEMDEG-R1",
+        "inputs": [
+          "G-21"
+        ],
+        "outputs": [
+          "G-20",
+          "K-globin"
+        ],
+        "catalyst": null,
+        "kind": "degradation_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "Hb disassembly and globin proteolysis; macrophage; not elementary"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "evidenceScope": "core products only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEMDEG-R2",
+      "before": {
+        "id": "P-HEMDEG-R2",
+        "inputs": [
+          "G-20"
+        ],
+        "outputs": [
+          "G-122",
+          "K-co",
+          "K-fe2-"
+        ],
+        "catalyst": "G-143",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "heme oxygenase: biliverdin IXalpha + CO + Fe2+; O2 and reducing equivalents required; exact coefficients pending"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "evidenceScope": "core products only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-HEMDEG-R3",
+      "before": {
+        "id": "P-HEMDEG-R3",
+        "inputs": [
+          "G-122",
+          "G-4"
+        ],
+        "outputs": [
+          "G-22",
+          "K-nadp-"
+        ],
+        "catalyst": "K-biliverdin-reductase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "biliverdin + NADPH → bilirubin + NADP+; proton convention pending"
+      },
+      "residual": null,
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+      "evidenceScope": "core products only",
+      "status": "candidate"
+    },
+    {
+      "id": "P-BIL-R1",
+      "before": {
+        "id": "P-BIL-R1",
+        "inputs": [
+          "G-22",
+          "K-albumin"
+        ],
+        "outputs": [
+          "G-22"
+        ],
+        "catalyst": null,
+        "kind": "albumin_transport",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "albumin reversible noncovalent binding; plasma transport; separate complex identity"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-BIL-R2",
+      "before": {
+        "id": "P-BIL-R2",
+        "inputs": [
+          "G-22",
+          "K-udp-glucuronat"
+        ],
+        "outputs": [
+          "G-130"
+        ],
+        "catalyst": "G-129",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "UGT1A1 ER; sequential mono- and diglucuronide, UDP released each step"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-BIL-R3",
+      "before": {
+        "id": "P-BIL-R3",
+        "inputs": [
+          "G-130"
+        ],
+        "outputs": [
+          "G-130"
+        ],
+        "catalyst": "K-mrp2",
+        "kind": "biliary_transport",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "MRP2 canalicular ATP-dependent export; separate compartments"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-ENTERO-R1",
+      "before": {
+        "id": "P-ENTERO-R1",
+        "inputs": [
+          "G-130"
+        ],
+        "outputs": [
+          "K-urobilinogen"
+        ],
+        "catalyst": null,
+        "kind": "microbial_deconjugation_reduction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK470290/",
+        "source_status": "specific mechanism supported by inspected text"
+      },
+      "after": {
+        "equation": null,
+        "note": "microbial deconjugation and reduction; split stages"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-ENTERO-R2",
+      "before": {
+        "id": "P-ENTERO-R2",
+        "inputs": [
+          "K-urobilinogen"
+        ],
+        "outputs": [
+          "K-stercobilin"
+        ],
+        "catalyst": null,
+        "kind": "fecal_product_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": null,
+        "note": "fecal stercobilin formation; oxidation summary"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-ENTERO-R3",
+      "before": {
+        "id": "P-ENTERO-R3",
+        "inputs": [
+          "K-urobilinogen"
+        ],
+        "outputs": [
+          "K-urobilinogen"
+        ],
+        "catalyst": null,
+        "kind": "portal_reabsorption",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": null,
+        "note": "portal reabsorption and hepatic re-excretion; transport"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-ENTERO-R4",
+      "before": {
+        "id": "P-ENTERO-R4",
+        "inputs": [
+          "K-urobilinogen"
+        ],
+        "outputs": [
+          "K-urobilin"
+        ],
+        "catalyst": null,
+        "kind": "urinary_product_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": null,
+        "note": "renal excretion and oxidation to urobilin; split transport and chemistry"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-AA-R1",
+      "before": {
+        "id": "P-AA-R1",
+        "inputs": [
+          "K-phenylalanin"
+        ],
+        "outputs": [
+          "K-tyrosin"
+        ],
+        "catalyst": "K-phenylalanine-hydroxylase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": null,
+        "note": "phenylalanine + BH4 + O2 → tyrosine + 4a-hydroxy-BH4; regeneration separate"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-AA-R2",
+      "before": {
+        "id": "P-AA-R2",
+        "inputs": [
+          "G-17"
+        ],
+        "outputs": [
+          "G-15",
+          "K-nh4-"
+        ],
+        "catalyst": "K-glutamate-dehydrogenase",
+        "kind": "reaction",
+        "direction": "reversible",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Glu": 1,
+            "NAD": 1,
+            "W": 1
+          },
+          "outputs": {
+            "KG": 1,
+            "NH4": 1,
+            "NADH": 1,
+            "H": 1
+          }
+        },
+        "note": "GDH matrix; NAD or NADP context"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-AA-R3",
+      "before": {
+        "id": "P-AA-R3",
+        "inputs": [
+          "G-17",
+          "K-nh4-",
+          "G-32"
+        ],
+        "outputs": [
+          "G-123"
+        ],
+        "catalyst": "K-glutamine-synthetase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Glu": 1,
+            "NH4": 1,
+            "ATP": 1
+          },
+          "outputs": {
+            "Gln": 1,
+            "ADP": 1,
+            "Pi": 1,
+            "H": 1
+          }
+        },
+        "note": "glutamine synthetase cytosol"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-AA-R4",
+      "before": {
+        "id": "P-AA-R4",
+        "inputs": [
+          "G-123"
+        ],
+        "outputs": [
+          "G-17",
+          "K-nh4-"
+        ],
+        "catalyst": "K-glutaminase",
+        "kind": "reaction",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": {
+          "inputs": {
+            "Gln": 1,
+            "W": 1
+          },
+          "outputs": {
+            "Glu": 1,
+            "NH4": 1
+          }
+        },
+        "note": "glutaminase mitochondrial"
+      },
+      "residual": {},
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    },
+    {
+      "id": "P-AA-R5",
+      "before": {
+        "id": "P-AA-R5",
+        "inputs": [
+          "K-tryptophan"
+        ],
+        "outputs": [
+          "K-serotonin"
+        ],
+        "catalyst": null,
+        "kind": "multistep_summary",
+        "direction": "forward",
+        "representation": "qualitative; not balanced",
+        "source": null,
+        "source_status": "editorial; independent verification pending"
+      },
+      "after": {
+        "equation": null,
+        "note": "tryptophan hydroxylase BH4/O2 then aromatic amino acid decarboxylase PLP; 5-HTP intermediate"
+      },
+      "residual": null,
+      "source": null,
+      "evidenceScope": "pending",
+      "status": "candidate"
+    }
+  ],
+  "formulaRoster": {
+    "Ala": [
+      "C3H7NO2",
+      0
+    ],
+    "KG": [
+      "C5H4O5",
+      -2
+    ],
+    "Pyr": [
+      "C3H3O3",
+      -1
+    ],
+    "Glu": [
+      "C5H8NO4",
+      -1
+    ],
+    "Asp": [
+      "C4H6NO4",
+      -1
+    ],
+    "OAA": [
+      "C4H2O5",
+      -2
+    ],
+    "NH4": [
+      "NH4",
+      1
+    ],
+    "HCO3": [
+      "CHO3",
+      -1
+    ],
+    "ATP": [
+      "C10H12N5O13P3",
+      -4
+    ],
+    "ADP": [
+      "C10H12N5O10P2",
+      -3
+    ],
+    "Pi": [
+      "HO4P",
+      -2
+    ],
+    "CP": [
+      "CH2NO5P",
+      -2
+    ],
+    "H": [
+      "H",
+      1
+    ],
+    "W": [
+      "H2O",
+      0
+    ],
+    "Orn": [
+      "C5H13N2O2",
+      1
+    ],
+    "Cit": [
+      "C6H13N3O3",
+      0
+    ],
+    "AMP": [
+      "C10H12N5O7P",
+      -2
+    ],
+    "PPi": [
+      "HP2O7",
+      -3
+    ],
+    "AS": [
+      "C10H17N4O6",
+      -1
+    ],
+    "Arg": [
+      "C6H15N4O2",
+      1
+    ],
+    "Fum": [
+      "C4H2O4",
+      -2
+    ],
+    "Urea": [
+      "CH4N2O",
+      0
+    ],
+    "Gln": [
+      "C5H10N2O3",
+      0
+    ],
+    "NAD": [
+      "C21H26N7O14P2",
+      -1
+    ],
+    "NADH": [
+      "C21H27N7O14P2",
+      -2
+    ]
+  },
+  "verifiedFormulaSubset": [
+    "ATP",
+    "ADP",
+    "Pi",
+    "CP",
+    "H"
+  ],
+  "verifiedFormulaSource": "https://www.rhea-db.org/rhea/18029",
+  "tests": {
+    "unique": 30,
+    "missingBefore": 0,
+    "residuals": [
+      [
+        "P-TRANS-R1",
+        {}
+      ],
+      [
+        "P-TRANS-R2",
+        {}
+      ],
+      [
+        "P-UREA-R1",
+        {}
+      ],
+      [
+        "P-UREA-R2",
+        {}
+      ],
+      [
+        "P-UREA-R3",
+        {}
+      ],
+      [
+        "P-UREA-R4",
+        {}
+      ],
+      [
+        "P-UREA-R5",
+        {}
+      ],
+      [
+        "P-HEME-R1",
+        null
+      ],
+      [
+        "P-HEME-R2",
+        null
+      ],
+      [
+        "P-HEME-R3",
+        null
+      ],
+      [
+        "P-HEME-R4",
+        null
+      ],
+      [
+        "P-HEME-R5",
+        null
+      ],
+      [
+        "P-HEME-R6",
+        null
+      ],
+      [
+        "P-HEME-R7",
+        null
+      ],
+      [
+        "P-HEME-R8",
+        null
+      ],
+      [
+        "P-HEMDEG-R1",
+        null
+      ],
+      [
+        "P-HEMDEG-R2",
+        null
+      ],
+      [
+        "P-HEMDEG-R3",
+        null
+      ],
+      [
+        "P-BIL-R1",
+        null
+      ],
+      [
+        "P-BIL-R2",
+        null
+      ],
+      [
+        "P-BIL-R3",
+        null
+      ],
+      [
+        "P-ENTERO-R1",
+        null
+      ],
+      [
+        "P-ENTERO-R2",
+        null
+      ],
+      [
+        "P-ENTERO-R3",
+        null
+      ],
+      [
+        "P-ENTERO-R4",
+        null
+      ],
+      [
+        "P-AA-R1",
+        null
+      ],
+      [
+        "P-AA-R2",
+        {}
+      ],
+      [
+        "P-AA-R3",
+        {}
+      ],
+      [
+        "P-AA-R4",
+        {}
+      ],
+      [
+        "P-AA-R5",
+        null
+      ]
+    ],
+    "balanced": 10
+  },
+  "priorBacklog": "unchanged; no independent revalidation",
+  "closedBacklog": [],
+  "limitations": "direct ChEBI pages not retrieved; remaining formula roster editorial; no full pathway balance; no graph changes; nonstructured equations pending"
+}
