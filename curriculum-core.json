@@ -4,7 +4,7 @@
     "units": [
       {
         "title": "Đơn vị cấu tạo",
-        "content": "Monosacarid là đường đơn, phân theo nhóm aldehyd hoặc keton và số carbon. Glucose, galactose là aldohexose; fructose là ketohexose. Đồng phân D/L dựa trên cấu hình carbon bất đối xa carbonyl nhất; α/β khác cấu hình carbon anomer.\nBổ sung từ OpenStax Biology 2e: Glucose là aldohexose C₆H₁₂O₆; tồn tại dạng mạch hở và dạng vòng, với hai anomer α và β. Liên kết glycosid nối các gốc đường; cấu hình α/β ảnh hưởng cấu trúc polymer.\nNguồn: https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+        "content": "Monosacarid là đường đơn, phân theo nhóm aldehyd hoặc keton và số carbon. Glucose, galactose là aldohexose; fructose là ketohexose. Đồng phân D/L dựa trên cấu hình carbon bất đối xa carbonyl nhất; α/β khác cấu hình carbon anomer.\nBổ sung từ OpenStax Biology 2e: Glucose là aldohexose C₆H₁₂O₆; tồn tại dạng mạch hở và dạng vòng, với hai anomer α và β. Liên kết glycosid nối các gốc đường; cấu hình α/β ảnh hưởng cấu trúc polymer.\nNguồn: https://openstax.org/books/biology-2e/pages/3-2-carbohydrates\nBổ sung kiểm định OpenStax: Glucose và galactose là aldose; fructose là ketose. Glucose và galactose khác cấu hình C4. Khi D-glucose đóng vòng, C1 trở thành carbon anomer; α và β khác cấu hình tại C1.\nNguồn: https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
         "objectives": [
           1,
           2
@@ -53,7 +53,7 @@
       },
       {
         "title": "Acid béo",
-        "content": "Acid béo bão hòa không có nối đôi; nối đôi cis thường làm giảm nhiệt độ nóng chảy. Linoleic và α-linolenic là acid béo thiết yếu.",
+        "content": "Acid béo bão hòa không có nối đôi; nối đôi cis thường làm giảm nhiệt độ nóng chảy. Linoleic và α-linolenic là acid béo thiết yếu.\nBổ sung kiểm định OpenStax: Acid béo có nhóm carboxyl và chuỗi hydrocarbon. Nối đôi cis làm cong chuỗi, giảm khả năng xếp sít; nhiệt độ nóng chảy còn phụ thuộc chiều dài chuỗi.\nNguồn: https://openstax.org/books/biology-2e/pages/3-3-lipids",
         "objectives": [
           2,
           3
@@ -79,7 +79,7 @@
     "units": [
       {
         "title": "Acid amin",
-        "content": "Acid amin protein thường có nhóm amino, carboxyl và chuỗi bên trên carbon α. Phân nhóm theo tính phân cực và điện tích. Tại pI điện tích trung bình bằng không; pH thấp hơn pI làm điện tích dương hơn.",
+        "content": "Acid amin protein thường có nhóm amino, carboxyl và chuỗi bên trên carbon α. Phân nhóm theo tính phân cực và điện tích. Tại pI điện tích trung bình bằng không; pH thấp hơn pI làm điện tích dương hơn.\nBổ sung kiểm định OpenStax: Nhóm R quyết định tính phân cực và điện tích acid amin. Glycine có R là H; proline có mạch bên nối với nitơ amino. Protein có cấu trúc và chức năng phụ thuộc trình tự acid amin.\nNguồn: https://openstax.org/books/biology-2e/pages/3-4-proteins",
         "objectives": [
           1,
           2,
@@ -126,7 +126,7 @@
       },
       {
         "title": "ADN và ARN",
-        "content": "ADN hai mạch đối song song, A–T và G–C bắt cặp; ARN thường một mạch, dùng U thay T. mARN mang mã, tARN mang acid amin, rARN tham gia xúc tác và cấu trúc ribosome.",
+        "content": "ADN hai mạch đối song song, A–T và G–C bắt cặp; ARN thường một mạch, dùng U thay T. mARN mang mã, tARN mang acid amin, rARN tham gia xúc tác và cấu trúc ribosome.\nBổ sung kiểm định OpenStax: ADN chứa deoxyribose (2′-H), ARN chứa ribose (2′-OH). Hai mạch ADN đối song song, A–T và G–C bổ sung. Phosphate nối C3′ và C5′ giữa các đường.\nNguồn: https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
         "objectives": [
           2,
           3,
