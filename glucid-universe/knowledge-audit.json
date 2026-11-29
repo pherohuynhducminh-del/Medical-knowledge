@@ -281,7 +281,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -292,7 +297,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -303,7 +313,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -323,7 +338,12 @@
               "node": "gng-n14"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -349,7 +369,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oligo",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -365,7 +390,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oligo",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -381,7 +411,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oligo",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -397,7 +432,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-oligo",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -472,7 +512,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dl",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -483,7 +528,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dl",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -494,7 +544,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dl",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -505,7 +560,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-dl",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -526,7 +586,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-count",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -537,7 +602,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-count",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -548,7 +618,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-count",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -559,7 +634,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-count",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -580,7 +660,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-anomer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -591,7 +676,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-anomer",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -602,7 +692,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-anomer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -634,7 +729,12 @@
               "node": "tca-n3"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-anomer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -655,7 +755,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -666,7 +771,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -677,7 +787,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -688,7 +803,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -714,7 +834,12 @@
               "node": "cl-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -730,7 +855,12 @@
               "node": "cl-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -746,7 +876,12 @@
               "node": "cl-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -762,7 +897,12 @@
               "node": "cl-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -1845,7 +1985,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -1856,7 +2001,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -1867,7 +2017,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -1878,7 +2033,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -2550,7 +2710,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-elements",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -2561,7 +2726,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-elements",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -2577,7 +2747,12 @@
               "node": "cl-n4"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-elements",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -2588,7 +2763,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-elements",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -2609,7 +2789,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-poly",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -2625,7 +2810,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-poly",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -2641,7 +2831,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-poly",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -2657,7 +2852,12 @@
               "node": "cl-n2"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-poly",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -2815,7 +3015,12 @@
               "node": "st-n11"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-ring",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -2826,7 +3031,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-ring",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -2837,7 +3047,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-ring",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -2848,7 +3063,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-ring",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -3238,7 +3458,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-soluble",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -3249,7 +3474,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-soluble",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -3260,7 +3490,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-soluble",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -3271,7 +3506,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-soluble",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -4222,7 +4462,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -4233,7 +4478,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -4244,7 +4494,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -4255,7 +4510,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -4461,7 +4721,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c5",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -4472,7 +4737,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c5",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -4483,7 +4753,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c5",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -4494,7 +4769,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c5",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -5174,7 +5454,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c2",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -5185,7 +5470,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c2",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -5196,7 +5486,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c2",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -5207,7 +5502,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-c2",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -11169,7 +11469,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -11180,7 +11485,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -11191,7 +11501,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -11202,7 +11517,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-epimer",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -11450,7 +11770,12 @@
               "node": "cl-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -11466,7 +11791,12 @@
               "node": "cl-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -11482,7 +11812,12 @@
               "node": "cl-n8"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -11498,7 +11833,12 @@
               "node": "cl-n7"
             }
           ],
-          "review": "candidate mapping; semantic review pending"
+          "review": "candidate mapping; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-pentose",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -11573,7 +11913,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -11584,7 +11929,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -11595,7 +11945,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -11606,7 +11961,12 @@
             "group": "st"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-equil",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -11627,7 +11987,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 1,
@@ -11638,7 +12003,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 2,
@@ -11649,7 +12019,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "source-key comparison",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         },
         {
           "index": 3,
@@ -11660,7 +12035,12 @@
             "group": "cl"
           },
           "candidateTargets": [],
-          "review": "unmapped; semantic review pending"
+          "review": "unmapped; semantic review pending",
+          "semanticContext": {
+            "conceptId": "CHEM-mono",
+            "relation": "contrast with concept; not globally false",
+            "note": "Concept-level comparison, not an exact diagram node or individual truth verdict."
+          }
         }
       ]
     },
@@ -13309,5 +13689,132 @@
       ],
       "note": "Glucose reduction yields sorbitol; fructose reduction can yield sorbitol and mannitol."
     }
-  ]
+  ],
+  "conceptReviews": [
+    {
+      "id": "CHEM-mono",
+      "statement": "Monosacarid là polyhydroxy aldehyd hoặc ceton; không thủy phân thành glucid đơn giản hơn. Purin/pyrimidin là base nucleic, este acid béo thuộc lipid, chuỗi peptide thuộc protein.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external point verification pending"
+    },
+    {
+      "id": "CHEM-oligo",
+      "statement": "Theo giáo trình nguồn: oligosacarid gồm 2–10 đơn vị; giới hạn phân loại có thể khác giữa tài liệu.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external point verification pending"
+    },
+    {
+      "id": "CHEM-dl",
+      "statement": "D/L dựa vào OH ở tâm bất đối xa carbonyl nhất trong Fischer: phải là D, trái là L; không tương đương chiều quay cực.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-count",
+      "statement": "Glyceraldehyd có một tâm bất đối nên có hai cấu hình; 2^n là số tối đa khi không có đối xứng làm giảm số dạng.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-anomer",
+      "statement": "Đóng vòng tạo hemiacetal hoặc hemiketal, carbon carbonyl trở thành carbon anomer; α/β khác cấu hình tại đó, không phải D/L hoặc dấu quay cực.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-epimer",
+      "statement": "D-galactose khác D-glucose tại C4; D-mannose tại C2, D-allose tại C3; α/β-glucose khác tại C1.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-pentose",
+      "statement": "Pentose có 5 carbon, hexose có 6; aldose mang aldehyd, ketose mang ceton ở dạng mạch hở.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-equil",
+      "statement": "Glucose trong nước cân bằng giữa dạng vòng α, β và lượng nhỏ mạch hở; không chỉ một dạng vòng.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-elements",
+      "statement": "Glucid thông thường gồm C,H,O; dẫn xuất có thể mang N,S hoặc nguyên tố khác.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external point verification pending"
+    },
+    {
+      "id": "CHEM-poly",
+      "statement": "Homopolysacarid gồm một loại đơn vị monosacarid lặp lại; heteropolysacarid gồm nhiều loại. Disacarid có hai đơn vị.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external point verification pending"
+    },
+    {
+      "id": "CHEM-ring",
+      "statement": "Dạng vòng giải thích sự xuất hiện anomer và cân bằng dạng mạch hở; phản ứng với methanol có thể tạo glycosid khác cấu hình.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-soluble",
+      "statement": "Monosacarid thông thường tan tốt trong nước do nhiều nhóm OH, không ưu tiên dung môi không phân cực.",
+      "sources": [],
+      "status": "source explanation plus model synthesis; external point verification pending"
+    },
+    {
+      "id": "CHEM-c5",
+      "statement": "OH ở C5 glucose cộng nội phân tử vào carbonyl C1 tạo vòng pyranose sáu cạnh. OH C4 có thể tạo vòng furanose năm cạnh, không phải pyranose.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    },
+    {
+      "id": "CHEM-c2",
+      "statement": "Carbon anomer của fructose là C2 do carbonyl dạng mạch hở ở C2.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK579981/",
+        "https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+        "https://kpu.pressbooks.pub/organicchemistry2/chapter/9-1-classification-and-configurations-of-carbohydrates-and-monosaccharides/"
+      ],
+      "status": "external reference consulted"
+    }
+  ],
+  "semanticProgress": {
+    "contextualized": 76,
+    "previouslyUnmappedContextualized": 57,
+    "exactGraphMappingsAdded": 0
+  }
 }
