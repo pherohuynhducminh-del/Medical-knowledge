@@ -46,3 +46,9 @@
 - Đã chạy kiểm tra cú pháp JavaScript và chạy DOM trên Node/jsdom cho mở trang, 14 bộ chọn bài, phân trang, luyện theo phương pháp, bảng phương án, lưu tiến độ, phạm vi luyện sơ đồ, bật/tắt nhánh, chạy/dừng/đổi chiều và đường quay lại từ Atlas.
 - Kết quả tính từ tính năng mới: 381 câu ngân hàng và 135 câu lượng giá có đích sơ đồ. Trong đó 19 câu ngân hàng và 2 câu lượng giá khớp bước theo câu chữ. Atlas cung cấp tuyến vị trí cho 20 mã quá trình. Các liên kết này kế thừa kho nguồn và chưa được xác minh từng câu.
 - Chưa nghiệm thu Safari trên iPhone/iPad thật. Không mở lại việc đối chiếu khóa, phản ứng hoặc khoa học của dữ liệu cũ.
+
+## Mốc 6 · Ghi nhớ và tiến độ
+- Đưa tiến độ toàn bộ, từng bài và nhóm Ghi nhớ về cùng khu vực. Đếm theo mã câu trong ngân hàng 980. Kết quả mới chỉ có đúng và sai. Tiến độ cũ đúng do đoán chuyển thành đúng; bản ghi cũ thiếu kết quả vẫn tính đã làm và cập nhật sau lần trả lời tiếp theo.
+- Nhóm Ghi nhớ có dấu đỏ, mở khung riêng, hiện A–D ngay, có tiếp tục và luyện lại. Đóng khung quay về vị trí trước khi mở. Bổ sung nhóm Ghi nhớ cho Bài 5 và Bài 10, lần lượt 11 và 12 câu theo phân tuyến hiện tại.
+- Đã kiểm thử DOM cho 14 bài, phạm vi 70 câu mỗi bài, mở/đóng Ghi nhớ, A–D, lưu đúng/sai, chuyển câu và chuyển trạng thái cũ. Nhãn phương pháp được gợi ý từ câu chữ và nhóm hiện có.
+- Tiến độ đang lưu trên thiết bị. Đồng bộ Google cần dự án Firebase có Authentication và Firestore đã cấu hình cho trang hiện hành.
