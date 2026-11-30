@@ -36,6 +36,17 @@
     'heme:bile:0': { process:'heme-joint', lane:2, step:4 },
     'heme:bile:1': { questions:['HS-0861'], lane:2, step:1 }
   };
+  const clinicalByStep = {
+    'integrated:nadph:0': ['G6PD','ppp','Thiếu G6PD'],
+    'glucid:gng:1': ['GSD-I','gng-joint','Von Gierke và hệ glucose-6-phosphatase'],
+    'lipid:ket:0': ['ketone','acetyl-joint','Tăng thể ceton và nhiễm toan ceton'],
+    'lipid:vldl:0': ['steatosis','lip-org','Xuất triglycerid qua VLDL và gan nhiễm mỡ'],
+    'protid:urea:0': ['ammonia','urea-joint','Tăng amoniac trong rối loạn chu trình urê'],
+    'nucleic:pur:1': ['gout','purine-joint','Urat và gout'],
+    'heme:old:1': ['hemolysis','jaundice-study','Vàng da trước gan'],
+    'heme:bile:0': ['gilbert','jaundice-study','Giảm liên hợp bilirubin trong Gilbert'],
+    'heme:bile:1': ['obstruction','jaundice-study','Vàng da sau gan do tắc mật']
+  };
   const selectedLessons = new Set((params.get('lessons') || '').split(',').map(Number).filter(n => n >= 1 && n <= 14));
   const trail = [];
   const pathKey = () => current.id + ':' + activeRoute[0] + ':' + activeStep;
@@ -325,6 +336,9 @@
       }
     }
     back.hidden = trail.length === 0;
+    for (const {route, index, line} of entries) {
+      line.setAttribute('stroke-width',route === activeRoute && index === activeStep ? 6 : 3);
+    }
     const url = new URL(location.href);
     url.searchParams.set('network',current.id);
     url.searchParams.set('routes',[...enabled].join(','));
@@ -345,8 +359,20 @@
     const path=routeSteps(activeRoute);
     const [from,to,label,note]=path[activeStep];
     add(cursor,'h3',current.nodes[from][2]+' → '+current.nodes[to][2]);
-    add(cursor,'p',activeRoute[1]+' · Chặng '+(activeStep+1)+'/'+path.length+' · '+label);
-    add(cursor,'p',note);
+    add(cursor,'p',activeRoute[1]+' · Chặng '+(activeStep+1)+'/'+path.length);
+    const recall = add(cursor,'details');
+    add(recall,'summary','Tự nhớ cơ chế rồi mở lời giải');
+    const stages = add(recall,'div');
+    add(stages,'p',label);
+    add(stages,'p',note);
+    const clinical = clinicalByStep[pathKey()];
+    if (clinical) {
+      const [id, process, title] = clinical;
+      add(related,'h3','Liên hệ bệnh lý tại chặng');
+      add(related,'a',title).href = 'knowledge.html?' + new URLSearchParams({
+        process, clinical:id
+      }) + '#so-do-qua-trinh';
+    }
     for (const [mapId, nodeId, title] of transitions[current.id + ':' + (activeNode || to)] || []) {
       button(related,title,()=>{
         trail.push({map:current.id,route:activeRoute[0],step:activeStep,node:activeNode,
