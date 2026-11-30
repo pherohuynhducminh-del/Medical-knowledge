@@ -1814,9 +1814,10 @@ const jointProcesses = [
 ];
 function processFromGroup(group) {
   const steps = group.steps?.length ? group.steps.map(step => ({
-    from: step.in, to: step.out, label: step.enzyme, direction: step.direction, regulation: step.regulation
+    from: step.in, to: step.out, label: step.enzyme, direction: step.direction,
+    regulation: step.regulation, source: step.source
   })) : group.flow.map(([from, to, label, direction]) => ({ from, to, label, direction }));
-  return { id: group.id, name: group.name, groups: [group.id], lanes: [steps] };
+  return { id: group.id, name: group.name, groups: [group.id], lanes: [steps], net: group.net };
 }
 
 const clinicalCases = [
@@ -2646,6 +2647,23 @@ function methodsFor(row, route) {
   return matches;
 }
 
+function showChoiceComparison(panel, row) {
+  const comparison = add(panel, 'details', '');
+  add(comparison, 'summary', 'Đối chiếu từng phương án với khóa và giải thích nguồn');
+  const wrap = add(comparison, 'div', '');
+  wrap.className = 'bank-table-wrap';
+  const table = add(wrap, 'table', '');
+  const headings = add(add(table, 'thead', ''), 'tr', '');
+  for (const name of ['Phương án', 'Khóa nguồn', 'Ghi chú']) add(headings, 'th', name).scope = 'col';
+  const body = add(table, 'tbody', '');
+  row.options.forEach((choice, index) => {
+    const line = add(body, 'tr', '');
+    add(line, 'th', String.fromCharCode(65 + index) + '. ' + choice.text).scope = 'row';
+    add(line, 'td', choice.sourceCorrect ? 'Được chọn' : '—');
+    add(line, 'td', [choice.reviewNote, choice.concept].filter(Boolean).join(' · ') || '—');
+  });
+}
+
 function createBankStudy() {
   const storageKey = 'biochemistry-universe.bank-progress.v1';
   const bank = D.rows.filter(row => row.id.startsWith('HS-'))
@@ -2818,6 +2836,10 @@ function createBankStudy() {
     const methods = add(card, 'details', '');
     add(methods, 'summary', 'Cách tự học câu này');
     for (const [name, , cue] of methodsByQuestion.get(row.id)) add(methods, 'p', name + ' · ' + cue);
+    if (route.id === 'recall') {
+      add(methods, 'p', 'Chủ đề tự nhớ · ' + groups.get(row.group).name);
+      if (row.objectives.length) add(methods, 'p', objectives.get(row.objectives[0])?.label || '');
+    }
     const studyMap = mapForQuestion.get(row.id);
     if (studyMap) {
       const diagram = add(card, 'button', 'Xem sơ đồ rồi quay lại câu này');
@@ -2856,6 +2878,7 @@ function createBankStudy() {
         add(feedback, 'p', correct ? (guess.checked ? 'Đúng khóa nguồn · đã đánh dấu để ôn.' : 'Đúng theo khóa nguồn.')
           : 'Lệch khóa nguồn · đã đánh dấu để ôn.');
         if (row.explanation) add(feedback, 'p', row.explanation);
+        if (route.id === 'compare') showChoiceComparison(feedback, row);
         clinicalCaseLinks(feedback, row.id);
         const map = mapForQuestion.get(row.id);
         if (map) {
@@ -3394,6 +3417,10 @@ function buildProcessViewer() {
     add(detail, 'p', (step.label || 'Chưa có diễn giải bước này') +
       ' · Bước ' + (stepIndex + 1) + '/' + current.lanes[laneIndex].length);
     if (step.regulation) add(detail, 'p', step.regulation);
+    if (current.net) add(detail, 'p', 'Phương trình tổng · ' + current.net);
+    if (step.source && typeof step.source === 'string' && step.source.startsWith('https://')) {
+      link(detail, 'Nguồn của bước', step.source);
+    }
     renderStepMotion(motion, current.id, laneIndex, stepIndex, step);
     continuation.replaceChildren();
     const direct = preciseProcessLinks[current.id + ':' + laneIndex + ':' + stepIndex] || [];

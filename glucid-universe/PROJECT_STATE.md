@@ -27,3 +27,7 @@
 - Kế thừa e395707. Dùng chung danh mục sơ đồ và chỉ mục câu theo nhóm cho trình xem, từng bài và phiên luyện.
 - Chín nhãn phương pháp đã có nút luyện theo từng bài. Nhãn gợi ý dựa trên câu chữ và tuyến học. Tiến độ vẫn dùng mã câu và ba tuyến chính.
 - Nút luyện từ sơ đồ giới hạn phiên vào các nhóm của sơ đồ.
+
+## Mốc 2 · Biểu diễn theo cách học
+- Phiên so sánh có bảng đối chiếu từng phương án sau khi trả lời, dùng khóa và diễn giải nguồn. Phiên tự nhớ giữ phương án ẩn lúc đầu và có gợi ý chủ đề/mục tiêu.
+- Trình xem bước hiển thị phương trình tổng và nguồn bước ở những sơ đồ nhóm đã có dữ liệu tương ứng. Giữ cơ chế animation và điều khiển nhánh.
