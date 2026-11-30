@@ -4929,26 +4929,25 @@ function createLessonStudy() {
 
     const classification = add(panel, 'section', '');
     classification.id = 'phan-loai-cau-hoi';
-    add(classification, 'h3', 'Phân loại câu hỏi của bài');
+    panel.prepend(classification);
     const lessonProgress = add(classification, 'div', '');
     lessonProgress.className = 'study-progress';
     const progressLocation = add(lessonProgress, 'small', '');
     const lessonLine = add(lessonProgress, 'p', '');
-    const progressDetails = add(lessonProgress, 'details', '');
-    add(progressDetails, 'summary', 'Chi tiết tiến độ');
-    const totalLine = add(progressDetails, 'p', '');
-    const resultsLine = add(progressDetails, 'p', '');
     const memoryGroup = add(classification, 'section', '');
     memoryGroup.className = 'memory-study';
     const memoryTitle = add(memoryGroup, 'h3', '');
     const memory = bankStudy.lessonMethods(lesson.lesson).find(([method]) => method[0] === 'Ghi nhớ')[1];
     const memoryActions = add(memoryGroup, 'div', '');
     memoryActions.className = 'memory-actions';
-    const resume = add(memoryActions, 'button', 'Bắt đầu');
-    const replay = add(memoryActions, 'button', 'Luyện lại');
+    const resume = add(memoryActions, 'button', 'Học ngay');
+    const pickerDetails = add(classification, 'details', '');
+    add(pickerDetails, 'summary', 'Tùy chọn học');
+    const totalLine = add(pickerDetails, 'p', '');
+    const resultsLine = add(pickerDetails, 'p', '');
+    const replay = add(pickerDetails, 'button', 'Luyện lại Ghi nhớ');
     replay.onclick = () => bankStudy.fromMethod(lesson.lesson, 'Ghi nhớ', 'all');
-    const pickerDetails = add(memoryGroup, 'details', '');
-    add(pickerDetails, 'summary', 'Chọn câu');
+    add(pickerDetails, 'h4', 'Chọn câu Ghi nhớ');
     const memoryList = add(pickerDetails, 'div', '');
     memoryList.className = 'memory-grid';
     const shortcuts = new Map();
@@ -4985,14 +4984,14 @@ function createLessonStudy() {
       lessonLine.textContent = 'Bài ' + lesson.lesson + ' · ' + done + '/' + lessonBank.length + ' đã làm · ' + percent + '%';
       const memoryDone = bankStudy.counts(memory).done;
       memoryTitle.textContent = 'Ghi nhớ · ' + memoryDone + '/' + memory.length;
-      resume.textContent = memoryDone === memory.length ? 'Luyện lại' : memoryDone ? 'Tiếp tục' : 'Bắt đầu';
+      resume.textContent = memoryDone === memory.length ? 'Luyện lại' : memoryDone ? 'Tiếp tục' : 'Học ngay';
       resume.onclick = () => bankStudy.fromMethod(lesson.lesson, 'Ghi nhớ', memoryDone === memory.length ? 'all' : 'new');
       replay.hidden = !memoryDone || memoryDone === memory.length;
       updateShortcuts();
     };
     bankStudy.onProgress(refresh);
     refresh();
-    const practice = add(classification, 'details', '');
+    const practice = add(pickerDetails, 'details', '');
     add(practice, 'summary', 'Luyện theo sơ đồ, so sánh và tuyến chính');
     for (const route of bankStudy.lessonRoutes(lesson.lesson)) {
       const details = add(practice, 'details', '');
@@ -5020,7 +5019,7 @@ function createLessonStudy() {
       }
     }
     const suggested = bankStudy.lessonMethods(lesson.lesson);
-    const supplementary = add(classification, 'details', '');
+    const supplementary = add(pickerDetails, 'details', '');
     add(supplementary, 'summary', 'Gợi ý phương pháp học chi tiết');
     add(supplementary, 'p', 'Nhãn gợi ý tự động từ câu hỏi và tuyến học hiện có, chưa kiểm định từng câu. Một câu có thể xuất hiện ở nhiều nhóm; không cộng các nhóm để tính tiến độ.');
     for (const [[name, , cue], rows] of suggested) {
@@ -5039,7 +5038,7 @@ function createLessonStudy() {
           '?' + new URLSearchParams({lesson: lesson.lesson, q: row.id}) + '#study-filters');
       });
     }
-    const mistakes = add(classification, 'button', 'Luyện câu sai trong bài');
+    const mistakes = add(pickerDetails, 'button', 'Luyện câu sai trong bài');
     mistakes.onclick = () => bankStudy.reviewLesson(lesson.lesson);
   }
 
