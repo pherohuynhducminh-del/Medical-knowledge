@@ -1,0 +1,24 @@
+# Biochemistry Universe — trạng thái dự án
+
+- Mốc mã nguồn kiểm tra: 3c236818222e0172e2070c74b07fd434a1cc7677.
+- Tệp chính: glucid-universe/knowledge.html (blob 2fcabf30a9ca22418617e3092ca4a421df034fe9).
+- Ngày kiểm tra: 2026-11-30.
+
+## Đã xác minh từ dữ liệu nhúng
+- 980 câu HS, 980 ID duy nhất, 14 bài; số câu theo bài (theo quy tắc questionLesson hiện hành): 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70.
+- 204 câu lượng giá riêng; không tính vào 980.
+- 0 câu HS thiếu nhóm chính; 0 câu HS không có phương án sourceCorrect.
+- Đây là kiểm tra cấu trúc, không phải xác nhận khóa đúng với PDF.
+- Mã hiện có phân tuyến sơ đồ, so sánh, tự nhớ; có luyện theo nhóm/chủ đề, tiến độ và liên kết sơ đồ.
+
+## Yêu cầu đã chốt
+- Bổ sung phương pháp hiểu bản chất, quy trình, liên kết, so sánh, học thuộc, con số, công thức, vận dụng, ngoại lệ. Cho phép nhãn phụ, tránh đếm trùng tổng tiến độ.
+- Giữ nguyên câu hỏi, lựa chọn, khóa, ID, 14 bài, lượng giá và tiến độ. Không xây dựng lại. Bảo toàn animation, điều khiển nhánh, cơ quan và liên kết xuyên bài.
+- Ưu tiên học liệu nguồn hiện có; không tự tạo quan hệ khoa học chưa có căn cứ.
+
+## Chưa nghiệm thu
+- Phân loại ngữ nghĩa từng câu, học liệu tương ứng và kiểm thử trình duyệt Safari iPhone/iPad.
+- Đối chiếu khóa và từng phản ứng với PDF nguồn.
+
+## Quy trình chuyển phiên
+Đọc tệp này và HEAD thực tế; kiểm tra diff; thực hiện từng phần; ghi số lượng thực sự kiểm, kết quả kiểm thử và phần chưa xác minh; lưu commit mới. Không báo hoàn thành khi chỉ có kiểm tra cấu trúc.
