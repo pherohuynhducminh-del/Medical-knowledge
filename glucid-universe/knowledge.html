@@ -4673,6 +4673,43 @@ function createLessonStudy() {
         }
       }
     }
+    // Secondary study suggestions: heuristic, not academically validated labels.
+    const methods = [
+      ['Hiểu bản chất', /vì sao|tại sao|cơ chế|vai trò|nguyên lý|tác dụng/iu, 'Tự giải thích nguyên nhân và hệ quả; kiểm tra giải thích nguồn.'],
+      ['Quy trình', /giai đoạn|bước|chu trình|con đường|quá trình|phản ứng/iu, 'Theo dõi chất đầu, chất cuối và enzyme trên sơ đồ nếu có.'],
+      ['Liên kết', /liên quan|liên kết|chuyển thành|tiền chất|trung gian/iu, 'Tìm chất chung và đối chiếu liên kết đã có trong Atlas.'],
+      ['So sánh', /phân biệt|so sánh|khác nhau|giống nhau|phân loại/iu, 'Đối chiếu theo cùng tiêu chí.'],
+      ['Con số', /bao nhiêu|số lượng|tỷ lệ|tỉ lệ|nồng độ|phần trăm|%/iu, 'Ghi giá trị kèm đơn vị và điều kiện.'],
+      ['Công thức', /công thức|tính toán|phương trình|cấu tạo hóa học/iu, 'Viết lại công thức và kiểm tra ký hiệu, đơn vị.'],
+      ['Vận dụng', /bệnh|bệnh nhân|triệu chứng|thiếu hụt|lâm sàng/iu, 'Nối biến đổi sinh hóa với hậu quả được nguồn hỗ trợ.'],
+      ['Ngoại lệ / dễ nhầm', /ngoại trừ|không đúng|câu sai|phát biểu sai|không phải/iu, 'Kiểm tra từng mệnh đề; không mặc định phương án nhiễu luôn sai.']
+    ];
+    const suggested = new Map(methods.map(m => [m[0], []]));
+    suggested.set('Học thuộc / tự nhớ', []);
+    for (const route of bankStudy.lessonRoutes(lesson.lesson)) {
+      for (const topic of route.topics) for (const row of topic.rows) {
+        const matched = methods.filter(m => m[1].test(row.stem));
+        if (route.id === 'diagram' && !matched.includes(methods[1])) matched.push(methods[1]);
+        if (route.id === 'compare' && !matched.includes(methods[3])) matched.push(methods[3]);
+        for (const m of matched) suggested.get(m[0]).push(row);
+        if (route.id === 'recall' || !matched.length) suggested.get('Học thuộc / tự nhớ').push(row);
+      }
+    }
+    const supplementary = add(classification, 'details', '');
+    add(supplementary, 'summary', 'Gợi ý phương pháp học chi tiết');
+    add(supplementary, 'p', 'Nhãn gợi ý tự động từ câu hỏi và tuyến học hiện có, chưa kiểm định từng câu. Một câu có thể xuất hiện ở nhiều nhóm; không cộng các nhóm để tính tiến độ.');
+    for (const [name, rows] of suggested) {
+      const item = add(supplementary, 'details', '');
+      add(item, 'summary', name + ' · ' + rows.length + ' câu');
+      add(item, 'p', methods.find(m => m[0] === name)?.[2] || 'Tự trả lời trước khi xem phương án; ôn lại bằng giải thích nguồn.');
+      item.addEventListener('toggle', () => {
+        if (!item.open || item.dataset.loaded) return;
+        item.dataset.loaded = '1';
+        const list = add(item, 'ul', '');
+        for (const row of rows) link(add(list, 'li', ''), row.id + ' · ' + row.stem,
+          '?' + new URLSearchParams({lesson: lesson.lesson, q: row.id}) + '#study-filters');
+      });
+    }
     const mistakes = add(practice, 'button', 'Luyện câu sai trong bài');
     mistakes.onclick = () => bankStudy.reviewLesson(lesson.lesson);
   }
