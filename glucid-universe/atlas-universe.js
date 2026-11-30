@@ -5,6 +5,17 @@
   if (root.closest('[hidden]')) return;
   const { courses, cards, maps } = atlasUniverseData;
   const params = new URLSearchParams(location.search);
+  if (params.has('backProcess')) {
+    const back = document.createElement('a');
+    back.textContent = 'Quay lại bước đang học';
+    const query = new URLSearchParams({
+      process: params.get('backProcess'),
+      lane: params.get('backLane') || '0',
+      step: params.get('backStep') || '0'
+    });
+    back.href = './knowledge.html?' + query + '#so-do-qua-trinh';
+    root.before(back);
+  }
   const ns = 'http://www.w3.org/2000/svg';
   const transitions = {
     'integrated:fatty': [['lipid','bloodfa','Xem acid béo từ mô mỡ đi tới gan']],

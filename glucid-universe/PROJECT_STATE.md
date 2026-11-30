@@ -35,3 +35,7 @@
 ## Mốc 3 · Câu hỏi, mục tiêu và đối tượng
 - Thẻ câu dẫn đến học liệu nhóm, mục tiêu nguồn khi có và sơ đồ liên quan. Sơ đồ có liên kết ngược cho trường hợp khớp cả tên enzyme/cơ chế lẫn chất trong câu.
 - Các bước khớp được gợi ý từ câu chữ. Khi không có bước khớp duy nhất, mở ở cấp sơ đồ. Không gán mục tiêu mới và không sửa đề/khóa.
+
+## Mốc 4 · Vị trí trong cơ thể và bệnh lý
+- Sơ đồ quá trình dẫn tới từng chặng trên Atlas chuyển hóa có vùng cơ quan, tế bào và bào quan từ dữ liệu Atlas hiện có. Atlas giữ liên kết quay đúng bước đang học.
+- Giữ các bệnh lý và nguồn kế thừa ngay tại bước hoặc quá trình liên quan. Không suy ra vùng mới cho quy trình chưa có tuyến tương ứng.
