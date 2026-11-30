@@ -39,3 +39,10 @@
 ## Mốc 4 · Vị trí trong cơ thể và bệnh lý
 - Sơ đồ quá trình dẫn tới từng chặng trên Atlas chuyển hóa có vùng cơ quan, tế bào và bào quan từ dữ liệu Atlas hiện có. Atlas giữ liên kết quay đúng bước đang học.
 - Giữ các bệnh lý và nguồn kế thừa ngay tại bước hoặc quá trình liên quan. Không suy ra vùng mới cho quy trình chưa có tuyến tương ứng.
+
+## Mốc 5 · Runtime và hiệu năng
+- Tải 30 câu mỗi lượt trong danh sách tra cứu. Chỉ dựng danh sách câu của chủ đề hoặc sơ đồ khi mở.
+- Các bước có chuyển động theo chiều hiển thị. Bước thuận nghịch có nút đổi chiều. Các pha Cori tiếp tục dùng diễn giải và nhánh gốc.
+- Đã chạy kiểm tra cú pháp JavaScript và chạy DOM trên Node/jsdom cho mở trang, 14 bộ chọn bài, phân trang, luyện theo phương pháp, bảng phương án, lưu tiến độ, phạm vi luyện sơ đồ, bật/tắt nhánh, chạy/dừng/đổi chiều và đường quay lại từ Atlas.
+- Kết quả tính từ tính năng mới: 381 câu ngân hàng và 135 câu lượng giá có đích sơ đồ. Trong đó 19 câu ngân hàng và 2 câu lượng giá khớp bước theo câu chữ. Atlas cung cấp tuyến vị trí cho 20 mã quá trình. Các liên kết này kế thừa kho nguồn và chưa được xác minh từng câu.
+- Chưa nghiệm thu Safari trên iPhone/iPad thật. Không mở lại việc đối chiếu khóa, phản ứng hoặc khoa học của dữ liệu cũ.

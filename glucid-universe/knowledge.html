@@ -3106,14 +3106,14 @@ const coriMotion = [
 
 function renderStepMotion(container, mapId, lane, index, step) {
   container.replaceChildren();
-  const phases = mapId === 'cori-alanine' && lane === 0 ? coriMotion[index] :
-    step.direction === 'reversible' ? [{
-      from: step.from, to: step.to, type: (step.label || 'Phản ứng') + ' · thuận nghịch',
-      color: 'out', reversible: true,
-      why: 'Đọc chất đầu và sản phẩm theo chiều đang chọn trên sơ đồ.'
-    }] : [];
-  container.hidden = !phases.length;
-  if (!phases.length) return;
+  const reversible = step.direction === 'reversible';
+  const phases = (mapId === 'cori-alanine' && lane === 0 ? coriMotion[index] : null) || [{
+    from: step.from, to: step.to,
+    type: (step.label || 'Bước đang học') + (reversible ? ' · thuận nghịch' : ''),
+    color: 'out', reversible,
+    why: step.regulation || 'Theo dõi bước đang chọn trên sơ đồ.'
+  }];
+  container.hidden = false;
   add(container, 'h3', 'Theo chuyển động');
   const lesson = add(container, 'div', '');
   const phasesRow = add(container, 'div', '');
@@ -3550,9 +3550,12 @@ function buildProcessViewer() {
     practiceHeading.textContent = 'Tự kiểm tra sau khi xem sơ đồ · ' + bank +
       ' ngân hàng · ' + (matched.length - bank) + ' lượng giá';
     practiceLinks.replaceChildren();
-    for (const row of matched) {
-      link(add(practiceLinks, 'p', ''), row.id + ' · ' + row.stem, '?q=' + row.id + '#study-filters');
-    }
+    practice.ontoggle = () => {
+      if (!practice.open || practiceLinks.childElementCount) return;
+      for (const row of matched) {
+        link(add(practiceLinks, 'p', ''), row.id + ' · ' + row.stem, '?q=' + row.id + '#study-filters');
+      }
+    };
     drawProgress();
     if (scroll) $('so-do-qua-trinh').scrollIntoView({ block: 'start' });
   }
@@ -4713,10 +4716,29 @@ function render() {
   );
   $('count').textContent = rows.length + ' / ' + D.rows.length + ' câu';
   const panel = $('rows');
-  const fragment = document.createDocumentFragment();
-  for (const row of rows) showQuestion(fragment, row);
-  if (!rows.length) add(fragment, 'p', 'Chưa có câu phù hợp với bộ lọc này.');
-  panel.replaceChildren(fragment);
+  panel.replaceChildren();
+  if (!rows.length) {
+    add(panel, 'p', 'Chưa có câu phù hợp với bộ lọc này.');
+    return;
+  }
+  const list = add(panel, 'div', '');
+  let shown = 0;
+  const more = add(panel, 'button', '');
+  function showNext() {
+    const fragment = document.createDocumentFragment();
+    for (const row of rows.slice(shown, shown + 30)) showQuestion(fragment, row);
+    list.append(fragment);
+    shown = Math.min(shown + 30, rows.length);
+    more.hidden = shown === rows.length;
+    more.textContent = 'Xem thêm ' + Math.min(30, rows.length - shown) + ' câu';
+  }
+  more.onclick = () => {
+    const previous = list.lastElementChild;
+    showNext();
+    previous?.nextElementSibling?.querySelector('summary')?.focus();
+  };
+  showNext();
+
 }
 
 function createLessonStudy() {
@@ -4820,11 +4842,15 @@ function createLessonStudy() {
         if (topic.hint) add(item, 'p', topic.hint);
         const study = add(item, 'button', 'Luyện chủ đề này');
         study.onclick = () => bankStudy.fromLesson(lesson.lesson, route.id, topic.id);
-        const list = add(item, 'ul', '');
-        for (const row of topic.rows) {
-          const target = '?' + new URLSearchParams({ lesson: lesson.lesson, q: row.id }) + '#study-filters';
-          link(add(list, 'li', ''), row.id + ' · ' + row.stem, target);
-        }
+        item.addEventListener('toggle', () => {
+          if (!item.open || item.dataset.loaded) return;
+          item.dataset.loaded = '1';
+          const list = add(item, 'ul', '');
+          for (const row of topic.rows) {
+            const target = '?' + new URLSearchParams({ lesson: lesson.lesson, q: row.id }) + '#study-filters';
+            link(add(list, 'li', ''), row.id + ' · ' + row.stem, target);
+          }
+        });
       }
     }
     const suggested = bankStudy.lessonMethods(lesson.lesson);
