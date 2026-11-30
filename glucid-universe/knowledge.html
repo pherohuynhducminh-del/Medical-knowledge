@@ -2922,6 +2922,7 @@ function createBankStudy() {
         });
         add(feedback, 'p', correct ? 'Đúng theo khóa nguồn.' : 'Sai theo khóa nguồn.');
         if (row.explanation) add(feedback, 'p', row.explanation);
+        showQuestionVideo(feedback, row.id);
         if (route.id === 'compare') showChoiceComparison(feedback, row);
         clinicalCaseLinks(feedback, row.id);
         next.disabled = false;
@@ -4512,6 +4513,50 @@ for (const row of D.rows) {
   questionTargets.set(row.id, target || { id: map.id, laneIndex: null, stepIndex: 0 });
 }
 
+const glucoseVideo = {
+  path: './videos/glucose-pyruvat-acetyl-coa.mp4',
+  title: 'Glucose → Pyruvat → Acetyl-CoA',
+  chapters: {
+    'HS-0064': [7, 17], 'HS-0591': [17, 29], 'HS-0191': [29, 42],
+    'HS-0183': [42, 54], 'HS-0165': [54, 63]
+  }
+};
+
+function showQuestionVideo(panel, id) {
+  const chapter = glucoseVideo.chapters[id];
+  if (!chapter) return;
+  const [start, end] = chapter;
+  const button = add(panel, 'button', 'Xem video liên quan · 0:' + String(start).padStart(2, '0'));
+  button.onclick = () => {
+    if (activeQuestionVideo && activeQuestionVideo !== button) activeQuestionVideo.click();
+    if (button.video) {
+      button.video.pause();
+      button.video.remove();
+      button.video = null;
+      activeQuestionVideo = null;
+      button.textContent = 'Xem video liên quan · 0:' + String(start).padStart(2, '0');
+      button.setAttribute('aria-expanded', 'false');
+      return;
+    }
+    const video = document.createElement('video');
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.style.cssText = 'display:block;width:min(100%,20rem);margin:.5rem 0;';
+    video.setAttribute('aria-label', glucoseVideo.title);
+    video.src = glucoseVideo.path + '#t=' + start + ',' + end;
+    link(video, 'Mở video', video.src);
+    button.after(video);
+    button.video = video;
+    activeQuestionVideo = button;
+    button.textContent = 'Đóng video';
+    button.setAttribute('aria-expanded', 'true');
+    video.play().catch(() => {});
+  };
+  button.setAttribute('aria-expanded', 'false');
+}
+let activeQuestionVideo = null;
+
 function showQuestionMaterial(parent, row, returnTo = '', beforeProcess = () => {}) {
   const actions = add(parent, 'div', '');
   actions.className = 'nav';
@@ -4787,6 +4832,7 @@ function showQuestion(panel, row) {
     }
   }
 
+  if ($('ex').checked) showQuestionVideo(detail, row.id);
   showQuestionMaterial(detail, row);
   clinicalCaseLinks(detail, row.id);
   const links = add(detail, 'ul', '');
