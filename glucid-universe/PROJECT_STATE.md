@@ -22,3 +22,8 @@
 
 ## Quy trình chuyển phiên
 Đọc tệp này và HEAD thực tế; kiểm tra diff; thực hiện từng phần; ghi số lượng thực sự kiểm, kết quả kiểm thử và phần chưa xác minh; lưu commit mới. Không báo hoàn thành khi chỉ có kiểm tra cấu trúc.
+
+## Mốc 1 · Hợp nhất dữ liệu học
+- Kế thừa e395707. Dùng chung danh mục sơ đồ và chỉ mục câu theo nhóm cho trình xem, từng bài và phiên luyện.
+- Chín nhãn phương pháp đã có nút luyện theo từng bài. Nhãn gợi ý dựa trên câu chữ và tuyến học. Tiến độ vẫn dùng mã câu và ba tuyến chính.
+- Nút luyện từ sơ đồ giới hạn phiên vào các nhóm của sơ đồ.

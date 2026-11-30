@@ -2626,27 +2626,37 @@ function processGroups() {
   );
 }
 
+const studyMethods = [
+  ['Hiểu bản chất', /vì sao|tại sao|cơ chế|vai trò|nguyên lý|tác dụng/iu, 'Tự giải thích nguyên nhân và hệ quả; kiểm tra giải thích nguồn.'],
+  ['Quy trình', /giai đoạn|bước|chu trình|con đường|quá trình|phản ứng/iu, 'Theo dõi chất đầu, chất cuối và enzyme trên sơ đồ nếu có.'],
+  ['Liên kết', /liên quan|liên kết|chuyển thành|tiền chất|trung gian/iu, 'Tìm chất chung và đối chiếu liên kết đã có trong Atlas.'],
+  ['So sánh', /phân biệt|so sánh|khác nhau|giống nhau|phân loại/iu, 'Đối chiếu theo cùng tiêu chí.'],
+  ['Con số', /bao nhiêu|số lượng|tỷ lệ|tỉ lệ|nồng độ|phần trăm|%/iu, 'Ghi giá trị kèm đơn vị và điều kiện.'],
+  ['Công thức', /công thức|tính toán|phương trình|cấu tạo hóa học/iu, 'Viết lại công thức và kiểm tra ký hiệu, đơn vị.'],
+  ['Vận dụng', /bệnh|bệnh nhân|triệu chứng|thiếu hụt|lâm sàng/iu, 'Nối biến đổi sinh hóa với hậu quả được nguồn hỗ trợ.'],
+  ['Ngoại lệ / dễ nhầm', /ngoại trừ|không đúng|câu sai|phát biểu sai|không phải/iu, 'Kiểm tra từng mệnh đề; không mặc định phương án nhiễu luôn sai.'],
+  ['Học thuộc / tự nhớ', null, 'Tự trả lời trước khi xem phương án và đối chiếu giải thích nguồn.']
+];
+
+function methodsFor(row, route) {
+  const matches = studyMethods.filter((method, index) =>
+    method[1]?.test(row.stem) || (index === 1 && route === 'diagram') ||
+    (index === 3 && route === 'compare'));
+  if (route === 'recall' || !matches.length) matches.push(studyMethods.at(-1));
+  return matches;
+}
+
 function createBankStudy() {
   const storageKey = 'biochemistry-universe.bank-progress.v1';
   const bank = D.rows.filter(row => row.id.startsWith('HS-'))
     .sort((a, b) => a.id.localeCompare(b.id));
-  const mapToRows = new Map();
-  for (const map of jointProcesses) {
-    mapToRows.set(map.id, bank.filter(row => map.groups.some(group => rowMatchesGroup(row, group))));
-  }
   const mapForQuestion = new Map();
-  for (const map of jointProcesses) {
-    for (const row of mapToRows.get(map.id)) {
-      if (!mapForQuestion.has(row.id)) mapForQuestion.set(row.id, map.id);
-    }
-  }
-
-  const diagramPriority = [...mapToRows.values()].flat();
-  for (const group of processGroups()) {
-    const rows = bank.filter(row => rowMatchesGroup(row, group.id));
-    diagramPriority.push(...rows);
-    for (const row of rows) {
-      if (!mapForQuestion.has(row.id)) mapForQuestion.set(row.id, group.id);
+  const diagramPriority = [];
+  for (const map of learningMaps) {
+    for (const row of rowsForGroups(map.groups)) {
+      if (!row.id.startsWith('HS-') || mapForQuestion.has(row.id)) continue;
+      diagramPriority.push(row);
+      mapForQuestion.set(row.id, map.id);
     }
   }
 
@@ -2666,6 +2676,8 @@ function createBankStudy() {
   ];
   const routeFor = row => diagramIds.has(row.id) ? routes[0] :
     comparisonGroups.has(row.group) ? routes[1] : routes[2];
+
+  const methodsByQuestion = new Map(bank.map(row => [row.id, methodsFor(row, routeFor(row).id)]));
 
   const comparisonHints = {
     st: 'Xác định carbon nào khác nhau. Epime khác ở một carbon bất đối, còn α/β khác tại carbon anomer.',
@@ -2803,6 +2815,9 @@ function createBankStudy() {
     const route = routeFor(row);
     add(card, 'p', route.title + ' · ' + groups.get(row.group).name).className = 'muted';
     if (route.id === 'compare') add(card, 'p', comparisonHints[row.group] || route.cue);
+    const methods = add(card, 'details', '');
+    add(methods, 'summary', 'Cách tự học câu này');
+    for (const [name, , cue] of methodsByQuestion.get(row.id)) add(methods, 'p', name + ' · ' + cue);
     const studyMap = mapForQuestion.get(row.id);
     if (studyMap) {
       const diagram = add(card, 'button', 'Xem sơ đồ rồi quay lại câu này');
@@ -2854,7 +2869,7 @@ function createBankStudy() {
     if (moveFocus) card.focus();
   }
 
-  function start(mode, priority, allLessons = false, routeId = '', topicId = '') {
+  function start(mode, priority, allLessons = false, routeId = '', topicId = '', method = '', scope = null) {
     if (allLessons) selector.value = '';
     activeMode = mode;
     if (canSave) {
@@ -2869,7 +2884,8 @@ function createBankStudy() {
     const used = new Set();
     queue = [];
     for (const row of [...priority, ...bank]) {
-      if (used.has(row.id) || (lesson && questionLesson.get(row.id) !== lesson) ||
+      if (used.has(row.id) || (scope && !scope.has(row.id)) ||
+          (method && !methodsByQuestion.get(row.id).some(([name]) => name === method)) || (lesson && questionLesson.get(row.id) !== lesson) ||
           (routeId && routeFor(row).id !== routeId) || (topicId && row.group !== topicId)) continue;
       const state = progress[row.id];
       if (mode === 'new' && state) continue;
@@ -2894,6 +2910,14 @@ function createBankStudy() {
   uncertain.onclick = () => start('uncertain', []);
   updateProgress();
   return {
+    lessonMethods(lesson) {
+      const scoped = bank.filter(row => questionLesson.get(row.id) === lesson);
+      return studyMethods.map(method => [method, scoped.filter(row => methodsByQuestion.get(row.id).includes(method))]);
+    },
+    fromMethod(lesson, method) {
+      selector.value = String(lesson);
+      start('new', diagramPriority, false, '', '', method);
+    },
     lessonRoutes(lesson) {
       const scoped = bank.filter(row => questionLesson.get(row.id) === lesson);
       return routes.map(route => {
@@ -2919,7 +2943,7 @@ function createBankStudy() {
       start('wrong', []);
     },
     fromProcess(groups) {
-      start('new', [...bank.filter(row => groups.some(group => rowMatchesGroup(row, group))), ...diagramPriority], true);
+      start('new', diagramPriority, true, '', '', '', new Set(rowsForGroups(groups).map(row => row.id)));
     }
   };
 }
@@ -3145,7 +3169,7 @@ function buildProcessViewer() {
   const picker = $('process-picker');
   const lessonPicker = $('process-lesson');
   const groupsWithSteps = processGroups();
-  const maps = new Map([...jointProcesses, ...groupsWithSteps.map(processFromGroup)].map(map => [map.id, map]));
+  const maps = new Map(learningMaps.map(map => [map.id, map]));
   const desc = add(panel, 'p', '');
   const controls = add(panel, 'div', '');
   controls.className = 'nav';
@@ -3492,7 +3516,7 @@ function buildProcessViewer() {
     }
     prepareBranchControls();
     practice.open = false;
-    const matched = D.rows.filter(row => current.groups.some(group => rowMatchesGroup(row, group)));
+    const matched = rowsForGroups(current.groups);
     const bank = matched.filter(row => row.id.startsWith('HS-')).length;
     practiceHeading.textContent = 'Tự kiểm tra sau khi xem sơ đồ · ' + bank +
       ' ngân hàng · ' + (matched.length - bank) + ' lượng giá';
@@ -4272,6 +4296,19 @@ function rowMatchesGroup(row, id) {
   return row.group === id || studyGroups(row).includes(id);
 }
 
+const learningMaps = [...jointProcesses, ...processGroups().map(processFromGroup)];
+const rowsByGroup = new Map();
+for (const row of D.rows) {
+  for (const id of new Set([row.group, ...studyGroups(row)])) {
+    if (!rowsByGroup.has(id)) rowsByGroup.set(id, []);
+    rowsByGroup.get(id).push(row);
+  }
+}
+
+function rowsForGroups(ids) {
+  return [...new Set(ids.flatMap(id => rowsByGroup.get(id) || []))];
+}
+
 function showObjectives() {
   const panel = $('objectives');
   const overview = add(panel, 'details', '');
@@ -4573,7 +4610,7 @@ function createLessonStudy() {
   for (const row of D.rows) {
     if (row.id.startsWith('HS-')) lessonsByGroup.get(row.group).add(questionLesson.get(row.id));
   }
-  const diagrams = [...jointProcesses, ...processGroups().map(processFromGroup)];
+  const diagrams = learningMaps;
   for (const lesson of lessons.values()) option(picker, String(lesson.lesson), 'B' + lesson.lesson + ' · ' + lesson.title);
 
   function readFragment(topic) {
@@ -4673,35 +4710,17 @@ function createLessonStudy() {
         }
       }
     }
-    // Secondary study suggestions: heuristic, not academically validated labels.
-    const methods = [
-      ['Hiểu bản chất', /vì sao|tại sao|cơ chế|vai trò|nguyên lý|tác dụng/iu, 'Tự giải thích nguyên nhân và hệ quả; kiểm tra giải thích nguồn.'],
-      ['Quy trình', /giai đoạn|bước|chu trình|con đường|quá trình|phản ứng/iu, 'Theo dõi chất đầu, chất cuối và enzyme trên sơ đồ nếu có.'],
-      ['Liên kết', /liên quan|liên kết|chuyển thành|tiền chất|trung gian/iu, 'Tìm chất chung và đối chiếu liên kết đã có trong Atlas.'],
-      ['So sánh', /phân biệt|so sánh|khác nhau|giống nhau|phân loại/iu, 'Đối chiếu theo cùng tiêu chí.'],
-      ['Con số', /bao nhiêu|số lượng|tỷ lệ|tỉ lệ|nồng độ|phần trăm|%/iu, 'Ghi giá trị kèm đơn vị và điều kiện.'],
-      ['Công thức', /công thức|tính toán|phương trình|cấu tạo hóa học/iu, 'Viết lại công thức và kiểm tra ký hiệu, đơn vị.'],
-      ['Vận dụng', /bệnh|bệnh nhân|triệu chứng|thiếu hụt|lâm sàng/iu, 'Nối biến đổi sinh hóa với hậu quả được nguồn hỗ trợ.'],
-      ['Ngoại lệ / dễ nhầm', /ngoại trừ|không đúng|câu sai|phát biểu sai|không phải/iu, 'Kiểm tra từng mệnh đề; không mặc định phương án nhiễu luôn sai.']
-    ];
-    const suggested = new Map(methods.map(m => [m[0], []]));
-    suggested.set('Học thuộc / tự nhớ', []);
-    for (const route of bankStudy.lessonRoutes(lesson.lesson)) {
-      for (const topic of route.topics) for (const row of topic.rows) {
-        const matched = methods.filter(m => m[1].test(row.stem));
-        if (route.id === 'diagram' && !matched.includes(methods[1])) matched.push(methods[1]);
-        if (route.id === 'compare' && !matched.includes(methods[3])) matched.push(methods[3]);
-        for (const m of matched) suggested.get(m[0]).push(row);
-        if (route.id === 'recall' || !matched.length) suggested.get('Học thuộc / tự nhớ').push(row);
-      }
-    }
+    const suggested = bankStudy.lessonMethods(lesson.lesson);
     const supplementary = add(classification, 'details', '');
     add(supplementary, 'summary', 'Gợi ý phương pháp học chi tiết');
     add(supplementary, 'p', 'Nhãn gợi ý tự động từ câu hỏi và tuyến học hiện có, chưa kiểm định từng câu. Một câu có thể xuất hiện ở nhiều nhóm; không cộng các nhóm để tính tiến độ.');
-    for (const [name, rows] of suggested) {
+    for (const [[name, , cue], rows] of suggested) {
       const item = add(supplementary, 'details', '');
       add(item, 'summary', name + ' · ' + rows.length + ' câu');
-      add(item, 'p', methods.find(m => m[0] === name)?.[2] || 'Tự trả lời trước khi xem phương án; ôn lại bằng giải thích nguồn.');
+      if (!rows.length) continue;
+      add(item, 'p', cue);
+      const study = add(item, 'button', 'Luyện theo phương pháp này');
+      study.onclick = () => bankStudy.fromMethod(lesson.lesson, name);
       item.addEventListener('toggle', () => {
         if (!item.open || item.dataset.loaded) return;
         item.dataset.loaded = '1';
