@@ -17,7 +17,28 @@
     'protid:fum': [['integrated','tca','Xem fumarat nối với các chất trung gian của Krebs']],
     'heme:start': [['integrated','tca','Xem chu trình cung cấp succinyl-CoA']]
   };
-  const selectedLessons = new Set();
+  const stepReview = {
+    'integrated:gly:1': { questions:['HS-0589'] },
+    'integrated:nadph:0': { questions:['HS-0570'], step:0 },
+    'glucid:work:2': { questions:['HS-0591'], step:1 },
+    'glucid:back:0': { questions:['HS-0580'], step:2 },
+    'glucid:back:2': { questions:['HS-0580'], step:2 },
+    'glucid:gng:0': { questions:['HS-0613'], step:1 },
+    'glucid:gng:1': { questions:['HS-0613'] },
+    'glucid:store:0': { questions:['HS-0573'] },
+    'lipid:digest:2': { questions:['HS-0683'] },
+    'lipid:store:0': { questions:['HS-0636'], step:1 },
+    'lipid:ket:0': { questions:['HS-0673'] },
+    'protid:urea:0': { questions:['HS-0713'], step:2 },
+    'protid:fum:0': { lane:1, step:0 },
+    'nucleic:pur:1': { questions:['HS-0779'], lane:1, step:2 },
+    'heme:old:1': { questions:['HS-0859'], lane:2, step:1 },
+    'heme:bile:0': { process:'heme-joint', lane:2, step:4 },
+    'heme:bile:1': { questions:['HS-0861'], lane:2, step:1 }
+  };
+  const selectedLessons = new Set((params.get('lessons') || '').split(',').map(Number).filter(n => n >= 1 && n <= 14));
+  const trail = [];
+  const pathKey = () => current.id + ':' + activeRoute[0] + ':' + activeStep;
   const enabledByMap = new Map();
   const routeButtons = new Map();
   const lessonButtons = [];
@@ -67,6 +88,19 @@
 
   const controls = add(root, 'div');
   controls.className = 'universe-controls';
+  const back = button(controls, 'Về đúng chặng trước', () => {
+    const entry = trail.pop();
+    if (!entry) return;
+    selectedLessons.clear();
+    entry.lessons.forEach(lesson => selectedLessons.add(lesson));
+    selectMap(entry.map);
+    enabled.clear();
+    entry.routes.forEach(id => enabled.add(id));
+    activeRoute = current.routes.find(route => route[0] === entry.route);
+    activeStep = entry.step;
+    activeNode = entry.node;
+    refresh();
+  });
   const picker = add(add(controls, 'label', 'Mạng chuyển hóa '), 'select');
   for (const map of maps) option(picker, map.id, map.title);
   const pause = button(controls, 'Tạm dừng dòng', () => { playing = !playing; refresh(); });
@@ -290,6 +324,20 @@
         jump.setAttribute('aria-pressed',String(enabled.has(route[0])));
       }
     }
+    back.hidden = trail.length === 0;
+    const url = new URL(location.href);
+    url.searchParams.set('network',current.id);
+    url.searchParams.set('routes',[...enabled].join(','));
+    if (selectedLessons.size) url.searchParams.set('lessons',[...selectedLessons].join(','));
+    else url.searchParams.delete('lessons');
+    if (activeRoute) {
+      url.searchParams.set('route',activeRoute[0]);
+      url.searchParams.set('step',activeStep);
+    } else {
+      url.searchParams.delete('route');
+      url.searchParams.delete('step');
+    }
+    history.replaceState(null,'',url);
     if (!activeRoute) {
       add(cursor,'p','Bật ít nhất một tuyến để xem giải thích.');
       return;
@@ -301,6 +349,8 @@
     add(cursor,'p',note);
     for (const [mapId, nodeId, title] of transitions[current.id + ':' + (activeNode || to)] || []) {
       button(related,title,()=>{
+        trail.push({map:current.id,route:activeRoute[0],step:activeStep,node:activeNode,
+          routes:[...enabled],lessons:[...selectedLessons]});
         selectedLessons.clear();
         selectMap(mapId);
         activeNode=nodeId;
@@ -317,7 +367,21 @@
     const next=button(steps,'Chặng tiếp theo',()=>{activeStep++;drawExplanation();});
     previous.disabled=activeStep===0;
     next.disabled=activeStep===path.length-1;
-    studyLink(steps,'Mở sơ đồ chi tiết',activeRoute[4]);
+    const review = stepReview[pathKey()];
+    const detailLink = studyLink(steps,'Mở sơ đồ chi tiết',review?.process || activeRoute[4]);
+    if (review?.step !== undefined) {
+      const url = new URL(detailLink.href, location.href);
+      url.searchParams.set('lane',review.lane || 0);
+      url.searchParams.set('step',review.step);
+      detailLink.href = url.href;
+    }
+    if (review?.questions?.length) {
+      const list = add(related,'div');
+      add(list,'p','Câu hỏi ôn chặng này');
+      for (const id of review.questions) {
+        add(list,'a',id).href = 'knowledge.html?' + new URLSearchParams({q:id}) + '#study-filters';
+      }
+    }
     if (enabled.size>1) {
       const routePicker=add(add(steps,'label','Đọc tuyến '),'select');
       for (const route of current.routes.filter(item=>enabled.has(item[0]))) option(routePicker,route[0],route[1]);
@@ -331,4 +395,16 @@
   }
 
   selectMap(current.id);
+  if (params.has('routes')) {
+    const chosen = new Set(params.get('routes').split(','));
+    enabled.clear();
+    current.routes.filter(route => chosen.has(route[0])).forEach(route => enabled.add(route[0]));
+  }
+  const initialRoute = current.routes.find(route => route[0]===params.get('route') && enabled.has(route[0]));
+  if (initialRoute) {
+    activeRoute=initialRoute;
+    const initialStep=Number(params.get('step'));
+    activeStep=Number.isInteger(initialStep) && routeSteps(activeRoute)[initialStep] ? initialStep : 0;
+  }
+  refresh();
 })();
