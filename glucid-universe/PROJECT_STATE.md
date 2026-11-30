@@ -52,3 +52,9 @@
 - Nhóm Ghi nhớ có dấu đỏ, mở khung riêng, hiện A–D ngay, có tiếp tục và luyện lại. Đóng khung quay về vị trí trước khi mở. Bổ sung nhóm Ghi nhớ cho Bài 5 và Bài 10, lần lượt 11 và 12 câu theo phân tuyến hiện tại.
 - Đã kiểm thử DOM cho 14 bài, phạm vi 70 câu mỗi bài, mở/đóng Ghi nhớ, A–D, lưu đúng/sai, chuyển câu và chuyển trạng thái cũ. Nhãn phương pháp được gợi ý từ câu chữ và nhóm hiện có.
 - Tiến độ đang lưu trên thiết bị. Đồng bộ Google cần dự án Firebase có Authentication và Firestore đã cấu hình cho trang hiện hành.
+
+## Mốc 7 · Đồng bộ tài khoản Google
+- Tích hợp Firebase Web của dự án biochemistry-universe. Chế độ khách hiển thị và lưu tiến độ hiện có trên thiết bị. Mỗi tài khoản đồng bộ theo mã câu, quyền đọc và ghi giới hạn theo UID trong progress-firestore.rules.
+- Nút nhập tiến độ khách chỉ thêm mã câu chưa có trong tài khoản. Giao dịch Firestore kiểm tra dữ liệu trước khi ghi. Lưu từng câu giúp hai thiết bị làm câu khác nhau mà không ghi đè cả ngân hàng.
+- Kiểm thử DOM qua mô phỏng SDK cho đăng nhập, nhập tiến độ, bảo toàn dữ liệu cũ, lưu đáp án và đăng xuất. Chưa nghiệm thu đăng nhập Google thật hoặc đồng bộ iPhone/iPad.
+- Để bật: Firebase Authentication → Sign-in method → Google. Authentication → Settings → Authorized domains → pherohuynhducminh-del.github.io. Tạo Firestore mặc định ở Production mode và xuất bản progress-firestore.rules.

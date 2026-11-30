@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/universeAnswers/{questionId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+
+      allow read: if isOwner();
+      allow create, update: if isOwner()
+        && questionId.matches('HS-0(00[1-9]|0[1-9][0-9]|[1-8][0-9]{2}|9[0-7][0-9]|980)')
+        && request.resource.data.keys().hasOnly(['state', 'updatedAt'])
+        && request.resource.data.state in ['clear', 'wrong', 'review']
+        && request.resource.data.updatedAt == request.time;
+    }
+  }
+}
