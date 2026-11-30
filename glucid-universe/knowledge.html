@@ -2840,11 +2840,7 @@ function createBankStudy() {
       add(methods, 'p', 'Chủ đề tự nhớ · ' + groups.get(row.group).name);
       if (row.objectives.length) add(methods, 'p', objectives.get(row.objectives[0])?.label || '');
     }
-    const studyMap = mapForQuestion.get(row.id);
-    if (studyMap) {
-      const diagram = add(card, 'button', 'Xem sơ đồ rồi quay lại câu này');
-      diagram.onclick = () => openProcess(studyMap, true, 0, 0, true, '#bank-active-question');
-    }
+    showQuestionMaterial(card, row, '#bank-active-question');
     const optionList = add(card, 'div', '');
     optionList.className = 'bank-options';
     const buttons = row.options.map((choice, n) => add(optionList, 'button',
@@ -2880,11 +2876,6 @@ function createBankStudy() {
         if (row.explanation) add(feedback, 'p', row.explanation);
         if (route.id === 'compare') showChoiceComparison(feedback, row);
         clinicalCaseLinks(feedback, row.id);
-        const map = mapForQuestion.get(row.id);
-        if (map) {
-          const diagram = add(feedback, 'button', 'Xem lại sơ đồ liên quan');
-          diagram.onclick = () => openProcess(map, true);
-        }
         next.disabled = false;
         next.focus();
       };
@@ -3421,6 +3412,13 @@ function buildProcessViewer() {
     if (step.source && typeof step.source === 'string' && step.source.startsWith('https://')) {
       link(detail, 'Nguồn của bước', step.source);
     }
+    const questions = questionsByStep.get([current.id, laneIndex, stepIndex].join(':')) || [];
+    if (questions.length) {
+      const review = add(detail, 'details', '');
+      add(review, 'summary', 'Câu khớp chất và enzyme của bước (' + questions.length + ')');
+      for (const row of questions) link(add(review, 'p', ''), row.id + ' · ' + row.stem,
+        '?' + new URLSearchParams({ q: row.id }) + '#study-filters');
+    }
     renderStepMotion(motion, current.id, laneIndex, stepIndex, step);
     continuation.replaceChildren();
     const direct = preciseProcessLinks[current.id + ':' + laneIndex + ':' + stepIndex] || [];
@@ -3510,7 +3508,10 @@ function buildProcessViewer() {
       trail.push({ id: current.id, lane: laneIndex, step: stepIndex, lesson: lessonPicker.value });
     }
     current = target;
-    if (fromQuestion) resumeQuestion.hidden = false;
+    if (fromQuestion) {
+      resumeQuestion.href = fromQuestion;
+      resumeQuestion.hidden = false;
+    }
     if (lessonPicker.value && !lessonsByMap.get(id).has(Number(lessonPicker.value))) {
       lessonPicker.value = '';
       refreshMapOptions();
@@ -4336,6 +4337,59 @@ function rowsForGroups(ids) {
   return [...new Set(ids.flatMap(id => rowsByGroup.get(id) || []))];
 }
 
+const learningMapsByGroup = new Map();
+for (const map of learningMaps) {
+  const steps = map.lanes.flatMap((lane, laneIndex) =>
+    lane.map((step, stepIndex) => ({ ...step, laneIndex, stepIndex })));
+  for (const group of map.groups) {
+    if (!learningMapsByGroup.has(group)) learningMapsByGroup.set(group, []);
+    learningMapsByGroup.get(group).push({ map, steps });
+  }
+}
+
+const questionTargets = new Map();
+const questionsByStep = new Map();
+for (const row of D.rows) {
+  const candidates = learningMapsByGroup.get(row.group) ||
+    studyGroups(row).flatMap(group => learningMapsByGroup.get(group) || []);
+  if (!candidates.length) continue;
+  const stem = compoundKey(row.stem);
+  const qualifiers = text => text.normalize('NFC').toLowerCase().split(' · ')[0].trim();
+  let target;
+  for (const { map, steps } of candidates) {
+    const matches = steps.filter(step => {
+      const label = qualifiers(step.label || '');
+      return label.length >= 8 && stem.includes(label) &&
+        (stem.includes(qualifiers(step.from)) || stem.includes(qualifiers(step.to)));
+    });
+    if (matches.length !== 1) continue;
+    const { laneIndex, stepIndex } = matches[0];
+    target = { id: map.id, laneIndex, stepIndex, matched: true };
+    const key = [map.id, laneIndex, stepIndex].join(':');
+    if (!questionsByStep.has(key)) questionsByStep.set(key, []);
+    questionsByStep.get(key).push(row);
+    break;
+  }
+  const map = candidates[0].map;
+  questionTargets.set(row.id, target || { id: map.id, laneIndex: null, stepIndex: 0 });
+}
+
+function showQuestionMaterial(parent, row, returnTo = '') {
+  const actions = add(parent, 'div', '');
+  actions.className = 'nav';
+  const id = row.objectives[0];
+  if (id && objectives.has(id)) {
+    link(actions, 'Mục tiêu · ' + id, '?' + new URLSearchParams({ objective: id }) + '#study-filters');
+  }
+  const group = groups.get(row.group);
+  link(actions, 'Học liệu · ' + group.name, groupLink(group.id) + '#study-filters');
+  const target = questionTargets.get(row.id);
+  if (target) {
+    const button = add(actions, 'button', target.matched ? 'Xem bước khớp câu hỏi' : 'Xem sơ đồ liên quan');
+    button.onclick = () => openProcess(target.id, true, target.laneIndex, target.stepIndex, true, returnTo);
+  }
+}
+
 function showObjectives() {
   const panel = $('objectives');
   const overview = add(panel, 'details', '');
@@ -4592,6 +4646,7 @@ function showQuestion(panel, row) {
     }
   }
 
+  showQuestionMaterial(detail, row);
   clinicalCaseLinks(detail, row.id);
   const links = add(detail, 'ul', '');
   for (const id of studyGroups(row)) {

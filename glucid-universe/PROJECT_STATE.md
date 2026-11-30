@@ -31,3 +31,7 @@
 ## Mốc 2 · Biểu diễn theo cách học
 - Phiên so sánh có bảng đối chiếu từng phương án sau khi trả lời, dùng khóa và diễn giải nguồn. Phiên tự nhớ giữ phương án ẩn lúc đầu và có gợi ý chủ đề/mục tiêu.
 - Trình xem bước hiển thị phương trình tổng và nguồn bước ở những sơ đồ nhóm đã có dữ liệu tương ứng. Giữ cơ chế animation và điều khiển nhánh.
+
+## Mốc 3 · Câu hỏi, mục tiêu và đối tượng
+- Thẻ câu dẫn đến học liệu nhóm, mục tiêu nguồn khi có và sơ đồ liên quan. Sơ đồ có liên kết ngược cho trường hợp khớp cả tên enzyme/cơ chế lẫn chất trong câu.
+- Các bước khớp được gợi ý từ câu chữ. Khi không có bước khớp duy nhất, mở ở cấp sơ đồ. Không gán mục tiêu mới và không sửa đề/khóa.
