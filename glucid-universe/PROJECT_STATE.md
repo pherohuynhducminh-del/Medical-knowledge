@@ -58,3 +58,8 @@
 - Nút nhập tiến độ khách chỉ thêm mã câu chưa có trong tài khoản. Giao dịch Firestore kiểm tra dữ liệu trước khi ghi. Lưu từng câu giúp hai thiết bị làm câu khác nhau mà không ghi đè cả ngân hàng.
 - Kiểm thử DOM qua mô phỏng SDK cho đăng nhập, nhập tiến độ, bảo toàn dữ liệu cũ, lưu đáp án và đăng xuất. Chưa nghiệm thu đăng nhập Google thật hoặc đồng bộ iPhone/iPad.
 - Để bật: Firebase Authentication → Sign-in method → Google. Authentication → Settings → Authorized domains → pherohuynhducminh-del.github.io. Tạo Firestore mặc định ở Production mode và xuất bản progress-firestore.rules.
+
+## Mốc 8 · Video giải thích toàn bộ ngân hàng và lượng giá
+- Trình phát trên web mở đúng câu, có tự trả lời, giải thích, tạm dừng và chuyển câu. Tổng 84 tập ngân hàng (980 câu) và 25 tập lượng giá (204 câu). Phân tập theo bài và nhóm nội dung có sẵn.
+- 37 câu lượng giá có khóa không thống nhất được ghi rõ tình trạng. Không tự chốt khóa. Lời giải dùng nội dung kế thừa.
+- Trình phát theo thời gian dựng trực tiếp từ dữ liệu câu và giao diện. MP4 sơ đồ động mẫu vẫn mở riêng ở 5 câu tương ứng.

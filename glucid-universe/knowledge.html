@@ -15,7 +15,13 @@
 .study-dialog::backdrop { background: #132632a8; }
 .study-dialog-header { position: sticky; top: 0; z-index: 1; background: white; padding: .65rem 0; }
 .study-dialog-header strong { color: #9c1f30; margin-right: .75rem; }
-</style><script type="module" src="./progress-sync.js"></script><main><nav aria-label="Điều hướng Glucid" style="display:flex;flex-wrap:wrap;gap:8px;padding:10px 0"><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;font-weight:bold;background:#ccfbf1;color:#134e4a" href="./knowledge.html" aria-current="page">Tri thức</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./organs-v4.html" >Cơ quan</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./atlas.html" >Atlas</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./guided-v2.html" >Guided Learning</a></nav><h1>Biochemistry Universe</h1><section><label>Chương <select id='subject'><option value='all'>Tất cả</option><option value='glucid'>Glucid</option><option value='lipid'>Lipid</option><option value='protid'>Protid</option><option value='nucleic'>Acid nucleic</option><option value='heme'>Hemoglobin</option><option value='base'>Kiến thức nền</option><option value='integration'>Điều hòa chuyển hóa</option></select></label><a href="#hoc-theo-bai">Học theo bài</a> · <a href="#hoc-het-ngan-hang">Học hết 980 câu</a> · <a href="#so-do-qua-trinh">Học bằng sơ đồ</a> · <a href="#hoc-cung">Ghép bài và học cùng nhau</a></section><label>Nguồn câu hỏi <select id='source-kind'><option value='all'>Tất cả</option><option value='bank'>Ngân hàng 980</option><option value='assessment'>Lượng giá cuối bài</option></select></label><section id='connections'><h2>Liên kết chuyển hóa</h2><p>Glucose → pyruvat → acetyl-CoA → tổng hợp acid béo / cholesterol; acid béo → beta oxy hóa → acetyl-CoA → Krebs hoặc thể ceton.</p><p>HMP → NADPH → tổng hợp acid béo (HS-0654). Đường phân → dihydroxyaceton phosphat → glycerol-3-phosphat → triglycerid.</p><a href='atlas.html?graph=ppp'>HMP</a> · <a href='?graph=lip-fas'>Tổng hợp acid béo</a> · <a href='?graph=lip-box'>Beta oxy hóa</a> · <a href='?graph=lip-ket'>Thể ceton</a></section><section id="hoc-theo-bai">
+
+.video-lesson { background: #172b42; color: #f3f8ff; border-radius: .75rem; margin: .65rem 0; padding: .85rem; }
+.video-lesson h4 { margin: .25rem 0; color: #fff; }
+.video-lesson p { white-space: pre-wrap; line-height: 1.5; }
+.video-lesson-phase { color: #9de9d5; font-weight: 700; }
+.video-lesson progress { width: 100%; }
+</style><script src="./video-lessons.js"></script><script type="module" src="./progress-sync.js"></script><main><nav aria-label="Điều hướng Glucid" style="display:flex;flex-wrap:wrap;gap:8px;padding:10px 0"><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;font-weight:bold;background:#ccfbf1;color:#134e4a" href="./knowledge.html" aria-current="page">Tri thức</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./organs-v4.html" >Cơ quan</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./atlas.html" >Atlas</a><a style="padding:9px;border:1px solid #94a3b8;border-radius:8px;text-decoration:none;" href="./guided-v2.html" >Guided Learning</a></nav><h1>Biochemistry Universe</h1><section><label>Chương <select id='subject'><option value='all'>Tất cả</option><option value='glucid'>Glucid</option><option value='lipid'>Lipid</option><option value='protid'>Protid</option><option value='nucleic'>Acid nucleic</option><option value='heme'>Hemoglobin</option><option value='base'>Kiến thức nền</option><option value='integration'>Điều hòa chuyển hóa</option></select></label><a href="#hoc-theo-bai">Học theo bài</a> · <a href="#hoc-het-ngan-hang">Học hết 980 câu</a> · <a href="#so-do-qua-trinh">Học bằng sơ đồ</a> · <a href="#hoc-cung">Ghép bài và học cùng nhau</a></section><label>Nguồn câu hỏi <select id='source-kind'><option value='all'>Tất cả</option><option value='bank'>Ngân hàng 980</option><option value='assessment'>Lượng giá cuối bài</option></select></label><section id='connections'><h2>Liên kết chuyển hóa</h2><p>Glucose → pyruvat → acetyl-CoA → tổng hợp acid béo / cholesterol; acid béo → beta oxy hóa → acetyl-CoA → Krebs hoặc thể ceton.</p><p>HMP → NADPH → tổng hợp acid béo (HS-0654). Đường phân → dihydroxyaceton phosphat → glycerol-3-phosphat → triglycerid.</p><a href='atlas.html?graph=ppp'>HMP</a> · <a href='?graph=lip-fas'>Tổng hợp acid béo</a> · <a href='?graph=lip-box'>Beta oxy hóa</a> · <a href='?graph=lip-ket'>Thể ceton</a></section><section id="hoc-theo-bai">
 <h2>Học theo bài</h2>
 <label>Chọn bài <select id="lesson-study-picker"></select></label>
 <div id="lesson-study-content"></div>
@@ -2922,6 +2928,7 @@ function createBankStudy() {
         });
         add(feedback, 'p', correct ? 'Đúng theo khóa nguồn.' : 'Sai theo khóa nguồn.');
         if (row.explanation) add(feedback, 'p', row.explanation);
+        showVideoLesson(feedback, row.id);
         showQuestionVideo(feedback, row.id);
         if (route.id === 'compare') showChoiceComparison(feedback, row);
         clinicalCaseLinks(feedback, row.id);
@@ -4513,6 +4520,29 @@ for (const row of D.rows) {
   questionTargets.set(row.id, target || { id: map.id, laneIndex: null, stepIndex: 0 });
 }
 
+const videoLessons = typeof buildVideoLessons === 'function'
+  ? buildVideoLessons(D.rows, questionLesson, groups) : new Map();
+let closeVideoLesson;
+
+function showVideoLesson(panel, id) {
+  const episode = videoLessons.get(id);
+  if (!episode) return;
+  const button = add(panel, 'button', 'Xem video giải thích');
+  button.setAttribute('aria-expanded', 'false');
+  button.onclick = () => {
+    if (button.getAttribute('aria-expanded') === 'true') {
+      closeVideoLesson?.();
+      return;
+    }
+    closeVideoLesson?.();
+    button.setAttribute('aria-expanded', 'true');
+    closeVideoLesson = openVideoLesson(button, episode, id, () => {
+      button.setAttribute('aria-expanded', 'false');
+      closeVideoLesson = null;
+    });
+  };
+}
+
 const glucoseVideo = {
   path: './videos/glucose-pyruvat-acetyl-coa.mp4',
   title: 'Glucose → Pyruvat → Acetyl-CoA',
@@ -4526,7 +4556,7 @@ function showQuestionVideo(panel, id) {
   const chapter = glucoseVideo.chapters[id];
   if (!chapter) return;
   const [start, end] = chapter;
-  const button = add(panel, 'button', 'Xem video liên quan · 0:' + String(start).padStart(2, '0'));
+  const button = add(panel, 'button', 'Xem sơ đồ động · 0:' + String(start).padStart(2, '0'));
   button.onclick = () => {
     if (activeQuestionVideo && activeQuestionVideo !== button) activeQuestionVideo.click();
     if (button.video) {
@@ -4534,7 +4564,7 @@ function showQuestionVideo(panel, id) {
       button.video.remove();
       button.video = null;
       activeQuestionVideo = null;
-      button.textContent = 'Xem video liên quan · 0:' + String(start).padStart(2, '0');
+      button.textContent = 'Xem sơ đồ động · 0:' + String(start).padStart(2, '0');
       button.setAttribute('aria-expanded', 'false');
       return;
     }
@@ -4832,7 +4862,10 @@ function showQuestion(panel, row) {
     }
   }
 
-  if ($('ex').checked) showQuestionVideo(detail, row.id);
+  if ($('ex').checked) {
+    showVideoLesson(detail, row.id);
+    showQuestionVideo(detail, row.id);
+  }
   showQuestionMaterial(detail, row);
   clinicalCaseLinks(detail, row.id);
   const links = add(detail, 'ul', '');
